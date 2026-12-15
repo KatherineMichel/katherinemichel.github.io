@@ -134,17 +134,30 @@ I continued working as a software engineer in Infrastructure Platforms, Database
 
 I spent most of the year working on a Python/Django control plane and React UI for a new Valkey product offering. 
 
+<!--
+https://lnkd.in/p/gRk3EvfM
+https://lnkd.in/p/gG7VVBAS
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ## January 
 
 ### Flat Lennon
 
+<!--
+https://lnkd.in/p/gNrpEMni
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ## February
 
 ### Chinese New Year Celebration
+
+<!--
+https://lnkd.in/p/gVJe-wuV
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -155,6 +168,10 @@ I spent most of the year working on a Python/Django control plane and React UI f
 ## March
 
 ### Texas Tuesday Longhorn
+
+<!--
+https://lnkd.in/p/gpCA8Tbf
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -182,6 +199,11 @@ I spent most of the year working on a Python/Django control plane and React UI f
 
 #### Meeting Lovina Zook
 
+<!--
+https://lnkd.in/p/g-hgpPfA
+https://lnkd.in/p/gNijnHh4
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Sea Life Aquarium
@@ -198,6 +220,13 @@ I spent most of the year working on a Python/Django control plane and React UI f
 
 ### Southwest Headquarters Tour
 
+<!
+https://lnkd.in/p/gvtNpWbp
+https://lnkd.in/p/gu2c_PCS
+https://lnkd.in/p/gdabtPEB
+https://lnkd.in/p/ghrKJBbp
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ## May
@@ -207,6 +236,10 @@ I spent most of the year working on a Python/Django control plane and React UI f
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### PyCon US
+
+<!--
+https://lnkd.in/p/g4XXj4mB
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -244,15 +277,34 @@ I spent most of the year working on a Python/Django control plane and React UI f
 
 ### PyCon US Recap
 
+<!--
+https://lnkd.in/p/gjTHEB_n
+https://lnkd.in/p/gj8586mr
+https://lnkd.in/p/g9BGWVZv
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### DSF Member of the Month
+
+<!--
+https://lnkd.in/p/gZVEsdG6
+https://lnkd.in/p/gejAwWtW
+https://lnkd.in/p/gcKXRDC7
+
+13th time
+https://lnkd.in/p/gH4BNfrU
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ## August
 
 ### DjangoCon US
+
+<!--
+https://lnkd.in/p/geX8AaZn
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -271,6 +323,13 @@ I spent most of the year working on a Python/Django control plane and React UI f
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Employee Appreciation Week
+
+<!--
+https://lnkd.in/p/gyFBJkg9
+https://lnkd.in/p/gf6b9rfn
+https://lnkd.in/p/gKWkkQmp
+https://lnkd.in/p/g6-iWJXY
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -310,6 +369,10 @@ I spent most of the year working on a Python/Django control plane and React UI f
 
 #### Skin Cancer Exam
 
+<!--
+https://lnkd.in/p/gJQBVecz
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Wellness Screening
@@ -322,9 +385,18 @@ I spent most of the year working on a Python/Django control plane and React UI f
 
 ### Meeting Tyson Chandler
 
+<!--
+https://lnkd.in/p/gx5XTnD6
+https://lnkd.in/p/g_VKaUhU
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Bagpipes
+
+<!--
+https://lnkd.in/p/gaw2jpe6
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -420,6 +492,10 @@ I spent most of the year working on a Python/Django control plane and React UI f
 
 ## December
 
+<!--
+https://lnkd.in/p/gd8WKiUG
+-->
+
 ### Christmas in Plano
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
@@ -446,6 +522,8 @@ I spent most of the year working on a Python/Django control plane and React UI f
 
 
 <!--
+https://lnkd.in/p/g4X8pBQt
+
 - [Looking Ahead to Next Year](#looking-ahead-to-next-year)
     - [Jamie Dimon Plano Townhall](#jamie-dimon-plano-townhall)
     - [Gym](#gym)
