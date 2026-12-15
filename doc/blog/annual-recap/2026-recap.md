@@ -157,14 +157,6 @@ https://lnkd.in/p/gNrpEMni
 
 ## February
 
-### Chinese New Year Celebration
-
-<!--
-https://lnkd.in/p/gVJe-wuV
--->
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
 ### Apartment Hunting for Mom
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
@@ -199,18 +191,6 @@ https://lnkd.in/p/gpCA8Tbf
 
 ## April
 
-### Grapevine
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Esparaza's
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Downtown
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
 #### Meeting Lovina Zook
 
 ![](2026-recap-images/lovina-zook-and-me.jpg)
@@ -219,10 +199,6 @@ https://lnkd.in/p/gpCA8Tbf
 https://lnkd.in/p/g-hgpPfA
 https://lnkd.in/p/gNijnHh4
 -->
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Sea Life Aquarium
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -260,10 +236,6 @@ https://lnkd.in/p/ghrKJBbp
 <!--
 https://lnkd.in/p/g4XXj4mB
 -->
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-### Happy Hour
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -435,16 +407,6 @@ https://lnkd.in/p/g_VKaUhU
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-### Bagpipes
-
-![](2026-recap-images/plano-firefighters-pipes-and-drums.jpg)
-
-<!--
-https://lnkd.in/p/gaw2jpe6
--->
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
 ### Houston Trip
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
@@ -604,25 +566,62 @@ https://lnkd.in/p/gd8WKiUG
 
 ## More Favorite Snapshots Throughout The Year
 
-
-![](2026-recap-images/artwork-from-stranger-things.jpg)
+### Chinese New Year Celebration
 
 <!--
-![](2026-recap-images/beware-of-the-phog.jpg)
+https://lnkd.in/p/gVJe-wuV
 -->
 
-![](2026-recap-images/german-food.jpg)
-![](2026-recap-images/grace-under-pressure.jpg)
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Grapevine
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Esparaza's
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Downtown
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Sea Life Aquarium
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Happy Hour
+
+![](2026-recap-images/suganya-party.jpg)
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Bagpipes
+
+![](2026-recap-images/plano-firefighters-pipes-and-drums.jpg)
 
 <!--
+https://lnkd.in/p/gaw2jpe6
+-->
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+
+<!--
+![](2026-recap-images/artwork-from-stranger-things.jpg)
+![](2026-recap-images/beware-of-the-phog.jpg)
+![](2026-recap-images/grace-under-pressure.jpg)
 ![](2026-recap-images/hanging-of-the-greens-chili-and-cinnamon-roll.jpg)
 -->
 
 ![](2026-recap-images/jpmc-go-to-salad.jpg)
+<!--
 ![](2026-recap-images/jpmc-sushi.jpg)
+-->
 ![](2026-recap-images/lala-land-banana-cloud-latte-with-matcha.jpg)
 ![](2026-recap-images/las-vegas-airport.jpg)
 
+![](2026-recap-images/german-food.jpg)
 ![](2026-recap-images/aunti-ems-battle-of-the-desserts.jpg)
 ![](2026-recap-images/lawrence-j-and-s-coffee-good.jpg)
 ![](2026-recap-images/lulus-latin-food-duro-tacos.jpg)
@@ -637,7 +636,6 @@ https://lnkd.in/p/gd8WKiUG
 ![](2026-recap-images/outside.jpg)
 
 ![](2026-recap-images/someone-chose-violence-today.jpg)
-![](2026-recap-images/suganya-party.jpg)
 ![](2026-recap-images/wichita-airport-hotel-room.jpg)
 
 <!--
