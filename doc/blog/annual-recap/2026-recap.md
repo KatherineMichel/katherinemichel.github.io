@@ -183,12 +183,6 @@ https://lnkd.in/p/gpCA8Tbf
 
 ### Retirement Planning for Mom
 
-![](2026-recap-images/retirement-dinner.jpg)
-![](2026-recap-images/retirement-mom-and-michelle.jpg)
-![](2026-recap-images/retirement-mom-with-gifts.jpg)
-![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
-![](2026-recap-images/mom-and-her-exercise-friends.jpg)
-
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Vitamix
@@ -287,9 +281,18 @@ https://lnkd.in/p/g4XXj4mB
 
 ### Mom's Retirement
 
+![](2026-recap-images/retirement-dinner.jpg)
+<!--
+![](2026-recap-images/retirement-mom-and-michelle.jpg)
+-->
+![](2026-recap-images/retirement-mom-with-gifts.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Mom's Move
+
+![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
+![](2026-recap-images/mom-and-her-exercise-friends.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
