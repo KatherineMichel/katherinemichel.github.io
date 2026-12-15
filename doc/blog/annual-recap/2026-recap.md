@@ -147,7 +147,9 @@ https://lnkd.in/p/gG7VVBAS
 
 ![](2026-recap-images/flat-lennon-dear-aunt-kati.jpg)
 ![](2026-recap-images/flat-lennon-jpmc.jpg)
+<!--
 ![](2026-recap-images/flat-lennon-chinese-near-year.jpg)
+-->
 
 <!--
 https://lnkd.in/p/gNrpEMni
@@ -182,8 +184,11 @@ https://lnkd.in/p/gpCA8Tbf
 ![](2026-recap-images/vitamix-fruit.jpg)
 
 ![](2026-recap-images/vitamix-cherry-smoothie.jpg)
+
+<!--
 ![](2026-recap-images/vitamix-grapes.jpg)
 ![](2026-recap-images/vitamix-grapejuice.jpg)
+-->
 
 ![](2026-recap-images/vitamix-pizza.jpg)
 
@@ -216,7 +221,7 @@ https://lnkd.in/p/gNijnHh4
 
 ![](2026-recap-images/southwest-wheel-well.jpg)
 
-<!
+<!--
 https://lnkd.in/p/gvtNpWbp
 https://lnkd.in/p/gu2c_PCS
 https://lnkd.in/p/gdabtPEB
