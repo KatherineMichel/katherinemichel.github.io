@@ -76,6 +76,7 @@ Table of Contents
         - [Ladonna](#ladonna)
         - [Mom's Class Reunion](#)
         - [Max's Funeral](#)
+        - [A Stroll Down Memory Lane](#a-stroll-down-memory-lane)
     - [Mary's 80th Birthday](#)
     - [REVSYS](#revsys)
     - [Thanksgiving](#thanksgiving)
@@ -493,9 +494,14 @@ https://lnkd.in/p/g_VKaUhU
 
 #### Max's Funeral
 
+![](2026-recap-images/hoisington-full-military-rights.jpg)
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### A Stroll Down Memory Lane
+
 ![](2026-recap-images/hoisington-grandma-and-grandpas-house.jpg)
 ![](2026-recap-images/hoisington-grandma-knights-house.jpg)
-![](2026-recap-images/hoisington-full-military-rights.jpg)
 ![](2026-recap-images/hoisington-markel-graves.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
