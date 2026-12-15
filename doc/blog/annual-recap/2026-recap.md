@@ -388,6 +388,8 @@ https://lnkd.in/p/g6-iWJXY
 
 ### Steamboat Arabia Museum
 
+![](2026-recap-images/steamboat-arabia-museum-david-hawley-me-mom.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Hip Replacement
