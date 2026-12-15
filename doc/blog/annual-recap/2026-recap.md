@@ -281,6 +281,8 @@ https://lnkd.in/p/g4XXj4mB
 
 ### Mom's Retirement
 
+![](2026-recap-images/mom-at-the-organ.jpg)
+
 ![](2026-recap-images/retirement-dinner.jpg)
 <!--
 ![](2026-recap-images/retirement-mom-and-michelle.jpg)
@@ -293,6 +295,8 @@ https://lnkd.in/p/g4XXj4mB
 
 ![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
 ![](2026-recap-images/mom-and-her-exercise-friends.jpg)
+![](2026-recap-images/moms-stroganoff.jpg)
+![](2026-recap-images/mom-with-classic-car.jpeg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -526,9 +530,10 @@ https://lnkd.in/p/gaw2jpe6
 
 ### REVSYS
 
-![](2026-recap-images/revsys-frankie-and-python.jpg)
 ![](2026-recap-images/revsys-me-and-jeff.jpg)
+
 ![](2026-recap-images/revsys-me-with-a-python.jpg)
+![](2026-recap-images/revsys-frankie-and-python.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -600,27 +605,33 @@ https://lnkd.in/p/gd8WKiUG
 
 ![](2026-recap-images/artwork-from-stranger-things.jpg)
 
-![](2026-recap-images/aunti-ems-battle-of-the-desserts.jpg)
+<!--
 ![](2026-recap-images/beware-of-the-phog.jpg)
+-->
 
 ![](2026-recap-images/german-food.jpg)
 ![](2026-recap-images/grace-under-pressure.jpg)
+
+<!--
 ![](2026-recap-images/hanging-of-the-greens-chili-and-cinnamon-roll.jpg)
+-->
 
 ![](2026-recap-images/jpmc-go-to-salad.jpg)
 ![](2026-recap-images/jpmc-sushi.jpg)
 ![](2026-recap-images/lala-land-banana-cloud-latte-with-matcha.jpg)
 ![](2026-recap-images/las-vegas-airport.jpg)
 
+![](2026-recap-images/aunti-ems-battle-of-the-desserts.jpg)
 ![](2026-recap-images/lawrence-j-and-s-coffee-good.jpg)
-![](2026-recap-images/lawrence-j-and-s-coffee.jpg)
-![](2026-recap-images/lawrence-tech-guild.jpg)
 ![](2026-recap-images/lulus-latin-food-duro-tacos.jpg)
-
-![](2026-recap-images/mom-at-the-organ.jpg)
-![](2026-recap-images/mom-with-classic-car.jpeg)
-![](2026-recap-images/moms-stroganoff.jpg)
 ![](2026-recap-images/morning-fog-matcha-latte.jpg)
+
+<!--
+![](2026-recap-images/lawrence-j-and-s-coffee.jpg)
+-->
+
+![](2026-recap-images/lawrence-tech-guild.jpg)
+
 ![](2026-recap-images/outside.jpg)
 
 ![](2026-recap-images/someone-chose-violence-today.jpg)
