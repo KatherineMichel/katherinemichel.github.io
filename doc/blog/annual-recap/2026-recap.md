@@ -94,7 +94,6 @@ Table of Contents
         - [CFP Holiday Party in Legacy West](#cfp-holiday-party-in-legacy-west)
         - [Meeting a Real Reindeer](#meeting-a-real-reindeer)
         - [Plano Caching Get Together](#plano-caching-get-together)
-        - [Tandy and Friends Christmas Vespers](#tandy-and-friiends-christmas-vespers)
     - [JPMorganChase Advent of Code Texas Leadership](#jpmorganchase-advent-of-code-leadership)
 - [Looking Ahead to Next Year](#looking-ahead-to-next-year)
     - [Jamie Dimon Plano Townhall](#jamie-dimon-plano-townhall)
@@ -139,12 +138,327 @@ I spent most of the year working on a Python/Django control plane and React UI f
 
 ## January 
 
-### Christmas on New Year's Eve
+### Flat Lennon
 
-Christmas on New Year's holiday in Lawrence brought Wicked movie, taco bar, gift exchange, and noisemakers and champagne when the ball dropped. 
-      
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+## February
+
+### Chinese New Year Celebration
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Apartment Hunting for Mom
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+## March
+
+### Texas Tuesday Longhorn
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Retirement Planning for Mom
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Vitamix
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+## April
+
+### Grapevine
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Esparaza's
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Downtown
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Meeting Lovina Zook
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Sea Life Aquarium
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Meow Wolf
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Getting to Know My Vitamix
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Southwest Headquarters Tour
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+## May
+
+### Number One on Hacker News
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### PyCon US
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Happy Hour
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+## June
+
+### Mega Backdoor Roth
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Summer Fun for My Nieces
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Mom's Retirement
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Mom's Move
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Chris Took Over Photo Scanning
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+## July
+
+### Niece's Gymnastics Fundraiser
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### PyCon US Recap
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### DSF Member of the Month
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+## August
+
+### DjangoCon US
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+## September
+
+### Commit Your Code Conference
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Lawrence
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### New Orleans Trip
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Employee Appreciation Week
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Lawrence
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Lawrence Tech Guild
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Paul Michel
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+## October
+
+### Steamboat Arabia Museum
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Hip Replacement
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Wellness
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Annual Physical
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Coronary Artery Calcification Score
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Skin Cancer Exam
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Wellness Screening
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Stanford Probability for AI
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Meeting Tyson Chandler
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Bagpipes
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Houston Trip
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### NASA Johnson Space Center
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Space City Tacos
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Houston Museum of Natural Science
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Houston Museum of Fine Arts
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+## November
+
+### Birthday
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Salina Trip
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Cozy Inn
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Glory Hallelujah
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Rosemary's Reunion
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Ladonna
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Mom's Class Reunion
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Max's Funeral
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Mary's 80th Birthday
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Thanksgiving
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### REVSYS
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Fun in Downtown Lawrence
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Blue Santa Carriage Ride
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Eldridge Hotel Ghost Stories
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Be the Light Carousel of Hope Ride
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Tandy and Friends Christmas Vespers
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### JPMorganChase Four Year Work Anniversary
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+## December
+
+### Christmas in Plano
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### CFP Holiday Party in Legacy West
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Meeting a Real Reindeer
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Plano Caching Get Together
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### JPMorganChase Advent of Code Texas Leadership
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+## Looking Ahead to Next Year
+
+## More Favorite Snapshots Throughout The Year
+
+
+<!--
+- [Looking Ahead to Next Year](#looking-ahead-to-next-year)
+    - [Jamie Dimon Plano Townhall](#jamie-dimon-plano-townhall)
+    - [Gym](#gym)
+    - [Vonda Wright's Unbreakable](#vonda-wrights-unbreakable)
+    - [Vonda Wright's Building Better Bone](#vonda-wrights-building-better-bone)
+    - [Favorite Restaurants](#favorite-restaurants)
+    - [Featured Three Times in Django News](#featured-three-times-in-django-news)
+    - [JPMorganChase Financial Advisor](#jpmorganchase-financial-advisor)
+-->
+
+<!--
+Christmas on New Year's holiday in Lawrence brought Wicked movie, taco bar, gift exchange, and noisemakers and champagne when the ball dropped. 
+      
 ## March
 
 ### Texas Tuesday Longhorn
@@ -308,12 +622,6 @@ After ~8 years on the DEFNA Board, I stepped down. This [thank you from the boar
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ## July
-
-<!--
-### Training Recap Presentation
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
--->
 
 ### Eating Clean
 
@@ -835,3 +1143,4 @@ After years of occasionally eating in a nearby restaurant, mom and I finally dro
 A gorgeous amaryllis
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
+-->
