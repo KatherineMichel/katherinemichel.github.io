@@ -23,7 +23,7 @@ Table of Contents
     - [Vitamix](#vitamix)
 - [April](#april)
     - [Meeting Lovina Zook](#meeting-lovina-zook)
-    - [Getting to Know My Vitamix](#getting-to-know-my-vitamix)
+    - [Meow Wolf](#meow-wolf)
     - [Southwest Headquarters Tour](#southwest-headquarters-tour)
 - [May](#may)
     - [Number One on Hacker News](#number-one-on-hacker-news)
@@ -196,7 +196,7 @@ https://lnkd.in/p/gpCA8Tbf
 
 ## April
 
-#### Meeting Lovina Zook
+### Meeting Lovina Zook
 
 ![](2026-recap-images/lovina-zook-and-me.jpg)
 
@@ -207,13 +207,9 @@ https://lnkd.in/p/gNijnHh4
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-#### Meow Wolf
+### Meow Wolf
 
 ![](2026-recap-images/meow-wolf-me.jpg)
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-### Getting to Know My Vitamix
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
