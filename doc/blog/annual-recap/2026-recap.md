@@ -107,77 +107,32 @@ Table of Contents
     - [Bagpipes](#bagpipes)
 
 ![](2026-recap-images/artwork-from-stranger-things.jpg)
+
 ![](2026-recap-images/aunti-ems-battle-of-the-desserts.jpg)
 ![](2026-recap-images/beware-of-the-phog.jpg)
-![](2026-recap-images/christmas-me-and-reindeer.jpg)
-![](2026-recap-images/eldridge-hotel-ghost-stories.jpg)
-![](2026-recap-images/eldridge-hotel-room-506.jpg)
-![](2026-recap-images/flat-lennon-chinese-near-year.jpg)
-![](2026-recap-images/flat-lennon-dear-aunt-kati.jpg)
-![](2026-recap-images/flat-lennon-jpmc.jpg)
-![](2026-recap-images/fumc-christmas-vespers.jpg)
-![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
-![](2026-recap-images/fumc-thanksgiving-dinner.jpg)
+
 ![](2026-recap-images/german-food.jpg)
 ![](2026-recap-images/grace-under-pressure.jpg)
 ![](2026-recap-images/hanging-of-the-greens-chili-and-cinnamon-roll.jpg)
-![](2026-recap-images/hoisington-full-military-rights.jpg)
-![](2026-recap-images/hoisington-grandma-and-grandpas-house.jpg)
-![](2026-recap-images/hoisington-grandma-knights-house.jpg)
-![](2026-recap-images/hoisington-markel-graves.jpg)
-![](2026-recap-images/jpmc-employee-appreciation-week-street-art.jpg)
+
 ![](2026-recap-images/jpmc-go-to-salad.jpg)
-![](2026-recap-images/jpmc-me-and-tyson-chandler.jpg)
-![](2026-recap-images/jpmc-me-with-a-longhorn.jpg)
 ![](2026-recap-images/jpmc-sushi.jpg)
 ![](2026-recap-images/lala-land-banana-cloud-latte-with-matcha.jpg)
 ![](2026-recap-images/las-vegas-airport.jpg)
-![](2026-recap-images/lawrence-carousel.jpg)
-![](2026-recap-images/lawrence-carriage-ride.jpg)
+
 ![](2026-recap-images/lawrence-j-and-s-coffee-good.jpg)
 ![](2026-recap-images/lawrence-j-and-s-coffee.jpg)
 ![](2026-recap-images/lawrence-tech-guild.jpg)
-![](2026-recap-images/lovina-zook-and-me.jpg)
 ![](2026-recap-images/lulus-latin-food-duro-tacos.jpg)
-![](2026-recap-images/marys-80th-birthday-aunt-jeri-jan-kirsten-me-chris.jpg)
-![](2026-recap-images/me-grandma-and-grandpa-color-corrected.jpeg)
-![](2026-recap-images/me-grandma-and-grandpa-original.jpeg)
-![](2026-recap-images/meow-wolf-me.jpg)
-![](2026-recap-images/mom-and-her-exercise-friends.jpg)
+
 ![](2026-recap-images/mom-at-the-organ.jpg)
 ![](2026-recap-images/mom-with-classic-car.jpeg)
 ![](2026-recap-images/moms-stroganoff.jpg)
 ![](2026-recap-images/morning-fog-matcha-latte.jpg)
-![](2026-recap-images/my-birthday-at-palermos.jpg)
-![](2026-recap-images/my-birthday-silas-and-maddys.jpg)
 ![](2026-recap-images/outside.jpg)
-![](2026-recap-images/plano-firefighters-pipes-and-drums.jpg)
-
-![](2026-recap-images/retirement-dinner.jpg)
-![](2026-recap-images/retirement-mom-and-michelle.jpg)
-![](2026-recap-images/retirement-mom-with-gifts.jpg)
-
-![](2026-recap-images/revsys-frankie-and-python.jpg)
-![](2026-recap-images/revsys-me-and-jeff.jpg)
-![](2026-recap-images/revsys-me-with-a-python.jpg)
-
-![](2026-recap-images/salina-class-reunion.jpg)
-![](2026-recap-images/salina-me-and-glory.jpg)
-![](2026-recap-images/salina-me-and-mom.jpg)
-![](2026-recap-images/salina-me-in-front-of-cozy-inn.jpg)
-![](2026-recap-images/salina-me-rosemary-and-patti.jpg)
-![](2026-recap-images/salina-rosemarys-dinner.jpg)
 
 ![](2026-recap-images/someone-chose-violence-today.jpg)
-![](2026-recap-images/southwest-wheel-well.jpg)
 ![](2026-recap-images/suganya-party.jpg)
-![](2026-recap-images/summer-fun-decor.jpg)
-![](2026-recap-images/thanksgiving-seafood-boil.jpg)
-![](2026-recap-images/vitamix-cherry-smoothie.jpg)
-![](2026-recap-images/vitamix-fruit.jpg)
-![](2026-recap-images/vitamix-grapejuice.jpg)
-![](2026-recap-images/vitamix-grapes.jpg)
-![](2026-recap-images/vitamix-pizza.jpg)
 ![](2026-recap-images/wichita-airport-hotel-room.jpg)
 
 <!--
@@ -219,6 +174,10 @@ https://lnkd.in/p/gG7VVBAS
 
 ### Flat Lennon
 
+![](2026-recap-images/flat-lennon-dear-aunt-kati.jpg)
+![](2026-recap-images/flat-lennon-jpmc.jpg)
+![](2026-recap-images/flat-lennon-chinese-near-year.jpg)
+
 <!--
 https://lnkd.in/p/gNrpEMni
 -->
@@ -243,6 +202,8 @@ https://lnkd.in/p/gVJe-wuV
 
 ### Texas Tuesday Longhorn
 
+![](2026-recap-images/jpmc-me-with-a-longhorn.jpg)
+
 <!--
 https://lnkd.in/p/gpCA8Tbf
 -->
@@ -251,9 +212,23 @@ https://lnkd.in/p/gpCA8Tbf
 
 ### Retirement Planning for Mom
 
+![](2026-recap-images/retirement-dinner.jpg)
+![](2026-recap-images/retirement-mom-and-michelle.jpg)
+![](2026-recap-images/retirement-mom-with-gifts.jpg)
+![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
+![](2026-recap-images/mom-and-her-exercise-friends.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Vitamix
+
+![](2026-recap-images/vitamix-fruit.jpg)
+
+![](2026-recap-images/vitamix-cherry-smoothie.jpg)
+![](2026-recap-images/vitamix-grapes.jpg)
+![](2026-recap-images/vitamix-grapejuice.jpg)
+
+![](2026-recap-images/vitamix-pizza.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -273,6 +248,8 @@ https://lnkd.in/p/gpCA8Tbf
 
 #### Meeting Lovina Zook
 
+![](2026-recap-images/lovina-zook-and-me.jpg)
+
 <!--
 https://lnkd.in/p/g-hgpPfA
 https://lnkd.in/p/gNijnHh4
@@ -286,6 +263,8 @@ https://lnkd.in/p/gNijnHh4
 
 #### Meow Wolf
 
+![](2026-recap-images/meow-wolf-me.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Getting to Know My Vitamix
@@ -293,6 +272,8 @@ https://lnkd.in/p/gNijnHh4
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Southwest Headquarters Tour
+
+![](2026-recap-images/southwest-wheel-well.jpg)
 
 <!
 https://lnkd.in/p/gvtNpWbp
@@ -329,6 +310,8 @@ https://lnkd.in/p/g4XXj4mB
 
 ### Summer Fun for My Nieces
 
+![](2026-recap-images/summer-fun-decor.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Mom's Retirement
@@ -340,6 +323,9 @@ https://lnkd.in/p/g4XXj4mB
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Chris Took Over Photo Scanning
+
+![](2026-recap-images/me-grandma-and-grandpa-color-corrected.jpeg)
+![](2026-recap-images/me-grandma-and-grandpa-original.jpeg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -398,6 +384,7 @@ https://lnkd.in/p/geX8AaZn
 
 ### Employee Appreciation Week
 
+![](2026-recap-images/jpmc-employee-appreciation-week-street-art.jpg)
 <!--
 https://lnkd.in/p/gyFBJkg9
 https://lnkd.in/p/gf6b9rfn
@@ -459,6 +446,8 @@ https://lnkd.in/p/gJQBVecz
 
 ### Meeting Tyson Chandler
 
+![](2026-recap-images/jpmc-me-and-tyson-chandler.jpg)
+
 <!--
 https://lnkd.in/p/gx5XTnD6
 https://lnkd.in/p/g_VKaUhU
@@ -467,6 +456,8 @@ https://lnkd.in/p/g_VKaUhU
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Bagpipes
+
+![](2026-recap-images/plano-firefighters-pipes-and-drums.jpg)
 
 <!--
 https://lnkd.in/p/gaw2jpe6
@@ -498,6 +489,9 @@ https://lnkd.in/p/gaw2jpe6
 
 ### Birthday
 
+![](2026-recap-images/my-birthday-at-palermos.jpg)
+![](2026-recap-images/my-birthday-silas-and-maddys.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Salina Trip
@@ -506,13 +500,20 @@ https://lnkd.in/p/gaw2jpe6
 
 #### Cozy Inn
 
+![](2026-recap-images/salina-me-in-front-of-cozy-inn.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Glory Hallelujah
 
+![](2026-recap-images/salina-me-and-glory.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Rosemary's Reunion
+
+![](2026-recap-images/salina-me-rosemary-and-patti.jpg)
+![](2026-recap-images/salina-rosemarys-dinner.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -522,21 +523,38 @@ https://lnkd.in/p/gaw2jpe6
 
 #### Mom's Class Reunion
 
+![](2026-recap-images/salina-class-reunion.jpg)
+![](2026-recap-images/salina-me-and-mom.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Max's Funeral
+
+![](2026-recap-images/hoisington-grandma-and-grandpas-house.jpg)
+![](2026-recap-images/hoisington-grandma-knights-house.jpg)
+![](2026-recap-images/hoisington-full-military-rights.jpg)
+![](2026-recap-images/hoisington-markel-graves.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Mary's 80th Birthday
 
+![](2026-recap-images/marys-80th-birthday-aunt-jeri-jan-kirsten-me-chris.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Thanksgiving
 
+![](2026-recap-images/fumc-thanksgiving-dinner.jpg)
+![](2026-recap-images/thanksgiving-seafood-boil.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### REVSYS
+
+![](2026-recap-images/revsys-frankie-and-python.jpg)
+![](2026-recap-images/revsys-me-and-jeff.jpg)
+![](2026-recap-images/revsys-me-with-a-python.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -546,17 +564,26 @@ https://lnkd.in/p/gaw2jpe6
 
 #### Blue Santa Carriage Ride
 
+![](2026-recap-images/lawrence-carriage-ride.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Eldridge Hotel Ghost Stories
+
+![](2026-recap-images/eldridge-hotel-ghost-stories.jpg)
+![](2026-recap-images/eldridge-hotel-room-506.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Be the Light Carousel of Hope Ride
 
+![](2026-recap-images/lawrence-carousel.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Tandy and Friends Christmas Vespers
+
+![](2026-recap-images/fumc-christmas-vespers.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -579,6 +606,8 @@ https://lnkd.in/p/gd8WKiUG
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Meeting a Real Reindeer
+
+![](2026-recap-images/christmas-me-and-reindeer.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
