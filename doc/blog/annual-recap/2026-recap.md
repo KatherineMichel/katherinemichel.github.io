@@ -106,35 +106,6 @@ Table of Contents
     - [Happy Hour](#happy-hour)
     - [Bagpipes](#bagpipes)
 
-![](2026-recap-images/artwork-from-stranger-things.jpg)
-
-![](2026-recap-images/aunti-ems-battle-of-the-desserts.jpg)
-![](2026-recap-images/beware-of-the-phog.jpg)
-
-![](2026-recap-images/german-food.jpg)
-![](2026-recap-images/grace-under-pressure.jpg)
-![](2026-recap-images/hanging-of-the-greens-chili-and-cinnamon-roll.jpg)
-
-![](2026-recap-images/jpmc-go-to-salad.jpg)
-![](2026-recap-images/jpmc-sushi.jpg)
-![](2026-recap-images/lala-land-banana-cloud-latte-with-matcha.jpg)
-![](2026-recap-images/las-vegas-airport.jpg)
-
-![](2026-recap-images/lawrence-j-and-s-coffee-good.jpg)
-![](2026-recap-images/lawrence-j-and-s-coffee.jpg)
-![](2026-recap-images/lawrence-tech-guild.jpg)
-![](2026-recap-images/lulus-latin-food-duro-tacos.jpg)
-
-![](2026-recap-images/mom-at-the-organ.jpg)
-![](2026-recap-images/mom-with-classic-car.jpeg)
-![](2026-recap-images/moms-stroganoff.jpg)
-![](2026-recap-images/morning-fog-matcha-latte.jpg)
-![](2026-recap-images/outside.jpg)
-
-![](2026-recap-images/someone-chose-violence-today.jpg)
-![](2026-recap-images/suganya-party.jpg)
-![](2026-recap-images/wichita-airport-hotel-room.jpg)
-
 <!--
 ![](2025-recap-images/building-f-entryway.jpg)
 
@@ -623,6 +594,35 @@ https://lnkd.in/p/gd8WKiUG
 
 ## More Favorite Snapshots Throughout The Year
 
+
+![](2026-recap-images/artwork-from-stranger-things.jpg)
+
+![](2026-recap-images/aunti-ems-battle-of-the-desserts.jpg)
+![](2026-recap-images/beware-of-the-phog.jpg)
+
+![](2026-recap-images/german-food.jpg)
+![](2026-recap-images/grace-under-pressure.jpg)
+![](2026-recap-images/hanging-of-the-greens-chili-and-cinnamon-roll.jpg)
+
+![](2026-recap-images/jpmc-go-to-salad.jpg)
+![](2026-recap-images/jpmc-sushi.jpg)
+![](2026-recap-images/lala-land-banana-cloud-latte-with-matcha.jpg)
+![](2026-recap-images/las-vegas-airport.jpg)
+
+![](2026-recap-images/lawrence-j-and-s-coffee-good.jpg)
+![](2026-recap-images/lawrence-j-and-s-coffee.jpg)
+![](2026-recap-images/lawrence-tech-guild.jpg)
+![](2026-recap-images/lulus-latin-food-duro-tacos.jpg)
+
+![](2026-recap-images/mom-at-the-organ.jpg)
+![](2026-recap-images/mom-with-classic-car.jpeg)
+![](2026-recap-images/moms-stroganoff.jpg)
+![](2026-recap-images/morning-fog-matcha-latte.jpg)
+![](2026-recap-images/outside.jpg)
+
+![](2026-recap-images/someone-chose-violence-today.jpg)
+![](2026-recap-images/suganya-party.jpg)
+![](2026-recap-images/wichita-airport-hotel-room.jpg)
 
 <!--
 https://lnkd.in/p/g4X8pBQt
