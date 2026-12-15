@@ -22,8 +22,12 @@ Table of Contents
     - [Retirement Planning for Mom](#retirement-planning-for-mom)
     - [Vitamix](#vitamix)
 - [April](#april)
-    - [Meeting Lovina Zook](#meeting-lovina-zook)
-    - [Meow Wolf](#meow-wolf)
+    - [Grapevine](#grapevine)
+        - [Esparaza's](#)
+        - [Downtown](#downtown)
+        - [Meeting Lovina Zook](#meeting-lovina-zook)
+        - [Sea Life Aquarium](#sea-life-aquarium)
+        - [Meow Wolf](#meow-wolf)
     - [Southwest Headquarters Tour](#southwest-headquarters-tour)
 - [May](#may)
     - [Number One on Hacker News](#number-one-on-hacker-news)
@@ -73,8 +77,8 @@ Table of Contents
         - [Mom's Class Reunion](#)
         - [Max's Funeral](#)
     - [Mary's 80th Birthday](#)
-    - [Thanksgiving](#thanksgiving)
     - [REVSYS](#revsys)
+    - [Thanksgiving](#thanksgiving)
     - [Fun in Downtown Lawrence](#fun-in-downtown-lawrence)
         - [Blue Santa Carriage Ride](#blue-santa-carriage-ride)
         - [Eldridge Hotel Ghost Stories](#eldridge-hotel-ghost-stories)
@@ -196,6 +200,18 @@ https://lnkd.in/p/gpCA8Tbf
 
 ## April
 
+### Grapevine
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Esparaza's
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Downtown
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 ### Meeting Lovina Zook
 
 ![](2026-recap-images/lovina-zook-and-me.jpg)
@@ -207,7 +223,11 @@ https://lnkd.in/p/gNijnHh4
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-### Meow Wolf
+#### Sea Life Aquarium
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Meow Wolf
 
 ![](2026-recap-images/meow-wolf-me.jpg)
 
@@ -486,19 +506,19 @@ https://lnkd.in/p/g_VKaUhU
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-### Thanksgiving
-
-![](2026-recap-images/fumc-thanksgiving-dinner.jpg)
-![](2026-recap-images/thanksgiving-seafood-boil.jpg)
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
 ### REVSYS
 
 ![](2026-recap-images/revsys-me-and-jeff.jpg)
 
 ![](2026-recap-images/revsys-me-with-a-python.jpg)
 ![](2026-recap-images/revsys-frankie-and-python.jpg)
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Thanksgiving
+
+![](2026-recap-images/fumc-thanksgiving-dinner.jpg)
+![](2026-recap-images/thanksgiving-seafood-boil.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -567,6 +587,7 @@ https://lnkd.in/p/gd8WKiUG
 
 ## More Favorite Snapshots Throughout The Year
 
+
 ### Chinese New Year Celebration
 
 <!--
@@ -575,21 +596,6 @@ https://lnkd.in/p/gVJe-wuV
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-### Grapevine
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-### Esparaza's
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-### Downtown
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-### Sea Life Aquarium
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Happy Hour
 
