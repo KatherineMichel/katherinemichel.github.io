@@ -232,9 +232,18 @@ When my PyCon US 2024 recap made it to #2, I was shut out from #1 by Tim Bray's 
 
 I finally got my #1. 
 
+<!--
+The cherry on top was that Guido himself whom I first met at a conference
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### PyCon US
+
+I was blessed to be able to attend PyCon US 2026. 
+
+![](2026-recap-images/its-a-week-out-from-my-pycon-us-experience.png)
+I am as inspired as ever
 
 <!--
 https://lnkd.in/p/g4XXj4mB
@@ -290,7 +299,7 @@ Mom with retirement gifts
 
 ### Mom's Move
 
-At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state. Mom quickly re-joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. 
+At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state, retiring from Reuter in 2001 and FUMC in 2006. Mom quickly re-joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. 
 
 ![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
 Dan and mom
@@ -325,6 +334,8 @@ Original version
 ## July
 
 ### Niece's Gymnastics Fundraiser
+
+I've been blessed to be able to financially sponsor my niece's love of gymnastics. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
