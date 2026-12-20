@@ -28,6 +28,7 @@ Table of Contents
 - [June](#june)
     - [Mega Backdoor Roth](#mega-backdoor-roth)
     - [Summer Fun for My Nieces](#summer-fun-for-my-nieces)
+    - [Mom's Retirement and Move Planning](#)
     - [Mom's Retirement](#)
     - [Mom's Move](#)
     - [Chris Took Over Photo Scanning](#chris-took-over-photo-scanning)
@@ -189,7 +190,7 @@ In August, Lovina reached a national television audience when she was interviewe
 Lovina Zook and me
 
 <!--
-Today was quite a little adventure in Grapevine, Texas: I ate a delicious lunch at highly rated Esparzas Mexican Restaurant, attended a meet and greet with Lovina Zook, walked around the charming downtown a bit, went to Sea Life Aquarium, and Meow Wolf. Lovina was so fun to meet. I am sure many of you have seen her Amish-style cooking videos on social media. Although she had physical copies of her cookbook there to sign, I had decided to buy her full bundle of digital books. I told her that, and she sent all of them to me for free. She told me she does that when she meets a fan in person. See less
+Today was quite a little adventure in Grapevine, Texas: I ate a delicious lunch at highly rated Esparzas Mexican Restaurant, attended a meet and greet with Lovina Zook, walked around the charming downtown a bit, went to Sea Life Aquarium, and Meow Wolf. Lovina was so fun to meet. I am sure many of you have seen her Amish-style cooking videos on social media. 
 
 https://lnkd.in/p/g-hgpPfA
 https://lnkd.in/p/gNijnHh4
@@ -247,7 +248,7 @@ A favorite bed frame that I bought a niece
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-### Mom's Retirement
+### Mom's Retirement and Move Planning
 
 With my aunt and uncle having passed away in recent years, mom made the difficult decision to retire and move closer to immediate family. 
 
@@ -260,6 +261,10 @@ It was a monumental endeavor, and I personally took the lead to:
 * Coordinate physically packing and moving her
 * Help her to understand what is available in her new city and establish a routine
 * Execute all of this in such a way that mom was at peace and on a timeframe that made the most sense
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Mom's Retirement
 
 ![](2026-recap-images/mom-at-the-organ.jpg)
 Mom at the organ at Pretty Prairie United Methodist Church. She served as organist there for over 25 years and has been a church organist since the 1970s. 
