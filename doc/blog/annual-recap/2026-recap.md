@@ -183,10 +183,14 @@ https://lnkd.in/p/gpCA8Tbf
 
 ### Meeting Lovina Zook
 
+In August, Lovina reached a national television audience when she was interviewed on CBS Sunday Morning. 
+
 ![](2026-recap-images/lovina-zook-and-me.jpg)
 Lovina Zook and me
 
 <!--
+Today was quite a little adventure in Grapevine, Texas: I ate a delicious lunch at highly rated Esparzas Mexican Restaurant, attended a meet and greet with Lovina Zook, walked around the charming downtown a bit, went to Sea Life Aquarium, and Meow Wolf. Lovina was so fun to meet. I am sure many of you have seen her Amish-style cooking videos on social media. Although she had physical copies of her cookbook there to sign, I had decided to buy her full bundle of digital books. I told her that, and she sent all of them to me for free. She told me she does that when she meets a fan in person. See less
+
 https://lnkd.in/p/g-hgpPfA
 https://lnkd.in/p/gNijnHh4
 -->
@@ -236,7 +240,7 @@ In 2026, JPMorganChase began allowing up to $10k in Mega Backdoor Roth 401k cont
 
 ### Summer Fun for My Nieces
 
-My sister's family also moved. I purchased room decor my two nieces picked out, including a bed frame, wall art, area rugs, bean bag chair, black out curtains, and shoe bag. 
+My sister's family moved. I purchased room decor my two nieces picked out, including a bed frame, wall art, area rugs, bean bag chair, black out curtains, and shoe bag. 
 
 ![](2026-recap-images/summer-fun-decor.jpg)
 A favorite bed frame that I bought a niece
@@ -254,7 +258,7 @@ It was a monumental endeavor, and I personally took the lead to:
 * Find an apartment that met our requirements. As an added bonus, she loves it.
 * Research and secure Medicare and Medigap, to ensure she has the coverage that makes sense. This was more complex than I expected.
 * Coordinate physically packing and moving her
-* Help her to understand the new services available to her and establish a routine
+* Help her to understand what is available in her new city and establish a routine
 * Execute all of this in such a way that mom was at peace and on a timeframe that made the most sense
 
 ![](2026-recap-images/mom-at-the-organ.jpg)
@@ -270,8 +274,10 @@ Mom with retirement gifts
 
 ### Mom's Move
 
-![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
 At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state. Mom quickly joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. 
+
+![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
+Dan and mom
 
 ![](2026-recap-images/mom-and-her-exercise-friends.jpg)
 Mom and her new exercise friends at my favorite Lawrence coffee shop, J&S Coffee, having coffee after an exercise session
