@@ -15,19 +15,12 @@ Table of Contents
 - [Work](#work)
 - [January](#january)
     - [Flat Lennon](#flat-lennon)
-- [February](#february)
-    - [Apartment Hunting for Mom](#apartment-hunting-for-mom)
 - [March](#march)
     - [Texas Tuesday Longhorn](#texas-tuesday-longhorn)
-    - [Retirement Planning for Mom](#retirement-planning-for-mom)
     - [Vitamix](#vitamix)
 - [April](#april)
-    - [Grapevine](#grapevine)
-        - [Esparaza's](#)
-        - [Downtown](#downtown)
-        - [Meeting Lovina Zook](#meeting-lovina-zook)
-        - [Sea Life Aquarium](#sea-life-aquarium)
-        - [Meow Wolf](#meow-wolf)
+    - [Meeting Lovina Zook](#meeting-lovina-zook)
+    - [Meow Wolf](#meow-wolf)
     - [Southwest Headquarters Tour](#southwest-headquarters-tour)
 - [May](#may)
     - [Number One on Hacker News](#number-one-on-hacker-news)
@@ -105,9 +98,7 @@ Table of Contents
     - [Grapevine](#grapevine)
         - [Esparaza's](#)
         - [Downtown](#downtown)
-        - [Meeting Lovina Zook](#meeting-lovina-zook)
         - [Sea Life Aquarium](#sea-life-aquarium)
-        - [Meow Wolf](#meow-wolf)
     - [Happy Hour](#happy-hour)
     - [Bagpipes](#bagpipes)
 
@@ -122,22 +113,26 @@ DjangoCon US website and talk topics inspiration list
 
 Disclaimer: the content of this post is a reflection of my life journey and not specific to my work at JPMorganChase.
 
-You can read my [2024 Recap](https://katherinemichel.github.io/blog/annual-recap/2024-recap.html) here. 
+You can read my [2025 Recap](https://katherinemichel.github.io/blog/annual-recap/2025-recap.html) here. 
 
 (this-years-theme)=
 ## This Year's Theme
 
+<!--
 My theme last year was “I finally got organized and..." This year, I enjoyed a greater feeling of stabiity and began to think about taking the foot off the gas more to enjoy life. 
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ## Work
 
+<!--
 It has been another great year for me at JPMorganChase. I am grateful.
 
 I continued working as a software engineer in Infrastructure Platforms, Databases Department.
 
 I spent most of the year working on a Python/Django control plane and React UI for a new Valkey product offering. 
+-->
 
 <!--
 https://lnkd.in/p/gRk3EvfM
@@ -162,12 +157,6 @@ https://lnkd.in/p/gNrpEMni
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-## February
-
-### Apartment Hunting for Mom
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
 ## March
 
 ### Texas Tuesday Longhorn
@@ -177,10 +166,6 @@ https://lnkd.in/p/gNrpEMni
 <!--
 https://lnkd.in/p/gpCA8Tbf
 -->
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-### Retirement Planning for Mom
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -201,18 +186,6 @@ https://lnkd.in/p/gpCA8Tbf
 
 ## April
 
-### Grapevine
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Esparaza's
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Downtown
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
 ### Meeting Lovina Zook
 
 ![](2026-recap-images/lovina-zook-and-me.jpg)
@@ -224,11 +197,7 @@ https://lnkd.in/p/gNijnHh4
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-#### Sea Life Aquarium
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Meow Wolf
+### Meow Wolf
 
 ![](2026-recap-images/meow-wolf-me.jpg)
 
@@ -274,6 +243,12 @@ https://lnkd.in/p/g4XXj4mB
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Mom's Retirement
+
+<!--
+- [February](#february)
+    - [Apartment Hunting for Mom](#apartment-hunting-for-mom)
+    - [Retirement Planning for Mom](#retirement-planning-for-mom)
+-->
 
 ![](2026-recap-images/mom-at-the-organ.jpg)
 
@@ -596,8 +571,7 @@ https://lnkd.in/p/gd8WKiUG
 ## Looking Ahead to Next Year
 
 ## More Favorite Snapshots Throughout The Year
-
-
+      
 ### Chinese New Year Celebration
 
 <!--
@@ -606,6 +580,21 @@ https://lnkd.in/p/gVJe-wuV
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+### Grapevine
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Esparaza's
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Downtown
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+#### Sea Life Aquarium
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Happy Hour
 
