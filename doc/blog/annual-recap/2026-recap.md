@@ -279,8 +279,13 @@ Mom in front of a classic car restored by a congregation member
 
 ### Chris Took Over Photo Scanning
 
+After I scanned tens of thousands of photos on both sides of my family, my brother Chris took over the photo scanning for now. When he saw the amazing results of my FastFoto FF-680W scanner, he even bought the same model for himself. We found more photos when mom moved, including this one. 
+
 ![](2026-recap-images/me-grandma-and-grandpa-color-corrected.jpeg)
+Me with Grandpa Earl and Grandma Doris in Uncle Edward and Aunt Judy's basement on Adams Street in Pretty Prairie. December, 1977. You can see clearly here that I was a strawberry blond. When I was born, Grandpa Earl said, "If we had placed an order, we wouldn't have gotten anything as good as we got." I was loved! 
+
 ![](2026-recap-images/me-grandma-and-grandpa-original.jpeg)
+Original version
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
