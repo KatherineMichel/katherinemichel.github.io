@@ -206,7 +206,12 @@ https://lnkd.in/p/gNijnHh4
 
 ### Southwest Headquarters Tour
 
+After years of flying Southwest to life-changing tech conferences, I had the opportunity to tour the headquarters with a group of fans. It was a full circle moment. It was incredibly fun to observe a full-motion pilot training simulator, witness the network operations center in action, and climb around in a few 737s undergoing maintenance in the TechOps hangar. 
+
+I did a full write-up of my [Southwest Headquarters Tour](https://katherinemichel.github.io/blog/travel/southwest-headquarters-tour-2026.html). 
+
 ![](2026-recap-images/southwest-wheel-well.jpg)
+Me and a few of my new friends, hanging out in wheel wells.
 
 <!--
 https://lnkd.in/p/gvtNpWbp
@@ -220,6 +225,10 @@ https://lnkd.in/p/ghrKJBbp
 ## May
 
 ### Number One on Hacker News
+
+<!--
+Ok, I made it to #1. When my PyCon US 2024 recap made it to #2 a couple years ago, I was shut out from #1 by Tim Bray's sofa parable. It bugged me a little. 
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
