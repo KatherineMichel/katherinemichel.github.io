@@ -47,12 +47,7 @@ Table of Contents
     - [Paul Michel](#paul-michel)
 - [October](#october)
     - [Steamboat Arabia Museum](#steamboat-arabia-museum)
-    - [Hip Replacement](#)
     - [Wellness](#wellness)
-        - [Annual Physical](#annual-physical)
-        - [Coronary Artery Calcification Score](#coronary-artery-calcification-score)
-        - [Skin Cancer Exam](#skin-cancer-exam)
-        - [Wellness Screening](#wellness-screening)
     - [Stanford Probability for AI](#stanford-probability-for-ai)
     - [Meeting Tyson Chandler](#meeting-tyson-chandler)
     - [Houston Trip](#houston-trip)
@@ -248,6 +243,9 @@ https://lnkd.in/p/g4XXj4mB
 - [February](#february)
     - [Apartment Hunting for Mom](#apartment-hunting-for-mom)
     - [Retirement Planning for Mom](#retirement-planning-for-mom)
+
+    - [Hip Replacement](#)
+
 -->
 
 ![](2026-recap-images/mom-at-the-organ.jpg)
@@ -361,14 +359,20 @@ https://lnkd.in/p/g6-iWJXY
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-### Hip Replacement
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
 ### Wellness
 
+<!--
+https://lnkd.in/p/gJQBVecz
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+<!--
+        - [Annual Physical](#annual-physical)
+        - [Coronary Artery Calcification Score](#coronary-artery-calcification-score)
+        - [Skin Cancer Exam](#skin-cancer-exam)
+        - [Wellness Screening](#wellness-screening)
+        
 #### Annual Physical
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
@@ -379,15 +383,12 @@ https://lnkd.in/p/g6-iWJXY
 
 #### Skin Cancer Exam
 
-<!--
-https://lnkd.in/p/gJQBVecz
--->
-
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Wellness Screening
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
+-->
 
 ### Stanford Probability for AI
 
