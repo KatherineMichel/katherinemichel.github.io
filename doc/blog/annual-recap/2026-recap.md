@@ -249,21 +249,32 @@ https://lnkd.in/p/g4XXj4mB
 -->
 
 ![](2026-recap-images/mom-at-the-organ.jpg)
+Mom at the organ at Pretty Prairie United Methodist Church. 
 
 ![](2026-recap-images/retirement-dinner.jpg)
-<!--
-![](2026-recap-images/retirement-mom-and-michelle.jpg)
--->
+Mom's retirement dinner in the fellowship hall
+
 ![](2026-recap-images/retirement-mom-with-gifts.jpg)
+Mom with retirement gifts
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Mom's Move
 
 ![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
+<!--
+At her first Sunday after the move, mom re-connected with fellow organist Dan Abrahamson. Former First United Methodist Church Organist 
+->
+
 ![](2026-recap-images/mom-and-her-exercise-friends.jpg)
+Mom and her new exercise friends having coffee after an exercise session
+
 ![](2026-recap-images/moms-stroganoff.jpg)
+Mom cooked me my favorite meal for the first time in her new apartment
+
+<!--
 ![](2026-recap-images/mom-with-classic-car.jpeg)
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -292,7 +303,13 @@ https://lnkd.in/p/g9BGWVZv
 
 ### DSF Member of the Month
 
+I was honored to be [Django Software Foundation Member of the Month](https://www.djangoproject.com/weblog/2026/jul/29/dsf-member-of-the-month-katherine-michel/). 
+
+As an added bonus, I got to know Sarah Abderemane, my interviewer. DSF Vice President in 2025, Sarah is an important contributors to the Django Project community. Check out her DjangoCon US 2026 talk. 
+
 <!--
+Check out her DjangoCon US 2026 talk.
+
 https://lnkd.in/p/gZVEsdG6
 https://lnkd.in/p/gejAwWtW
 https://lnkd.in/p/gcKXRDC7
@@ -302,8 +319,11 @@ https://lnkd.in/p/gcKXRDC7
 
 ### Featured Thirteen Times in Django News
 
+Django News Newsletter featured my Django Software Foundation Member of the Month interview in [Issue 348](https://django-news.com/archive/issue-348-one-month-until-djangocon-us/). "She shares some insightful thoughts on the current state of Django and where it can go from here, especially around AI."
+
+It inspired me to run some stats. It was the 13th time I've been featured in Django News Newsletter! 
+
 <!--
-13th time
 https://lnkd.in/p/gH4BNfrU
 -->
 
