@@ -229,6 +229,8 @@ https://lnkd.in/p/g4XXj4mB
 
 ### Mega Backdoor Roth
 
+
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Summer Fun for My Nieces
@@ -279,7 +281,9 @@ Mom in front of a classic car restored by a congregation member
 
 ### Chris Took Over Photo Scanning
 
-After I scanned tens of thousands of photos on both sides of my family, my brother Chris took over the photo scanning for now. When he saw the amazing results of my FastFoto FF-680W scanner, he even bought the same model for himself. We found more photos when mom moved, including this one. 
+After I scanned tens of thousands of photos on both sides of my family, my brother Chris took over the photo scanning for now. When he saw the amazing results of my FastFoto FF-680W scanner, he even bought the same model for himself. The FastFoto can quickly scan a large stack of photos, simultaneously producing a scan of the original, a color-corrected version, and a scan of the back of the photo, if it detects handwriting. It's not cheap, but if you have a large number of photos, like we did, it is a highly-quality workhorse that is worth every penny.  
+
+We found more photos when mom moved, including this one that Chris scanned and sent me. 
 
 ![](2026-recap-images/me-grandma-and-grandpa-color-corrected.jpeg)
 Me with Grandpa Earl and Grandma Doris in Uncle Edward and Aunt Judy's basement on Adams Street in Pretty Prairie. December, 1977. You can see clearly here that I was a strawberry blond. When I was born, Grandpa Earl said, "If we had placed an order, we wouldn't have gotten anything as good as we got." I was loved! 
@@ -297,6 +301,8 @@ Original version
 
 ### PyCon US Recap
 
+Although it did not reach the top of Hacker News like my last one did, it was widely read and shared. 
+
 <!--
 https://lnkd.in/p/gjTHEB_n
 https://lnkd.in/p/gj8586mr
@@ -309,7 +315,7 @@ https://lnkd.in/p/g9BGWVZv
 
 I was honored to be [Django Software Foundation Member of the Month](https://www.djangoproject.com/weblog/2026/jul/29/dsf-member-of-the-month-katherine-michel/). 
 
-As an added bonus, I got to know Sarah Abderemane, my interviewer. DSF Vice President in 2025, Sarah is an important contributors to the Django Project community, with a focus on diversity and accessibility. Check out her wonderful DjangoCon US 2026 talk "[50 shades of green - One contribution to the Django world](https://2026.djangocon.us/talks/50-shades-of-green-one-contribution-to-the-django-world/)." 
+As an added bonus, I got to know Sarah Abderemane, my interviewer. DSF Vice President in 2025, Sarah is an important contributors to the Django Project community, with a focus on diversity and accessibility. Check out her wonderful DjangoCon US 2026 talk "[50 shades of green - One contribution to the Django world](https://2026.djangocon.us/talks/50-shades-of-green-one-contribution-to-the-django-world/)." We hope to meet in person at PyCon US 2027. 
 
 <!--
 https://lnkd.in/p/gZVEsdG6
@@ -377,13 +383,23 @@ https://lnkd.in/p/g6-iWJXY
 
 ### Paul Michel
 
+<!--
+https://www.facebook.com/katherine.michel.5/posts/pfbid02hwa9ramRKN4J3QBAD7xi8x2RLXPhBTvHJcpZgxgUuXwKj1NvV6b4aDCUqbmCqveHl
+
+Chris found these in a wallet and scanned them, plus some other photos of the crew, Helen, and Gary, and some id stuff. 
+they were flying a training exercise from Nebraska to Texas.
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ## October
 
 ### Steamboat Arabia Museum
 
+A visit to the Steamboat Arabia Museum in Kansas City was on my bucket list for years. With the museum being evicted from its location at the end of November, I treated me, my mom, sister, and nieces to a visit. The experience was everything I imagined it would be and more. The cherry on top was meeting David Hawley, a member of the team that found the boat.  
+
 ![](2026-recap-images/steamboat-arabia-museum-david-hawley-me-mom.jpg)
+David Hawley, me, and mom 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -409,6 +425,7 @@ https://lnkd.in/p/gJQBVecz
 ### Meeting Tyson Chandler
 
 ![](2026-recap-images/jpmc-me-and-tyson-chandler.jpg)
+Me and Tyson Chandler
 
 <!--
 https://lnkd.in/p/gx5XTnD6
