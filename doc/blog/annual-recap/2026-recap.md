@@ -35,6 +35,7 @@ Table of Contents
     - [Niece's Gymnastics Fundraiser](#)
     - [PyCon US Recap](#pycon-us-recap)
     - [DSF Member of the Month](#dsf-member-of-the-month)
+    - [Featured Thirteen Times in Django News](#featured-three-times-in-django-news)
 - [August](#august)
     - [DjangoCon US](#djangocon-us)
 - [September](#september)
@@ -86,7 +87,6 @@ Table of Contents
     - [Vonda Wright's Unbreakable](#vonda-wrights-unbreakable)
     - [Vonda Wright's Building Better Bone](#vonda-wrights-building-better-bone)
     - [Favorite Restaurants](#favorite-restaurants)
-    - [Featured Three Times in Django News](#featured-three-times-in-django-news)
     - [JPMorganChase Financial Advisor](#jpmorganchase-financial-advisor)
 - [More Favorite Snapshots Throughout The Year](#more-favorite-snapshots-throughout-the-year)
     - [Chinese New Year Celebration](#chinese-new-year-celebration)
@@ -296,7 +296,13 @@ https://lnkd.in/p/g9BGWVZv
 https://lnkd.in/p/gZVEsdG6
 https://lnkd.in/p/gejAwWtW
 https://lnkd.in/p/gcKXRDC7
+-->
 
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Featured Thirteen Times in Django News
+
+<!--
 13th time
 https://lnkd.in/p/gH4BNfrU
 -->
@@ -372,22 +378,6 @@ https://lnkd.in/p/gJQBVecz
         - [Coronary Artery Calcification Score](#coronary-artery-calcification-score)
         - [Skin Cancer Exam](#skin-cancer-exam)
         - [Wellness Screening](#wellness-screening)
-        
-#### Annual Physical
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Coronary Artery Calcification Score
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Skin Cancer Exam
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Wellness Screening
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
 -->
 
 ### Stanford Probability for AI
