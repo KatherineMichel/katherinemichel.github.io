@@ -239,17 +239,19 @@ https://lnkd.in/p/g4XXj4mB
 
 ### Mom's Retirement
 
-<!--
-- [February](#february)
-    - [Apartment Hunting for Mom](#apartment-hunting-for-mom)
-    - [Retirement Planning for Mom](#retirement-planning-for-mom)
+With my aunt and uncle having passed away in recent years, mom made the difficult decision to retire and move closer to immediate family. 
 
-    - [Hip Replacement](#)
-
--->
+It was a monumental endeavor, and I personally took the lead to: 
+* Drastically downsize her belongings. She had decades of accumulated stuff, including some belonging to my brother, sister, and me.
+* Create a longterm financial and investment strategy. Thank you to our wealth manager at JPMorganChase for educating and advising us.
+* Choose an attorney (it took four tries to find a good fit!) and work with her to formally document mom's comprehensive financial, health, and end-of-life directives. 
+* Find an apartment that met our requirements. As an added bonus, she loves it.
+* Research and secure Medicare and Medigap to ensure she has the coverage that makes sense. As a side note, this was more complex than I expected.
+* Coordinate physically packing and moving her 
+* Execute all of this on a timeframe that made the most sense
 
 ![](2026-recap-images/mom-at-the-organ.jpg)
-Mom at the organ at Pretty Prairie United Methodist Church. 
+Mom at the organ at Pretty Prairie United Methodist Church. She served as organist there for over 25 years and has been a church organist since the 1970s. 
 
 ![](2026-recap-images/retirement-dinner.jpg)
 Mom's retirement dinner in the fellowship hall
@@ -262,9 +264,7 @@ Mom with retirement gifts
 ### Mom's Move
 
 ![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
-<!--
-At her first Sunday after the move, mom re-connected with fellow organist Dan Abrahamson. Former First United Methodist Church Organist 
-->
+At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state. Mom quickly joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. 
 
 ![](2026-recap-images/mom-and-her-exercise-friends.jpg)
 Mom and her new exercise friends having coffee after an exercise session
@@ -272,9 +272,8 @@ Mom and her new exercise friends having coffee after an exercise session
 ![](2026-recap-images/moms-stroganoff.jpg)
 Mom cooked me my favorite meal for the first time in her new apartment
 
-<!--
 ![](2026-recap-images/mom-with-classic-car.jpeg)
--->
+Mom in front of a classic car restored by a congregation member
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -305,11 +304,9 @@ https://lnkd.in/p/g9BGWVZv
 
 I was honored to be [Django Software Foundation Member of the Month](https://www.djangoproject.com/weblog/2026/jul/29/dsf-member-of-the-month-katherine-michel/). 
 
-As an added bonus, I got to know Sarah Abderemane, my interviewer. DSF Vice President in 2025, Sarah is an important contributors to the Django Project community. Check out her DjangoCon US 2026 talk. 
+As an added bonus, I got to know Sarah Abderemane, my interviewer. DSF Vice President in 2025, Sarah is an important contributors to the Django Project community, with a focus on diversity and accessibility. Check out her wonderful DjangoCon US 2026 talk "[50 shades of green - One contribution to the Django world](https://2026.djangocon.us/talks/50-shades-of-green-one-contribution-to-the-django-world/)." 
 
 <!--
-Check out her DjangoCon US 2026 talk.
-
 https://lnkd.in/p/gZVEsdG6
 https://lnkd.in/p/gejAwWtW
 https://lnkd.in/p/gcKXRDC7
