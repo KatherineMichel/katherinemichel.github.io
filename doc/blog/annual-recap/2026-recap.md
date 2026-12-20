@@ -315,7 +315,7 @@ https://lnkd.in/p/g9BGWVZv
 
 I was honored to be [Django Software Foundation Member of the Month](https://www.djangoproject.com/weblog/2026/jul/29/dsf-member-of-the-month-katherine-michel/). 
 
-As an added bonus, I got to know Sarah Abderemane, my interviewer. DSF Vice President in 2025, Sarah is an important contributors to the Django Project community, with a focus on diversity and accessibility. Check out her wonderful DjangoCon US 2026 talk "[50 shades of green - One contribution to the Django world](https://2026.djangocon.us/talks/50-shades-of-green-one-contribution-to-the-django-world/)." We hope to meet in person at PyCon US 2027. 
+As an added bonus, I got to know Sarah Abderemane, my interviewer. DSF Vice President in 2025, Sarah is an important contributor to the Django Project community, with a focus on diversity and accessibility. Check out her wonderful DjangoCon US 2026 talk "[50 shades of green - One contribution to the Django world](https://2026.djangocon.us/talks/50-shades-of-green-one-contribution-to-the-django-world/)." We hope to meet in person at PyCon US 2027. 
 
 <!--
 https://lnkd.in/p/gZVEsdG6
