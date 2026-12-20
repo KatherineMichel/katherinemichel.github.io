@@ -248,7 +248,7 @@ It was a monumental endeavor, and I personally took the lead to:
 * Create a longterm financial and investment strategy. Thank you to our wealth manager at JPMorganChase for educating and advising us.
 * Choose an attorney (it took four tries to find a good fit!) and work with her to formally document mom's comprehensive financial, health, and end-of-life directives. 
 * Find an apartment that met our requirements. As an added bonus, she loves it.
-* Research and secure Medicare and Medigap to ensure she has the coverage that makes sense. As a side note, this was more complex than I expected.
+* Research and secure Medicare and Medigap to ensure she has the coverage that makes sense. This was more complex than I expected.
 * Coordinate physically packing and moving her 
 * Execute all of this on a timeframe that made the most sense
 
