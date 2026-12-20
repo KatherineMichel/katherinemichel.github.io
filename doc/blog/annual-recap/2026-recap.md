@@ -184,6 +184,7 @@ https://lnkd.in/p/gpCA8Tbf
 ### Meeting Lovina Zook
 
 ![](2026-recap-images/lovina-zook-and-me.jpg)
+Lovina Zook and me
 
 <!--
 https://lnkd.in/p/g-hgpPfA
@@ -229,13 +230,16 @@ https://lnkd.in/p/g4XXj4mB
 
 ### Mega Backdoor Roth
 
-
+In 2026, JPMorganChase began allowing up to $10k in Mega Backdoor Roth 401k contributions. After consulting with my financial advisor, I pulled the trigger on contributing. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Summer Fun for My Nieces
 
+My sister's family also moved. I purchased room decor my two nieces picked out, including a bed frame, wall art, area rugs, bean bag chair, black out curtains, and shoe bag. 
+
 ![](2026-recap-images/summer-fun-decor.jpg)
+A favorite bed frame that I bought a niece
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -245,12 +249,13 @@ With my aunt and uncle having passed away in recent years, mom made the difficul
 
 It was a monumental endeavor, and I personally took the lead to: 
 * Drastically downsize her belongings. She had decades of accumulated stuff, including some belonging to my brother, sister, and me.
-* Create a longterm financial and investment strategy. Thank you to our wealth manager at JPMorganChase for educating and advising us.
+* Create a longterm financial and investment strategy. Thank you to our financial advisor at JPMorganChase for educating and advising us.
 * Choose an attorney (it took four tries to find a good fit!) and work with her to formally document mom's comprehensive financial, health, and end-of-life directives. 
 * Find an apartment that met our requirements. As an added bonus, she loves it.
-* Research and secure Medicare and Medigap to ensure she has the coverage that makes sense. This was more complex than I expected.
-* Coordinate physically packing and moving her 
-* Execute all of this on a timeframe that made the most sense
+* Research and secure Medicare and Medigap, to ensure she has the coverage that makes sense. This was more complex than I expected.
+* Coordinate physically packing and moving her
+* Help her to understand the new services available to her and establish a routine
+* Execute all of this in such a way that mom was at peace and on a timeframe that made the most sense
 
 ![](2026-recap-images/mom-at-the-organ.jpg)
 Mom at the organ at Pretty Prairie United Methodist Church. She served as organist there for over 25 years and has been a church organist since the 1970s. 
