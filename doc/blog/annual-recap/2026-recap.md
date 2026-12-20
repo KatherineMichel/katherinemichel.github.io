@@ -226,9 +226,11 @@ https://lnkd.in/p/ghrKJBbp
 
 ### Number One on Hacker News
 
-<!--
-Ok, I made it to #1. When my PyCon US 2024 recap made it to #2 a couple years ago, I was shut out from #1 by Tim Bray's sofa parable. It bugged me a little. 
--->
+I had a hunch my [Southwest Headquarters Tour](https://katherinemichel.github.io/blog/travel/southwest-headquarters-tour-2026.html) blog post would be of interest to the wider technology community, so I posted it on Hacker News. I was right. The post was almost immediately on the front page and quickly trended upward to #1. 
+
+When my PyCon US 2024 recap made it to #2, I was shut out from #1 by Tim Bray's sofa parable. It bugged me a little. 
+
+I finally got my #1. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -299,8 +301,10 @@ Mom and her new exercise friends at my favorite Lawrence coffee shop, J&S Coffee
 ![](2026-recap-images/moms-stroganoff.jpg)
 Mom cooked me my favorite meal for the first time in her new apartment
 
+<!--
 ![](2026-recap-images/mom-with-classic-car.jpeg)
 Mom in front of a classic car restored by a congregation member
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
