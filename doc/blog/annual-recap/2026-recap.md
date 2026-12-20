@@ -92,8 +92,8 @@ Table of Contents
         - [Meeting a Real Reindeer](#meeting-a-real-reindeer)
         - [Plano Caching Get Together](#plano-caching-get-together)
     - [JPMorganChase Advent of Code Texas Leadership](#jpmorganchase-advent-of-code-leadership)
+    - [Jamie Dimon Dallas Townhall](#jamie-dimon-dallas-townhall)
 - [Looking Ahead to Next Year](#looking-ahead-to-next-year)
-    - [Jamie Dimon Plano Townhall](#jamie-dimon-plano-townhall)
     - [Gym](#gym)
     - [Vonda Wright's Unbreakable](#vonda-wrights-unbreakable)
     - [Vonda Wright's Building Better Bone](#vonda-wrights-building-better-bone)
@@ -589,6 +589,10 @@ https://lnkd.in/p/gd8WKiUG
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+### Jamie Dimon Dallas Townhall
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 ## Looking Ahead to Next Year
 
 ## More Favorite Snapshots Throughout The Year
@@ -655,7 +659,6 @@ https://lnkd.in/p/gaw2jpe6
 https://lnkd.in/p/g4X8pBQt
 
 - [Looking Ahead to Next Year](#looking-ahead-to-next-year)
-    - [Jamie Dimon Plano Townhall](#jamie-dimon-plano-townhall)
     - [Gym](#gym)
     - [Vonda Wright's Unbreakable](#vonda-wrights-unbreakable)
     - [Vonda Wright's Building Better Bone](#vonda-wrights-building-better-bone)
@@ -663,6 +666,7 @@ https://lnkd.in/p/g4X8pBQt
     - [Featured Three Times in Django News](#featured-three-times-in-django-news)
     - [JPMorganChase Financial Advisor](#jpmorganchase-financial-advisor)
 -->
+
 
 <!--
 Christmas on New Year's holiday in Lawrence brought Wicked movie, taco bar, gift exchange, and noisemakers and champagne when the ball dropped. 
