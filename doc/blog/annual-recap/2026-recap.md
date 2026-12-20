@@ -269,7 +269,7 @@ Mom with retirement gifts
 At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state. Mom quickly joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. 
 
 ![](2026-recap-images/mom-and-her-exercise-friends.jpg)
-Mom and her new exercise friends having coffee after an exercise session
+Mom and her new exercise friends at my favorite Lawrence coffee shop, J&S Coffee, having coffee after an exercise session
 
 ![](2026-recap-images/moms-stroganoff.jpg)
 Mom cooked me my favorite meal for the first time in her new apartment
