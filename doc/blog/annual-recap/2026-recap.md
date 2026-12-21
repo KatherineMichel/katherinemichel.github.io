@@ -186,7 +186,7 @@ When I have the chance to meet someone I admire, I take it. So, on a Friday nigh
 After leaving the Amish, Lovina discovered technology and leveraged it to create an Amish-style cookbook and self-produce cooking videos that have generated a following of millions. Meeting her was a reminder of the magic of possibility. Plus, it's simply a joy to celebrate a woman finding her voice. Thank you, Lovina.
 
 ![](2026-recap-images/lovina-zook-and-me.jpg)
-Lovina Zook and me
+Lovina Zook and me... I mentioned that my family lives near the Amish community Yoder. She had heard of it. I am not a fan of Amish control tactics, but I love the homestyle food. 
 
 In August, Lovina reached a national television audience when she was interviewed on CBS Sunday Morning. 
 
@@ -491,10 +491,12 @@ https://lnkd.in/p/gJQBVecz
 
 ### Meeting Tyson Chandler
 
-Working at JPMorganChase comes with some extraordinary perks. I got to meet Tyson Chandler, decorated NBA player and member of the Dallas Mavericks coaching staff. Tyson did a fireside chat during a Plano campus NBA season kickoff celebrating the new partnership between Chase and the Dallas Mavs. I left with insights from Tyson about high-performing teams. I was also wowed and inspired by Gina Miller's pitch-perfect interview skills. By the way, I am 5' 6 1/2" tall. Tyson is 7' tall! This was the first time I've ever met an NBA player. He couldn't have been nicer!
+Working at JPMorganChase comes with some extraordinary perks. I got to meet Tyson Chandler, decorated NBA player and member of the Dallas Mavericks coaching staff. Tyson did a fireside chat during a Plano campus NBA season kickoff celebrating the new partnership between Chase and the Dallas Mavs. I left with insights from Tyson about high-performing teams. I was also wowed and inspired by Dallas Mavericks Chief Communications Officer Gina Miller's pitch-perfect interview skills. 
 
 ![](2026-recap-images/jpmc-me-and-tyson-chandler.jpg)
-Me and Tyson Chandler... I am 5' 6 1/2". He is 7'! He liked my hoodie. :) 
+Me and Tyson Chandler... by the way, I am 5' 6 1/2" tall. Tyson is 7' tall! He liked my hoodie. :) 
+
+This was the first time I've ever met an NBA player. He couldn't have been nicer!
 
 <!--
 https://lnkd.in/p/gx5XTnD6
