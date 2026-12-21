@@ -432,7 +432,7 @@ Back of photo: "Paul taking some sun. August - 1943."
 ![](2026-recap-images/paul-michel-crew-50.jpg)
 Back of photo: "Crew #50, August - 1943, Kearney, Nebraska"
 
-Apparently, 9 of the 10 in this photo were killed on September 25, 1943. Info and crew member names are listed on [Find-a-Grave](https://www.findagrave.com/memorial/112340574/haydn-w-barrows). 
+Apparently, 9 of the 10 in this photo were killed in-flight during a training exercise on September 25, 1943. Info and crew member names are listed on [Find-a-Grave](https://www.findagrave.com/memorial/112340574/haydn-w-barrows). 
 
 ![](2026-recap-images/paul-michel-flying-fortress-bomber-blazes.jpg)
 News clipping
