@@ -593,10 +593,18 @@ Dessert at Sylas and Maddy's
 
 ### REVSYS
 
-![](2026-recap-images/revsys-me-and-jeff.jpg)
+I was able to head into Thanksgiving break by attending a Lawrence Tech Guild meetup at the REVSYS office in downtown Lawrence, Kansas. Multiple REVSYS principals were involved in the early development of Django at the Lawrence Journal World. I wrote about my own experience of living in Lawrence and finding Django in my [Happy 20th Birthday, Django!](https://katherinemichel.github.io/blog/personal/happy-20th-birthday-django.html) blog post. 
+
+My friends at REVSYS and I were brought together by our love for Python and Django code. At the meetup, I got to meet their real-life Python.
 
 ![](2026-recap-images/revsys-me-with-a-python.jpg)
+Me and the Python. I wouldn't get too close. :) 
+
 ![](2026-recap-images/revsys-frankie-and-python.jpg)
+Frank Wiles's son showing off the Python
+
+![](2026-recap-images/revsys-me-and-jeff.jpg)
+Me and Jeff Triplett... we served on DEFNA Board together for many years and Jeff has helped me in my career.
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
