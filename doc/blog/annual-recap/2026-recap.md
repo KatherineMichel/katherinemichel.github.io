@@ -199,7 +199,10 @@ https://lnkd.in/p/gNijnHh4
 
 ### Meow Wolf
 
+In the past decade or so especially, I've had the opportunity to visit many attractions. [Meow Wolf Grapevine](https://meowwolf.com/visit/grapevine): [The Real Unreal](https://en.wikipedia.org/wiki/The_Real_Unreal) immersive art installation is one of my all-time favorites. It was a truly mind-bending experience, and I highly recommend it. The Neon Kingdom, Laundry Room, and Fridge were favorites of mine. 
+
 ![](2026-recap-images/meow-wolf-me.jpg)
+Me in Neon Kingdom
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
