@@ -296,7 +296,7 @@ Mom with retirement gifts
 
 ### Mom's Move
 
-At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state, retiring from Reuter in 2001 and FUMC in 2006. Mom quickly re-joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. 
+At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state of Kansas, retiring from Reuter in 2001 and FUMC in 2006. Mom quickly re-joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. 
 
 ![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
 Dan and mom
@@ -321,7 +321,7 @@ After I scanned tens of thousands of photos on both sides of my family, my broth
 We found more photos when mom moved, including this one that Chris scanned and sent me. 
 
 ![](2026-recap-images/me-grandma-and-grandpa-color-corrected.jpeg)
-Me with Grandpa Earl and Grandma Doris in Uncle Edward and Aunt Judy's basement on Adams Street in Pretty Prairie. December, 1977. You can see clearly here that I was a strawberry blond. When I was born, Grandpa Earl said, "If we had placed an order, we wouldn't have gotten anything as good as we got." I was loved! 
+Color-corrected version: me with Grandpa Earl and Grandma Doris in Uncle Edward and Aunt Judy's basement on Adams Street in Pretty Prairie. December, 1977. You can see clearly here that I was a strawberry blond. When I was born, Grandpa Earl said, "If we had placed an order, we wouldn't have gotten anything as good as we got." I was loved! 
 
 ![](2026-recap-images/me-grandma-and-grandpa-original.jpeg)
 Original version
@@ -338,9 +338,9 @@ I've been blessed to be able to financially sponsor my niece's love of gymnastic
 
 ### PyCon US Recap
 
+<!--
 Although it did not reach the top of Hacker News like my last one did, it was widely read and shared. 
 
-<!--
 https://lnkd.in/p/gjTHEB_n
 https://lnkd.in/p/gj8586mr
 https://lnkd.in/p/g9BGWVZv
@@ -422,7 +422,7 @@ https://lnkd.in/p/g6-iWJXY
 
 Chris found unknown photos of Paul Michel in a wallet belonging to our Great-grandmother Alvina Reinhardt-Michel. As a "gold star" mother, we can only imagine that these photos were a great source of pain and were, perhaps, intentionally hidden away. 
 
-Sergeant Paul E. Michel, was a flight engineer serving with the 582nd Bomb Squadron, 393rd Bomb Group from Kearny Army Air Base, Nebraska. 
+During World War II, Sergeant Paul E. Michel, was a flight engineer serving with the 582nd Bomb Squadron, 393rd Bomb Group at Kearny Army Air Base, Nebraska. 
 
 ![](2026-recap-images/paul-michel-taking-some-sun.jpg)
 Back of photo: "Paul taking some sun. August - 1943."
@@ -433,6 +433,7 @@ Back of photo: "Crew #50, August - 1943, Kearney, Nebraska"
 Apparently, 9 of the 10 in this photo were killed on September 25, 1943. Info and crew member names are listed on [Find-a-Grave](https://www.findagrave.com/memorial/112340574/haydn-w-barrows). 
 
 ![](2026-recap-images/paul-michel-flying-fortress-bomber-blazes.jpg)
+News clipping
 
 <!--
 Bob Dole
