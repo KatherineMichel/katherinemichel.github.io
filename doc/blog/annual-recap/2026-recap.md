@@ -460,10 +460,13 @@ https://www.facebook.com/katherine.michel.5/posts/pfbid02hwa9ramRKN4J3QBAD7xi8x2
 
 ### Steamboat Arabia Museum
 
-A visit to the Steamboat Arabia Museum in Kansas City was on my bucket list for years. With the museum being evicted from its location at the end of November, I treated me, my mom, sister, and nieces to a visit. The experience was everything I imagined it would be and more. The cherry on top was meeting David Hawley, a member of the team that found the boat.  
+A visit to the Steamboat Arabia Museum in Kansas City was on my bucket list for years. With the museum being evicted from its location at the end of November, I treated me, my mom, sister, and nieces to a visit. The experience was everything I imagined it would be and more. The cherry on top was meeting David Hawley, a member of the team that found the boat. The museum has since closed and is in search of a new location. 
 
 ![](2026-recap-images/steamboat-arabia-museum-david-hawley-me-mom.jpg)
 David Hawley, me, and mom 
+
+![](2026-recap-images/steamboat-arabia-museum-artifacts.jpg)
+The museum holds the largest collection of pre-civil war artifacts in the world
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -524,8 +527,13 @@ https://lnkd.in/p/g_VKaUhU
 
 ### Birthday
 
+Even on my 50th birthday, mom had to make sure I had a special day. Grandpa always said, your kids are always your kids. She took me out to eat at the new Italian restaurant Palermos. I had one of my favorites, manicotti. It was delicious. Afterward, we had ice cream at Sylas and Maddy's. She had Sweet Cream, and I had Apple Pie. She convinced me to get a large, then couldn't eat all of her own. It was a great day.
+
 ![](2026-recap-images/my-birthday-at-palermos.jpg)
+Birthday dinner at Palermos
+
 ![](2026-recap-images/my-birthday-silas-and-maddys.jpg)
+Dessert at Sylas and Maddy's
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
