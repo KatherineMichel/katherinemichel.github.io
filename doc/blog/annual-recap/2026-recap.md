@@ -475,7 +475,7 @@ On September 5, 1856, the Steamboat Arabia sank in the Missouri River when it hi
 David Hawley, me, and mom 
 
 ![](2026-recap-images/steamboat-arabia-museum-artifacts.jpg)
-Jaw dropping merchandise... the museum holds the largest collection of pre-civil war artifacts in the world
+The museum holds the largest collection of pre-civil war artifacts in the world
 
 The museum has since closed and is in search of a new location.
 
