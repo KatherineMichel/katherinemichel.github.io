@@ -260,7 +260,7 @@ In 2026, JPMorganChase began allowing up to $10k in Mega Backdoor Roth 401k cont
 
 ### Summer Fun for My Nieces
 
-My sister's family moved. I purchased room decor my two nieces picked out, including a bed frame, wall art, area rugs, bean bag chair, black out curtains, and shoe bag. 
+My sister's family moved. I purchased room decor that my two nieces picked out, including a bed frame, wall art, area rugs, bean bag chair, black out curtains, and shoe bag. 
 
 ![](2026-recap-images/summer-fun-decor.jpg)
 A favorite bed frame that I bought a niece
