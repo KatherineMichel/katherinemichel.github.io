@@ -10,7 +10,7 @@ tags: excellence, inspiration, worklife
 
 Last Wednesday, I had the pleasure of attending a Jamie Dimon town hall for the second time. It took place at the American Airlines Center, home of our new brand partner, the Dallas Mavericks.
 
-![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-i-did-save-the-best.jpg)
+![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-thats-the-one-thing)
 
 A few management lessons I took away from one of the best to ever do it:
 
@@ -38,7 +38,7 @@ A few management lessons I took away from one of the best to ever do it:
 
 **Gratitude from the top.** A heartfelt thank you from the JPMorganChase CEO, Jamie Dimon himself, was a nice way to end the town hall and year.
 
-![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-arena.jpg)
+![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-i-did-save-the-best.jpg)
 ![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-mavericks-mascot.jpg)
 ![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-dtown.jpg)
 
