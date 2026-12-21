@@ -204,6 +204,14 @@ In the past decade or so especially, I've had the opportunity to visit many attr
 ![](2026-recap-images/meow-wolf-me.jpg)
 Me in Neon Kingdom
 
+[Video](https://youtube.com/shorts/d21zXg3JHtM) in the Laundry Room, sliding down a washer 
+
+[Video](https://youtube.com/shorts/FsrhhEKcE-w) in the Fridge
+
+<!--
+Video in Neon Kingdom
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Southwest Headquarters Tour
