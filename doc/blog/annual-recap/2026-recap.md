@@ -354,7 +354,7 @@ I've been blessed to be able to financially sponsor my niece's love of gymnastic
 
 ### PyCon US Recap
 
-As I often do, I wrote a PyCon US 2026 conference recap. Although it did not reach the top of Hacker News like my last one did (I posted the newest one a few hours before the Super Bowl, and I think the timing was off), it was widely read and shared by many important leaders in the tech industry. 
+As I often do, I wrote a PyCon US 2026 Recap. Although it did not reach the top of Hacker News like my 2024 one did (I posted this one a few hours before the Super Bowl, and I think the timing was off), it was widely read and shared by many important leaders in the tech industry. 
 
 <!--
 https://lnkd.in/p/gjTHEB_n
@@ -438,15 +438,15 @@ https://lnkd.in/p/g6-iWJXY
 
 Chris found unknown photos of our Great-uncle Paul Michel in a wallet belonging to our Great-grandmother Alvina Reinhardt-Michel. As a "gold star" mother, we can only imagine that these photos were a great source of pain and were, perhaps, intentionally hidden away. 
 
-During World War II, Sergeant Paul E. Michel, was a flight engineer serving with the 582nd Bomb Squadron, 393rd Bomb Group at Kearny Army Air Base, Nebraska. 
-
 ![](2026-recap-images/paul-michel-taking-some-sun.jpg)
 Back of photo: "Paul taking some sun. August - 1943."
 
+During World War II, Sergeant Paul E. Michel, was a flight engineer serving with the 582nd Bomb Squadron, 393rd Bomb Group at Kearny Army Air Base, Nebraska. 
+
+9 of the 10 in this photo, including Paul, were killed in-flight during a training exercise on September 25, 1943. Info and crew member names are listed on [Find-a-Grave](https://www.findagrave.com/memorial/112340574/haydn-w-barrows). 
+
 ![](2026-recap-images/paul-michel-crew-50.jpg)
 Back of photo: "Crew #50, August - 1943, Kearney, Nebraska"
-
-9 of the 10 in this photo were reportedly killed in-flight during a training exercise on September 25, 1943. Info and crew member names are listed on [Find-a-Grave](https://www.findagrave.com/memorial/112340574/haydn-w-barrows). 
 
 ![](2026-recap-images/paul-michel-flying-fortress-bomber-blazes.jpg)
 News clipping
