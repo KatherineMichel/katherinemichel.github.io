@@ -181,7 +181,9 @@ https://lnkd.in/p/gpCA8Tbf
 
 ### Meeting Lovina Zook
 
-When I have the chance to meet someone I admire, I take it. So, on a Friday night, when I read that Lovina Zook would be doing a meet-and-greet on Saturday at Grapevine Public Library, I had to go. After leaving the Amish, Lovina discovered technology and leveraged it to create an Amish-style cookbook and self-produce cooking videos that have generated a following of millions. Meeting her was a reminder of the magic of possibility. Plus, it's simply a joy to celebrate a woman finding her voice. Thank you, Lovina.
+When I have the chance to meet someone I admire, I take it. So, on a Friday night, when I read that Lovina Zook would be doing a meet-and-greet on Saturday at Grapevine Public Library, I had to go. 
+
+After leaving the Amish, Lovina discovered technology and leveraged it to create an Amish-style cookbook and self-produce cooking videos that have generated a following of millions. Meeting her was a reminder of the magic of possibility. Plus, it's simply a joy to celebrate a woman finding her voice. Thank you, Lovina.
 
 ![](2026-recap-images/lovina-zook-and-me.jpg)
 Lovina Zook and me
