@@ -1,6 +1,6 @@
 ---
 blogpost: true
-date: December 31, 2026
+date: December 21, 2026
 location: Dallas Texas
 category: Leadership
 tags: excellence, inspiration, worklife
