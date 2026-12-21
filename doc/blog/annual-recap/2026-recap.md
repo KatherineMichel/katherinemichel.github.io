@@ -467,7 +467,7 @@ https://www.facebook.com/katherine.michel.5/posts/pfbid02hwa9ramRKN4J3QBAD7xi8x2
 
 ### Steamboat Arabia Museum
 
-A visit to the Steamboat Arabia Museum in Kansas City was on my bucket list for years. With the museum being evicted from its location at the end of November, I treated me, my mom, sister, and nieces to a visit. The experience was everything I imagined it would be and more. The cherry on top was meeting David Hawley, a member of the team that found the boat. 
+A visit to the Steamboat Arabia Museum in Kansas City was on my bucket list for years. With the museum being evicted from its location at the end of November, I treated myself, my mom, sister, and nieces to a visit. The experience was everything I imagined it would be and more. The cherry on top was meeting David Hawley, a member of the team that found the boat. 
 
 On September 5, 1856, the Steamboat Arabia sank in the Missouri River when it hit a tree snag. In 1988, 132 years after its sinking, David, his dad, brother, and two of their friends located the ship and recovered is contents, over 200 tons of cargo destined for general stories and homes in Midwestern frontier towns. 
 
