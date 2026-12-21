@@ -443,7 +443,7 @@ Chris found unknown photos of our Great-uncle Paul Michel in a wallet belonging 
 ![](2026-recap-images/paul-michel-taking-some-sun.jpg)
 Back of photo: "Paul taking some sun. August - 1943."
 
-During World War II, Sergeant Paul E. Michel, was a flight engineer serving with the 582nd Bomb Squadron, 393rd Bomb Group at Kearny Army Air Base, Nebraska. 
+During World War II, Sergeant Paul E. Michel was a flight engineer serving with the 582nd Bomb Squadron, 393rd Bomb Group at Kearny Army Air Base, Nebraska. 
 
 9 of the 10 in this photo, including Paul, were killed in-flight during a training exercise on September 25, 1943. Info and crew member names are listed on [Find-a-Grave](https://www.findagrave.com/memorial/112340574/haydn-w-barrows). 
 
