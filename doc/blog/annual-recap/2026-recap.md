@@ -420,11 +420,18 @@ https://lnkd.in/p/g6-iWJXY
 
 ### Paul Michel
 
+Chris found unknown photos of Paul Michel in a wallet belonging to our Great-grandmother Alvina Reinhardt-Michel. As a "gold star" mother, we can only imagine that these photos were a great source of pain and were, perhaps, intentionally hidden away. 
+
+Sergeant Paul E. Michel, was a flight engineer serving with the 582nd Bomb Squadron, 393rd Bomb Group from Kearny Army Air Base, Nebraska. 
+
+Back of photo: "Paul taking some sun. August - 1943."
+
+Back of photo: "Crew #50, August - 1943, Kearney, Nebraska"
+
+Apparently, 9 of the 10 in this photo were killed on September 25, 1943. Info and crew member names are listed on [Find-a-Grave](https://www.findagrave.com/memorial/112340574/haydn-w-barrows). 
+
 <!--
 https://www.facebook.com/katherine.michel.5/posts/pfbid02hwa9ramRKN4J3QBAD7xi8x2RLXPhBTvHJcpZgxgUuXwKj1NvV6b4aDCUqbmCqveHl
-
-Chris found these in a wallet and scanned them, plus some other photos of the crew, Helen, and Gary, and some id stuff. 
-they were flying a training exercise from Nebraska to Texas.
 -->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
