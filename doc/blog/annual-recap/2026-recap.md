@@ -80,6 +80,7 @@ Table of Contents
     - [Christmas in Plano](#christmas-in-plano)
     - [JPMorganChase Advent of Code Texas Leadership](#jpmorganchase-advent-of-code-leadership)
     - [Jamie Dimon Dallas Townhall](#jamie-dimon-dallas-townhall)
+    - [Financial Freedom Day](#financial-freedom-day)
 - [Looking Ahead to Next Year](#looking-ahead-to-next-year)
     - [Gym](#gym)
     - [Vonda Wright's Unbreakable](#vonda-wrights-unbreakable)
@@ -598,6 +599,7 @@ Dessert at Sylas and Maddy's
 ### Mary's 80th Birthday
 
 ![](2026-recap-images/marys-80th-birthday-aunt-jeri-jan-kirsten-me-chris.jpg)
+Aunt Jeri, Kirsten, me, Aunt Jan, Chris
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -679,6 +681,10 @@ https://lnkd.in/p/gd8WKiUG
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Jamie Dimon Dallas Townhall
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Financial Freedom Day
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
