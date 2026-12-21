@@ -384,7 +384,7 @@ https://lnkd.in/p/gcKXRDC7
 
 Django News Newsletter featured my Django Software Foundation Member of the Month interview in [Issue 348](https://django-news.com/archive/issue-348-one-month-until-djangocon-us/). "She shares some insightful thoughts on the current state of Django and where it can go from here, especially around AI."
 
-It inspired me to run some stats. It was the 13th time I've been featured in Django News Newsletter! 
+It inspired me to collect some stats. It was the 13th time I've been featured in Django News Newsletter! 
 
 <!--
 https://lnkd.in/p/gH4BNfrU
