@@ -239,7 +239,7 @@ https://lnkd.in/p/ghrKJBbp
 
 I had a hunch my [Southwest Headquarters Tour](https://katherinemichel.github.io/blog/travel/southwest-headquarters-tour-2026.html) blog post would be of interest to the wider technology community, so I posted it on Hacker News. I was right. The post was almost immediately on the front page and quickly trended upward to #1. 
 
-When my PyCon US 2024 recap made it to #2, I was shut out from #1 by Tim Bray's sofa parable. It bugged me a little. 
+When my PyCon US 2024 Recap made it to #2, I was shut out from #1 by Tim Bray's sofa parable. It bugged me a little. 
 
 I finally got my #1. 
 
