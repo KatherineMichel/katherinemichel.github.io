@@ -181,13 +181,15 @@ https://lnkd.in/p/gpCA8Tbf
 
 ### Meeting Lovina Zook
 
-In August, Lovina reached a national television audience when she was interviewed on CBS Sunday Morning. 
+When I have the chance to meet someone I admire, I take it. So, on a Friday night, when I read that Lovina Zook would be doing a meet-and-greet on Saturday at Grapevine Public Library, I had to go. After leaving the Amish, Lovina discovered technology and leveraged it to create an Amish-style cookbook and self-produce cooking videos that have generated a following of millions. Meeting her was a reminder of the magic of possibility. Plus, it's simply a joy to celebrate a woman finding her voice. Thank you, Lovina.
 
 ![](2026-recap-images/lovina-zook-and-me.jpg)
 Lovina Zook and me
 
+In August, Lovina reached a national television audience when she was interviewed on CBS Sunday Morning. 
+
 <!--
-Today was quite a little adventure in Grapevine, Texas: I ate a delicious lunch at highly rated Esparzas Mexican Restaurant, attended a meet and greet with Lovina Zook, walked around the charming downtown a bit, went to Sea Life Aquarium, and Meow Wolf. Lovina was so fun to meet. I am sure many of you have seen her Amish-style cooking videos on social media. 
+Today was quite a little adventure in Grapevine, Texas: I ate a delicious lunch at highly rated Esparzas Mexican Restaurant, attended a meet and greet with Lovina Zook, walked around the charming downtown a bit, went to Sea Life Aquarium, and Meow Wolf. 
 
 https://lnkd.in/p/g-hgpPfA
 https://lnkd.in/p/gNijnHh4
@@ -420,7 +422,7 @@ https://lnkd.in/p/g6-iWJXY
 
 ### Paul Michel
 
-Chris found unknown photos of Paul Michel in a wallet belonging to our Great-grandmother Alvina Reinhardt-Michel. As a "gold star" mother, we can only imagine that these photos were a great source of pain and were, perhaps, intentionally hidden away. 
+Chris found unknown photos of our Great-uncle Paul Michel in a wallet belonging to our Great-grandmother Alvina Reinhardt-Michel. As a "gold star" mother, we can only imagine that these photos were a great source of pain and were, perhaps, intentionally hidden away. 
 
 During World War II, Sergeant Paul E. Michel, was a flight engineer serving with the 582nd Bomb Squadron, 393rd Bomb Group at Kearny Army Air Base, Nebraska. 
 
@@ -435,9 +437,11 @@ Apparently, 9 of the 10 in this photo were killed on September 25, 1943. Info an
 ![](2026-recap-images/paul-michel-flying-fortress-bomber-blazes.jpg)
 News clipping
 
-<!--
-Bob Dole
+Fun fact: Grandpa Leon Michel and his siblings were from Russell, Kansas and several went to school with Bob Dole, war hero and later senator. 
+* Class of 1940: Leon Michel
+* Class of 1941: Great-aunt Esther Michel, Robert Dole, and Helen Berkey (Paul Michel's widow)
 
+<!--
 https://www.facebook.com/katherine.michel.5/posts/pfbid02hwa9ramRKN4J3QBAD7xi8x2RLXPhBTvHJcpZgxgUuXwKj1NvV6b4aDCUqbmCqveHl
 -->
 
