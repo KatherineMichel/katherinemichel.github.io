@@ -305,7 +305,7 @@ Dan and mom
 Mom and her new exercise friends at my favorite Lawrence coffee shop, J&S Coffee, having coffee after an exercise session
 
 ![](2026-recap-images/moms-stroganoff.jpg)
-Mom cooked me my favorite meal for the first time in her new apartment
+Mom cooked me my favorite meal, her stroganoff, for the first time in her new apartment
 
 <!--
 ![](2026-recap-images/mom-with-classic-car.jpeg)
