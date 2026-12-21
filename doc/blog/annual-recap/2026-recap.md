@@ -684,6 +684,10 @@ https://lnkd.in/p/gd8WKiUG
 
 ### Jamie Dimon Dallas Townhall
 
+<!--
+https://katherinemichel.github.io/blog/leadership/a-few-management-lessons-from-one-of-the-best.html
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Financial Freedom Day
