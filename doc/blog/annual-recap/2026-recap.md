@@ -231,9 +231,7 @@ When my PyCon US 2024 recap made it to #2, I was shut out from #1 by Tim Bray's 
 
 I finally got my #1. 
 
-<!--
-The cherry on top was that Guido himself whom I first met at a conference
--->
+The cherry on top was getting a "like" from the BDFL Guido van Rossum himself, whom I met in person at one such conference. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -298,7 +296,7 @@ Mom with retirement gifts
 
 ### Mom's Move
 
-At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state of Kansas, retiring from Reuter in 2001 and FUMC in 2006. Mom quickly re-joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. 
+At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas to fulfill a dream of earning a Bachelor's Degree in Music Therapy. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state of Kansas, retiring from Reuter in 2001 and FUMC in 2006. Mom quickly re-joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. Interestingly, the current Head of Music Therapy at the University of Kansas is also a member of the choir. The musical talent density in this church is pretty amazing.  
 
 ![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
 Dan and mom
@@ -340,9 +338,9 @@ I've been blessed to be able to financially sponsor my niece's love of gymnastic
 
 ### PyCon US Recap
 
-<!--
-Although it did not reach the top of Hacker News like my last one did, it was widely read and shared. 
+As I often do, I wrote a PyCon US 2026 conference recap. Although it did not reach the top of Hacker News like my last one did (I posted it a few hours before the Super Bowl, and I think the timing was off), it was widely read and shared by many important leaders in the tech industry. 
 
+<!--
 https://lnkd.in/p/gjTHEB_n
 https://lnkd.in/p/gj8586mr
 https://lnkd.in/p/g9BGWVZv
@@ -479,8 +477,10 @@ https://lnkd.in/p/gJQBVecz
 
 ### Meeting Tyson Chandler
 
+Working at JPMorganChase comes with some extraordinary perks. I got to meet Tyson Chandler, decorated NBA player and member of the Dallas Mavericks coaching staff. Tyson did a fireside chat during a Plano campus NBA season kickoff celebrating the new partnership between Chase and the Dallas Mavs. I left with insights from Tyson about high-performing teams. I was also wowed and inspired by Gina Miller's pitch-perfect interview skills. By the way, I am 5' 6 1/2" tall. Tyson is 7' tall! This was the first time I've ever met an NBA player. He couldn't have been nicer!
+
 ![](2026-recap-images/jpmc-me-and-tyson-chandler.jpg)
-Me and Tyson Chandler
+Me and Tyson Chandler... I am 5' 6 1/2". He is 7'! He liked my hoodie. :) 
 
 <!--
 https://lnkd.in/p/gx5XTnD6
