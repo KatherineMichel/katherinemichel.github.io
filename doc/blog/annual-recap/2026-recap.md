@@ -505,7 +505,7 @@ https://lnkd.in/p/gJQBVecz
 Working at JPMorganChase comes with some extraordinary perks. I got to meet Tyson Chandler, decorated NBA player and member of the Dallas Mavericks coaching staff. Tyson did a fireside chat during a Plano campus NBA season kickoff celebrating the new partnership between Chase and the Dallas Mavs. I left with insights from Tyson about high-performing teams. I was also wowed and inspired by Dallas Mavericks Chief Communications Officer Gina Miller's pitch-perfect interview skills. 
 
 ![](2026-recap-images/jpmc-me-and-tyson-chandler.jpg)
-Me and Tyson Chandler... by the way, I am 5' 6 1/2" tall. Tyson is 7' tall! He liked my hoodie. :) 
+Me and Tyson Chandler... I am 5' 6 1/2" tall. Tyson is 7' tall! He liked my hoodie. :) 
 
 This was the first time I've ever met an NBA player. He couldn't have been nicer!
 
