@@ -78,9 +78,6 @@ Table of Contents
     - [JPMorganChase Four Year Work Anniversary](#jpmorganchase-four-year-work-anniversary)
 - [December](#december)
     - [Christmas in Plano](#christmas-in-plano)
-        - [CFP Holiday Party in Legacy West](#cfp-holiday-party-in-legacy-west)
-        - [Meeting a Real Reindeer](#meeting-a-real-reindeer)
-        - [Plano Caching Get Together](#plano-caching-get-together)
     - [JPMorganChase Advent of Code Texas Leadership](#jpmorganchase-advent-of-code-leadership)
     - [Jamie Dimon Dallas Townhall](#jamie-dimon-dallas-townhall)
 - [Looking Ahead to Next Year](#looking-ahead-to-next-year)
@@ -88,7 +85,7 @@ Table of Contents
     - [Vonda Wright's Unbreakable](#vonda-wrights-unbreakable)
     - [Vonda Wright's Building Better Bone](#vonda-wrights-building-better-bone)
     - [Favorite Restaurants](#favorite-restaurants)
-    - [JPMorganChase Financial Advisor](#jpmorganchase-financial-advisor)
+    - [Gymnastics Meet](#gymnastics-meet)
 - [More Favorite Snapshots Throughout The Year](#more-favorite-snapshots-throughout-the-year)
     - [Chinese New Year Celebration](#chinese-new-year-celebration)
     - [Grapevine](#grapevine)
@@ -614,19 +611,11 @@ https://lnkd.in/p/gd8WKiUG
 
 ### Christmas in Plano
 
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### CFP Holiday Party in Legacy West
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Meeting a Real Reindeer
-
-![](2026-recap-images/christmas-me-and-reindeer.jpg)
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Plano Caching Get Together
+<!--
+        - [CFP Holiday Party in Legacy West](#cfp-holiday-party-in-legacy-west)
+        - [Meeting a Real Reindeer](#meeting-a-real-reindeer)
+        - [Plano Caching Get Together](#plano-caching-get-together)
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
