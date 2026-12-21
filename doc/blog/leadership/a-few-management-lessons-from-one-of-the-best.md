@@ -10,6 +10,8 @@ tags: excellence, inspiration, worklife
 
 Last Wednesday, I had the pleasure of attending a Jamie Dimon town hall for the second time. It took place at the American Airlines Center, home of our new brand partner, the Dallas Mavericks.
 
+![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-i-did-save-the-best.jpg)
+
 A few management lessons I took away from one of the best to ever do it:
 
 **This isn't the first time technology has changed speed, cost, ease.** Smartphones didn't exist 20 years ago like today. Get ready for faster change and a more complex world. 
@@ -35,4 +37,8 @@ A few management lessons I took away from one of the best to ever do it:
 **Have a heart.** Emotional intelligence can be developed. Treat people properly, whether they are a janitor or CEO. No one wants to work for a jerk who is very smart. 
 
 **Gratitude from the top.** A heartfelt thank you from the JPMorganChase CEO, Jamie Dimon himself, was a nice way to end the town hall and year.
+
+![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-arena.jpg)
+![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-mavericks-mascot.jpg)
+![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-dtown.jpg)
 
