@@ -341,7 +341,7 @@ Original version
 
 ### Niece's Gymnastics Fundraiser
 
-I've been blessed to be able to financially sponsor my niece's love of gymnastics, and I occasionally have the opportunity join my sister and mom in attending one of her practices, which I thoroughly enjoy. 
+I've been blessed to be able to financially sponsor my niece's love of gymnastics, and I occasionally have the opportunity to join my sister and mom in attending one of her practices, which I thoroughly enjoy. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
