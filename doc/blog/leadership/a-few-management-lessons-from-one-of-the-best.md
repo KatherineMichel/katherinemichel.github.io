@@ -10,7 +10,7 @@ tags: excellence, inspiration, worklife
 
 Last Wednesday, I had the pleasure of attending a Jamie Dimon town hall for the second time. It took place at the American Airlines Center, home of our new brand partner, the Dallas Mavericks.
 
-![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-thats-the-one-thing)
+![](a-few-management-lessons-from-one-of-the-best-images/jamie-dimon-town-hall-thats-the-one-thing.jpg)
 
 A few management lessons I took away from one of the best to ever do it:
 
