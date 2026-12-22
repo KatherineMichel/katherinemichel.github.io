@@ -357,7 +357,7 @@ I've been blessed to be able to financially sponsor my niece's love of gymnastic
 
 ### PyCon US Recap
 
-As I often do, I wrote a PyCon US 2026 Recap. Although it did not reach the top of Hacker News like my 2024 one did (I posted this one a few hours before the Super Bowl, and I think the timing was off), it was widely read and shared by many important leaders in the tech industry. 
+As I often do, I wrote a PyCon US 2026 Recap. Although it did not reach the top of Hacker News like my 2024 one did (I posted the 2026 recap a few hours before the Super Bowl, and I think the timing was off), it was widely read and shared by many important leaders in the tech industry. 
 
 <!--
 https://lnkd.in/p/gjTHEB_n
