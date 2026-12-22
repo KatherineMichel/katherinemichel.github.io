@@ -600,7 +600,12 @@ Dessert at Sylas and Maddy's
 
 ### Cozy Inn
 
+Cozy Inn has been a Salina landmark since 1922. In 2023, the owner commissioned an artist to paint a whimsical mural on the side of the building. The City of Salina deemed the mural to be a sign, because the hamburgers on the mural are the same thing Cozy Inn sells, and halted the creation of it. The owner sued and won. The City of Salina spent over $500k fighting Cozy Inn.   
+
+I added Cozy Inn to my bucket list and couldn't wait to pick some up when mom and I were visiting Salina. 
+
 ![](2026-recap-images/salina-me-in-front-of-cozy-inn.jpg)
+Me in front of the infamous Cozy Inn mural
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
