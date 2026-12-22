@@ -320,7 +320,7 @@ PSH retirement
 
 ### Mom's Move
 
-At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas to fulfill a dream of earning a Bachelor's Degree in Music Therapy. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state of Kansas, retiring from Reuter in 2001 and FUMC in 2006. Mom quickly re-joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. Interestingly, the current Head of Music Therapy at the University of Kansas is also a member of the choir. The musical talent density in this church is pretty amazing.  
+At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas to fulfill a dream of earning a Bachelor's Degree in Music Therapy. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state of Kansas, retiring from Reuter in 2001 and FUMC in 2006. Mom quickly re-joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. Interestingly, the current Head of Music Therapy at the University of Kansas is also a member of the choir. The musical talent density in this church is incredible.  
 
 ![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
 Dan and mom
