@@ -631,11 +631,44 @@ Absolutely delicious vegetable soup and sandwich buffet Rosemary put together.
 
 #### A Stroll Down Memory Lane
 
+<!--
+I'd give anything to go back in time for a little while
+-->
+
 ![](2026-recap-images/hoisington-grandma-and-grandpas-house.jpg)
+Grandma and Grandpa Markel's house
+
 ![](2026-recap-images/hoisington-grandma-knights-house.jpg)
+Great-grandma Knight's house
+
 ![](2026-recap-images/hoisington-markel-graves.jpg)
+Markel graves at Hoisington Cemetery
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+<!--
+Mom and I had never driven to Salina before. We passed by towns we had heard of, but never been to and billboards for many attractions. We'd love to take a road trip visit some. A few I saw traveling west to east: 
+National Orphan Train Museum 
+The Garage Car Museum 
+Visit Lindsborg 
+Salina- home of astronaut Steve Hawley 
+Smoky Hill Museum 
+Russell Stover Outlet 
+Eisenhower Presidential Library, Museum, Boyhood Home 
+Greyhound Hall of Fame 
+Chapman- home of astronaut Joe Engle 
+Kansas Auto Racing Museum 
+Kansas Vietnam Veterans Memorial
+Buffalo Soldier Memorial 
+Fort Riley/Marshall Field 
+KSU Konza Prairie Biological Station 
+Tallgrass Prairie National Preserve 
+Alma Cheese Factory 
+Wizard of Oz Museum 
+Combat Air Museum 
+Brown vs. Board of Education Museum 
+Lecompton Territorial Capitol/Constitution Hall
+-->
 
 ### Mary's 80th Birthday
 
@@ -703,6 +736,9 @@ Our family's Thanksgiving seafood boil. So yummy!
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### JPMorganChase Four Year Work Anniversary
+
+![](2026-recap-images/jpmorganchase-four-year-work-anniversary.jpg)
+It's LinkedIn official: I've been at JPMorganChase for four years. I think I still pinch myself every day.
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
