@@ -193,9 +193,9 @@ When I have the chance to meet someone I admire, I take it. So, on a Friday nigh
 After leaving the Amish, Lovina discovered technology and leveraged it to create an Amish-style cookbook and self-produce cooking videos that have generated a following of millions. Meeting her was a reminder of the magic of possibility. Plus, it's simply a joy to celebrate a woman finding her voice. Thank you, Lovina.
 
 ![](2026-recap-images/lovina-zook-and-me.jpg)
-Lovina Zook and me
+Lovina and me
 
-I mentioned to Lovina that my family lives near the Amish community Yoder. She had heard of it. I am not a fan of Amish control tactics, but I love the homestyle food. 
+I mentioned to Lovina that my family lives near the Amish community Yoder. She had heard of it. I am not a fan of Amish control tactics, but I love the homestyle food. Those who follow my posts might remember that Amish-inspired Carriage Crossing in Yoder and Dutch Kitchen in nearby Pleasanton (unfortunately, recently closed) are my favorite restaurants. 
 
 In August, Lovina reached a national television audience when she was interviewed on CBS Sunday Morning. 
 
@@ -277,6 +277,8 @@ In 2026, JPMorganChase began allowing up to $10k in Mega Backdoor Roth 401k cont
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Summer Fun for My Nieces
+
+A couple years ago, I set the goal to do random, fun things for my nieces. I continued this year. 
 
 My sister's family moved. I was blessed to be able to gift my nieces the decor they had picked out for their new rooms, including a bed frame, wall art, area rugs, bean bag chair, black out curtains, and shoe bag. 
 
@@ -418,6 +420,7 @@ https://lnkd.in/p/geX8AaZn
 
 ## September
 
+<!--
 ### Commit Your Code Conference
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
@@ -425,6 +428,7 @@ https://lnkd.in/p/geX8AaZn
 ### Lawrence
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
+-->
 
 ### New Orleans Trip
 
@@ -442,6 +446,7 @@ https://lnkd.in/p/g6-iWJXY
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+<!--
 ### Lawrence
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
@@ -449,6 +454,7 @@ https://lnkd.in/p/g6-iWJXY
 ### Lawrence Tech Guild
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
+-->
 
 ### Paul Michel
 
@@ -596,7 +602,10 @@ Dessert at Sylas and Maddy's
 
 #### Glory Hallelujah
 
+Mom and I think my cousin Rosemary's Maltese Gloria Hallelujah is the cutest dog we have ever seen. 
+
 ![](2026-recap-images/salina-me-and-glory.jpg)
+I wanted to take her home with me.
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -866,20 +875,6 @@ https://lnkd.in/p/g4X8pBQt
 <!--
 Christmas on New Year's holiday in Lawrence brought Wicked movie, taco bar, gift exchange, and noisemakers and champagne when the ball dropped. 
       
-## March
-
-### Texas Tuesday Longhorn
-
-
-
-### Spring Fun for My Nieces
-
-Last year, I set the goal to do random, fun things for my nieces. I continued this year. 
-
-Just in time for spring break, I ordered a special delivery of board games and fun toys including Checkers, Chinese Checkers, Twister, Trouble, Pictionary, Scrabble, Exploding Kittens, and Do you Really Know Your Family?. The Magic 8 Ball in particular was a big hit. 
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
 ### Jamie Dimon Plano Townhall
 
 Jamie Dimon visited Plano a few weeks before I joined JPMorganChase. I was disappointed to have missed it. 
