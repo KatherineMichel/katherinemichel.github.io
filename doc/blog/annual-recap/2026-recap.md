@@ -788,11 +788,16 @@ https://lnkd.in/p/gd8WKiUG
 
 ### Christmas in Plano
 
+![](2026-recap-images/christmas-in-plano-legacy-hall-bar.jpg)
+CFP Holiday Party in Legacy West
+
+![](2026-recap-images/christmas-in-plano-legacy-hall-stairs.jpg)
+CFP Holiday Party in Legacy West
+
 ![](2026-recap-images/christmas-in-plano-reindeer-and-sleigh.jpg)
+Santa arrived early, and I got to meet one of his reindeer.
 
 <!--
-        - [CFP Holiday Party in Legacy West](#cfp-holiday-party-in-legacy-west)
-        - [Meeting a Real Reindeer](#meeting-a-real-reindeer)
         - [Plano Caching Get Together](#plano-caching-get-together)
 -->
 
