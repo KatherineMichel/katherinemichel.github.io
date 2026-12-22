@@ -788,6 +788,8 @@ https://lnkd.in/p/gd8WKiUG
 
 ### Christmas in Plano
 
+![](2026-recap-images/christmas-in-plano-reindeer-and-sleigh.jpg)
+
 <!--
         - [CFP Holiday Party in Legacy West](#cfp-holiday-party-in-legacy-west)
         - [Meeting a Real Reindeer](#meeting-a-real-reindeer)
