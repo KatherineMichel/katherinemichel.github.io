@@ -649,7 +649,7 @@ I'd give anything to go back in time for a little while.
 Grandma and Grandpa Markel's house
 
 ![](2026-recap-images/hoisington-grandma-knights-house.jpg)
-Great-grandma Knight's house
+Great-grandma Knight's house next door
 
 ![](2026-recap-images/hoisington-grandma-knight-standing-in-the-front-yard.jpeg)
 Great-grandma Knight standing in grandpa and grandma's front yard, with her house behind her
