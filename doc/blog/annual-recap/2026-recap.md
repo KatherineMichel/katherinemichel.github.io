@@ -508,6 +508,16 @@ https://lnkd.in/p/gJQBVecz
 
 ### Stanford Probability for AI
 
+Stanford Code in Place courses have been good to me. Taking part in Python Code in Place in 2020 as a student was truly life changing. I wrote about the experience in my [Reflections on Stanford Code in Place](https://katherinemichel.github.io/blog/personal/reflections-on-stanford-code-in-place.html) blog post. I followed up by serving as a section leader in 2021. 
+
+I was honored in 2023 when Stanford Engineering [wrote an article](https://engineering.stanford.edu/news/stanford-engineering-offers-free-online-introductory-programming-course) about my participation. :) 
+
+A few months ago, when I read that Stanford had adapted its popular Python Code in Place course to Probability for AI, I knew it would be a perfect opportunity to level up. 
+
+I completed the course and will build on this valuable knowledge. 
+
+Thanks again to Chris, Mehran, Kelly, and my section leader Habib for another incredibly generous and impactful learning experience. 
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Meeting Tyson Chandler
