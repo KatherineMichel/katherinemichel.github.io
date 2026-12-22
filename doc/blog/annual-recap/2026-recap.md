@@ -493,18 +493,26 @@ The museum has since closed and is in search of a new location.
 
 ### Wellness
 
+For the fourth year in a row, I took advantage of JPMorganChase wellness activities. After completing certain activities, JPMorganChase will deposit money into my MRA (Medical Reimbursement Account) and reduce my monthly insurance premiums. Although it’s not the primary reason to do it, it’s a nice incentive.
+
+I completed an annual physical for the third year in a row, including all of the preventative care that I spent too many years neglecting. 
+
+At my wellness screening, my blood pressure and body mass index (BMI) were calculated, and a fingerstick was used to calculate my blood sugar, cholesterol, and triglycerides. 
+
+Fortunately, my coronary artery calcification scan and mammogram results were perfect, and my skin cancer biopsy was benign. 
+
 <!--
-https://lnkd.in/p/gJQBVecz
+coronary artery calcification scan
+Marissa
 -->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 <!--
-        - [Annual Physical](#annual-physical)
-        - [Coronary Artery Calcification Score](#coronary-artery-calcification-score)
-        - [Skin Cancer Exam](#skin-cancer-exam)
-        - [Wellness Screening](#wellness-screening)
+https://lnkd.in/p/gJQBVecz
 -->
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Stanford Probability for AI
 
