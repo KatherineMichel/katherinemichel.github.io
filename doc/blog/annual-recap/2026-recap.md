@@ -156,7 +156,12 @@ https://lnkd.in/p/gNrpEMni
 
 ### Texas Tuesday Longhorn
 
+JPMorganChase Plano celebrated Texas Independence Day with canvas painting, live music, tasty food, and a photo op with a real Texas longhorn. 
+
 ![](2026-recap-images/jpmc-me-with-a-longhorn.jpg)
+Me with a Texas longhorn!
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 <!--
 https://lnkd.in/p/gpCA8Tbf
@@ -795,12 +800,7 @@ Christmas on New Year's holiday in Lawrence brought Wicked movie, taco bar, gift
 
 ### Texas Tuesday Longhorn
 
-JPMorganChase Plano celebrated Texas Independence Day with line dancing, painting classes, Texas trivia, and a photo op with a real Texas longhorn. 
 
-![](2025-recap-images/me-and-a-texas-longhorn.jpeg)
-Me with a Texas longhorn!
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Spring Fun for My Nieces
 
