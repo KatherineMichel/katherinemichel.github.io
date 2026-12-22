@@ -406,7 +406,11 @@ https://lnkd.in/p/gH4BNfrU
 
 ### DjangoCon US
 
+I attended DjangoCon US online this year. 
+
 <!--
+Recap blog post
+
 https://lnkd.in/p/geX8AaZn
 -->
 
@@ -654,8 +658,13 @@ Me and Jeff... we served on DEFNA Board together for many years and Jeff has hel
 
 ### Thanksgiving
 
+With mom having moved, Thanksgiving was a bit different this year. We left behind wonderful old traditions and found wonderful new ones. 
+
 ![](2026-recap-images/fumc-thanksgiving-dinner.jpg)
+FUMC's perfect, catered Thanksgiving meal at Douglas County Fairgrounds
+
 ![](2026-recap-images/thanksgiving-seafood-boil.jpg)
+Our family's Thanksgiving seafood boil. So yummy! 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
