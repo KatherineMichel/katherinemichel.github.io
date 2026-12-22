@@ -245,7 +245,7 @@ When my PyCon US 2024 Recap made it to #2, I was shut out from #1 by Tim Bray's 
 
 I finally got my #1. 
 
-The cherry on top was getting a "like" from the BDFL Guido van Rossum himself, whom I met in person at one such conference. 
+The cherry on top was getting a "like" from Python BDFL Guido van Rossum himself, whom I met in person at one such conference. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
