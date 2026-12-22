@@ -35,6 +35,7 @@ Table of Contents
 - [July](#july)
     - [Niece's Gymnastics Fundraiser](#)
     - [PyCon US Recap](#pycon-us-recap)
+    - [Lifelong Recreation Trips](#lifelong-recreation-trips)
     - [DSF Member of the Month](#dsf-member-of-the-month)
     - [Featured Thirteen Times in Django News](#featured-three-times-in-django-news)
 - [August](#august)
@@ -363,6 +364,10 @@ https://lnkd.in/p/gjTHEB_n
 https://lnkd.in/p/gj8586mr
 https://lnkd.in/p/g9BGWVZv
 -->
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Lifelong Recreation Trips
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
