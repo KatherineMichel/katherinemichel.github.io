@@ -675,7 +675,7 @@ Aunt Jeri, Kirsten, me, Aunt Jan, Chris
 
 ### A Future Roadtrip
 
-Mom and I had never driven to Salina before. We passed by towns we had heard of, but never been to and billboards for many attractions. We'd love to take a road trip visit some. A few I saw traveling west to east: 
+Mom and I had never driven to Salina before. We passed by towns we had heard of, but never been to and billboards for many attractions. We'd love to take a road trip to visit some. A few I saw traveling west to east: 
 * National Orphan Train Museum 
 * The Garage Car Museum 
 * Visit Lindsborg 
