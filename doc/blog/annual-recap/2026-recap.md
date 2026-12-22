@@ -178,6 +178,7 @@ https://lnkd.in/p/gpCA8Tbf
 -->
 
 ![](2026-recap-images/vitamix-pizza.jpg)
+First time making from-scratch pizza. I used my Vitamix food processor and blender. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -380,6 +381,8 @@ I gave mom six lifelong recreation trips as a "housewarming" gift.
 * The Hallelujah Girls at New Theatre (we had to cancel due to mom's class reunion)
 * The Nutcracker and the Mouse King at Yardley Hall followed by high tea
 * Patsy Cline at New Theatre
+
+Lifelong recreation trips have no age or residency requirement. I'd love to go on one with her sometime. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -667,31 +670,29 @@ Aunt Jeri, Kirsten, me, Aunt Jan, Chris
 
 ### A Future Roadtrip
 
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-<!--
 Mom and I had never driven to Salina before. We passed by towns we had heard of, but never been to and billboards for many attractions. We'd love to take a road trip visit some. A few I saw traveling west to east: 
-National Orphan Train Museum 
-The Garage Car Museum 
-Visit Lindsborg 
-Salina- home of astronaut Steve Hawley 
-Smoky Hill Museum 
-Russell Stover Outlet 
-Eisenhower Presidential Library, Museum, Boyhood Home 
-Greyhound Hall of Fame 
-Chapman- home of astronaut Joe Engle 
-Kansas Auto Racing Museum 
-Kansas Vietnam Veterans Memorial
-Buffalo Soldier Memorial 
-Fort Riley/Marshall Field 
-KSU Konza Prairie Biological Station 
-Tallgrass Prairie National Preserve 
-Alma Cheese Factory 
-Wizard of Oz Museum 
-Combat Air Museum 
-Brown vs. Board of Education Museum 
-Lecompton Territorial Capitol/Constitution Hall
--->
+* National Orphan Train Museum 
+* The Garage Car Museum 
+* Visit Lindsborg 
+* Salina- home of astronaut Steve Hawley 
+* Smoky Hill Museum 
+* Russell Stover Outlet 
+* Eisenhower Presidential Library, Museum, Boyhood Home 
+* Greyhound Hall of Fame 
+* Chapman- home of astronaut Joe Engle 
+* Kansas Auto Racing Museum 
+* Kansas Vietnam Veterans Memorial
+* Buffalo Soldier Memorial 
+* Fort Riley/Marshall Field 
+* KSU Konza Prairie Biological Station 
+* Tallgrass Prairie National Preserve 
+* Alma Cheese Factory 
+* Wizard of Oz Museum 
+* Combat Air Museum 
+* Brown vs. Board of Education Museum 
+* Lecompton Territorial Capitol/Constitution Hall
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Lawrence Tech Guild at REVSYS
 
