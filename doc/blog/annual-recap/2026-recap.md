@@ -611,6 +611,13 @@ Me in front of the infamous Cozy Inn mural
 
 ### A Special Week Celebrating Family and Classmates
 
+<!--
+* Paternal grandfather's family, Reinhardts
+* Paternal grandmother's family, Stantons
+* Maternal grandfather's family, Tartons
+* Dad's family
+-->
+
 #### Rosemary's Reunion
 
 My cousin Rosemary invited mom and me for dinner with a surprise guest. It was wonderful to meet my cousin Patti for the first time. Rosemary, Patti, and I are descendants of three of the fourteen Reinhardt children of Russell County, Kansas, whose parents Henry and Katherine Reinhardt were Volga Germans who immigrated from Russia. 
@@ -633,11 +640,18 @@ Mom and I think my cousin Rosemary's Maltese Gloria Hallelujah is the cutest dog
 #### Mom's Class Reunion
 
 ![](2026-recap-images/salina-class-reunion.jpg)
+
+<!--
 ![](2026-recap-images/salina-me-and-mom.jpg)
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Max's Funeral
+
+<!--
+With mom's first cousin Max's funeral
+-->
 
 ![](2026-recap-images/hoisington-full-military-rights.jpg)
 
@@ -645,10 +659,7 @@ Mom and I think my cousin Rosemary's Maltese Gloria Hallelujah is the cutest dog
 
 #### A Stroll Down Memory Lane
 
-<!--
-Mom's cousin Max's funeral took place in her hometown. 
-Circumstance
--->
+With Max's funeral taking place in mom's hometown of Hoisington, we had the chance to visit some nostalgic family landmarks. 
 
 I'd give anything to go back in time for a little while. 
 
