@@ -18,7 +18,7 @@ A few management lessons I took away from one of the best to ever do it:
 
 **Look at great leaders of the past.** The qualities that make people great in the future will not be about AI. Trust, respect, critical thinking, hard work are timeless qualities and can be developed. 
 
-**"Learn, learn, learn, learn, learn."** Learn from everyone all the time. Learn by watching, reading. You don't have to make the mistake to learn from it. 
+**"Learn, learn, learn, learn, learn."** "Learn from everyone, all the time." Learn by watching, reading. You don't have to make the mistake to learn from it. 
 
 **When you have a big decision, work it.** Get the right answer. Do constant analysis. "Over and over. Deeper and deeper." 
 
