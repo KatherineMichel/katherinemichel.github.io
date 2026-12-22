@@ -516,6 +516,9 @@ A few months ago, when I read that Stanford had adapted its popular Python Code 
 
 I completed the course and will build on this valuable knowledge. 
 
+![](2026-recap-images/stanford-probability-for-ai-certificate.png)
+My certificate of completion
+
 Thanks again to Chris, Mehran, Kelly, and my section leader Habib for another incredibly generous and impactful learning experience. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
