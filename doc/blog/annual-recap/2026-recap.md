@@ -467,7 +467,7 @@ Back of photo: "Crew #50, August - 1943, Kearney, Nebraska"
 ![](2026-recap-images/paul-michel-flying-fortress-bomber-blazes.jpg)
 News clipping
 
-Notably, Grandpa Leon Michel and his siblings were from Russell, Kansas and several went to school with Bob Dole, war hero and later senator. 
+Notably, Grandpa Leon Michel and his siblings were from Russell, Kansas and several went to school with Robert "Bob" Dole, war hero and later senator. 
 * Class of 1940: Leon Michel
 * Class of 1941: Great-aunt Esther Michel, Robert Dole, and Helen Berkey (Paul Michel's widow)
 
