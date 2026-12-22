@@ -497,16 +497,13 @@ For the fourth year in a row, I took advantage of JPMorganChase wellness activit
 
 I completed an annual physical for the third year in a row, including all of the preventative care that I spent too many years neglecting. 
 
-At my wellness screening, my blood pressure and body mass index (BMI) were calculated, and a fingerstick was used to calculate my blood sugar, cholesterol, and triglycerides. 
-
-Fortunately, my coronary artery calcification scan and mammogram results were perfect, and my skin cancer biopsy was benign. 
+Despite having eaten a plant-based diet for much of the year, binging while traveling caused my cholesterol to spike at my annual physical. I was ordered to do a coronary artery calcification scan for the first time and a lifetime of decisions flashed before my eyes. 
 
 <!--
-coronary artery calcification scan
+Fortunately, my coronary artery calcification scan and mammogram results were perfect, and my skin cancer biopsy was benign. 
+
 Marissa
 -->
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 <!--
 https://lnkd.in/p/gJQBVecz
