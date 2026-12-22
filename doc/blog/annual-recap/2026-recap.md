@@ -369,6 +369,14 @@ https://lnkd.in/p/g9BGWVZv
 
 ### Lifelong Recreation Trips
 
+I gave mom six lifelong recreation trips as a "housewarming" gift.
+* The Berlin Wall/A World Divided Exhibit at Union Station and Boulevard Brewery Tour
+* Inspired by Artemis: Walter Cronkite Memorial, Hubble Vision II at the Bushman Planetarium, lunch at J.C. Wyatt House, Albrecht-Museum of Art (refunded due to dangerous flooding)
+* Unique Collections: Linda Hall Library The Alchemy of Knowledge Exhibit, Special Collections rare book viewing, lunch at Jack Stacks Barbecue, Marr Sound Archives and LaBudde Special Collections guided tours
+* The Hallelujah Girls at New Theatre (we had to cancel due to mom's class reunion)
+* The Nutcracker and the Mouse King at Yardley Hall followed by high tea
+* Patsy Cline at New Theatre
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### DSF Member of the Month
