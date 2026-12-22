@@ -86,12 +86,14 @@ Table of Contents
     - [JPMorganChase Advent of Code Texas Leadership](#jpmorganchase-advent-of-code-leadership)
     - [Jamie Dimon Dallas Townhall](#jamie-dimon-dallas-townhall)
     - [Financial Freedom Day](#financial-freedom-day)
-- [Looking Ahead to Next Year](#looking-ahead-to-next-year)
+- [Final Thoughts and Looking Ahead to Next Year](#final-thoughts-and-looking-ahead-to-next-year)
+<!--
     - [Gym](#gym)
     - [Vonda Wright's Unbreakable](#vonda-wrights-unbreakable)
     - [Vonda Wright's Building Better Bone](#vonda-wrights-building-better-bone)
     - [Favorite Restaurants](#favorite-restaurants)
     - [Gymnastics Meet](#gymnastics-meet)
+-->
 - [More Favorite Snapshots Throughout The Year](#more-favorite-snapshots-throughout-the-year)
     - [Chinese New Year Celebration](#chinese-new-year-celebration)
     - [Grapevine](#grapevine)
@@ -791,10 +793,21 @@ https://katherinemichel.github.io/blog/leadership/a-few-management-lessons-from-
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-## Looking Ahead to Next Year
+## Final Thoughts and Looking Ahead to Next Year
+
+<!--
+Must have
+Nice to have
+
+    - [Gym](#gym)
+    - [Vonda Wright's Unbreakable](#vonda-wrights-unbreakable)
+    - [Vonda Wright's Building Better Bone](#vonda-wrights-building-better-bone)
+    - [Favorite Restaurants](#favorite-restaurants)
+    - [Gymnastics Meet](#gymnastics-meet)
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
+  
 ## More Favorite Snapshots Throughout The Year
       
 ### Chinese New Year Celebration
