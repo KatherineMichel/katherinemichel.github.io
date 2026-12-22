@@ -69,7 +69,7 @@ Table of Contents
         - [Max's Funeral](#)
         - [A Stroll Down Memory Lane](#a-stroll-down-memory-lane)
     - [Mary's 80th Birthday](#)
-    - [REVSYS](#revsys)
+    - [Lawrence Tech Guild at REVSYS](#lawrence-tech-guild-at-revsys)
     - [Thanksgiving](#thanksgiving)
     - [Fun in Downtown Lawrence](#fun-in-downtown-lawrence)
         - [Blue Santa Carriage Ride](#blue-santa-carriage-ride)
@@ -615,7 +615,7 @@ Aunt Jeri, Kirsten, me, Aunt Jan, Chris
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-### REVSYS
+### Lawrence Tech Guild at REVSYS
 
 I was able to head into Thanksgiving break by attending a Lawrence Tech Guild meetup at the REVSYS office in downtown Lawrence, Kansas. REVSYS Partners Frank Wiles, Jacob Kaplan-Moss, and Jeff Triplett were not only involved in the early development of Django at the Lawrence Journal World, but have provided tremendous community leadership over the years. I wrote about my own experience of living in Lawrence and discovering Django in my [Happy 20th Birthday, Django!](https://katherinemichel.github.io/blog/personal/happy-20th-birthday-django.html) blog post. 
 
