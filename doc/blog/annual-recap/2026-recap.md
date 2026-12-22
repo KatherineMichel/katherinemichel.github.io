@@ -612,7 +612,7 @@ Aunt Jeri, Kirsten, me, Aunt Jan, Chris
 
 ### REVSYS
 
-I was able to head into Thanksgiving break by attending a Lawrence Tech Guild meetup at the REVSYS office in downtown Lawrence, Kansas. Multiple REVSYS principals were involved in the early development of Django at the Lawrence Journal World. I wrote about my own experience of living in Lawrence and finding Django in my [Happy 20th Birthday, Django!](https://katherinemichel.github.io/blog/personal/happy-20th-birthday-django.html) blog post. 
+I was able to head into Thanksgiving break by attending a Lawrence Tech Guild meetup at the REVSYS office in downtown Lawrence, Kansas. Multiple REVSYS principals were involved in the early development of Django at the Lawrence Journal World. I wrote about my own experience of living in Lawrence and discovering Django in my [Happy 20th Birthday, Django!](https://katherinemichel.github.io/blog/personal/happy-20th-birthday-django.html) blog post. 
 
 My friends at REVSYS and I were brought together by our love for Python and Django code. At the meetup, I got to meet their real-life Python.
 
