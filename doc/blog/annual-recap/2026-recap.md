@@ -602,8 +602,13 @@ Dessert at Sylas and Maddy's
 
 #### Rosemary's Reunion
 
+My cousin Rosemary invited mom and me for dinner with a surprise guest. It was wonderful to meet my cousin Patti for the first time. Rosemary, Patti, and I are descendants of three of the fourteen Reinhardt children of Russell County, Kansas, whose parents Henry and Katherine Reinhardt were Volga Germans who immigrated from Russia. 
+
 ![](2026-recap-images/salina-me-rosemary-and-patti.jpg)
+Rosemary, me, and Patti
+
 ![](2026-recap-images/salina-rosemarys-dinner.jpg)
+Absolutely delicious vegetable soup and sandwich buffet Rosemary put together. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
