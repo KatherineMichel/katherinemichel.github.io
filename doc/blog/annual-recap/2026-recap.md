@@ -85,15 +85,10 @@ Table of Contents
     - [Christmas in Plano](#christmas-in-plano)
     - [JPMorganChase Advent of Code Texas Leadership](#jpmorganchase-advent-of-code-leadership)
     - [Jamie Dimon Dallas Townhall](#jamie-dimon-dallas-townhall)
+    - [Christmas with Mary and Family](#christmas-with-mary-and-family)
     - [Financial Freedom Day](#financial-freedom-day)
+    - [Christmas with Our Family](#christmas-with-our-family)
 - [Final Thoughts and Looking Ahead to Next Year](#final-thoughts-and-looking-ahead-to-next-year)
-<!--
-    - [Gym](#gym)
-    - [Vonda Wright's Unbreakable](#vonda-wrights-unbreakable)
-    - [Vonda Wright's Building Better Bone](#vonda-wrights-building-better-bone)
-    - [Favorite Restaurants](#favorite-restaurants)
-    - [Gymnastics Meet](#gymnastics-meet)
--->
 - [More Favorite Snapshots Throughout The Year](#more-favorite-snapshots-throughout-the-year)
     - [Chinese New Year Celebration](#chinese-new-year-celebration)
     - [Grapevine](#grapevine)
@@ -789,7 +784,15 @@ https://katherinemichel.github.io/blog/leadership/a-few-management-lessons-from-
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+### Christmas with Mary and Family
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 ### Financial Freedom Day
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Christmas with Our Family
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
