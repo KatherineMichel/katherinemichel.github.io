@@ -497,15 +497,15 @@ For the fourth year in a row, I took advantage of JPMorganChase wellness activit
 
 I completed an annual physical for the third year in a row, including all of the preventative care that I spent too many years neglecting. 
 
-Despite having eaten a plant-based diet for much of the year, binging while traveling caused my cholesterol to spike at my annual physical. I was ordered to do a coronary artery calcification scan for the first time and a lifetime of decisions flashed before my eyes. 
+Despite having eaten a plant-based diet for much of the year, binging while traveling caused my cholesterol to spike at my annual physical. I was ordered to do a scary coronary artery calcification scan for the first time. 
+
+I also opted to do a skin cancer exam for the first time. 
+
+I paid the piper this year. In both cases, I spent several terrifying days waiting for test results while a lifetime of decisions flashed before my eyes. Fortunately, my coronary artery calcification scan and mammogram were perfect and my skin biopsy was benign. I feel like the luckiest person in the world. 
 
 <!--
-Fortunately, my coronary artery calcification scan and mammogram results were perfect, and my skin cancer biopsy was benign. 
-
 Marissa
--->
 
-<!--
 https://lnkd.in/p/gJQBVecz
 -->
 
