@@ -189,7 +189,7 @@ After leaving the Amish, Lovina discovered technology and leveraged it to create
 ![](2026-recap-images/lovina-zook-and-me.jpg)
 Lovina Zook and me
 
-I mentioned that my family lives near the Amish community Yoder. She had heard of it. I am not a fan of Amish control tactics, but I love the homestyle food. 
+I mentioned to Lovina that my family lives near the Amish community Yoder. She had heard of it. I am not a fan of Amish control tactics, but I love the homestyle food. 
 
 In August, Lovina reached a national television audience when she was interviewed on CBS Sunday Morning. 
 
