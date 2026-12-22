@@ -41,15 +41,8 @@ Table of Contents
 - [August](#august)
     - [DjangoCon US](#djangocon-us)
 - [September](#september)
-<!--
-    - [Commit Your Code Conference](#commit-your-code-conference)
-    - [Lawrence](#lawrence)
--->
     - [New Orleans Trip](#new-orleans-trip)
     - [Employee Appreciation Week](#employee-appreciation-week)
-<!--
-    - [Lawrence](#lawrence)
--->
     - [Lawrence Tech Guild](#lawrence-tech-guild)
     - [Paul Michel](#paul-michel)
 - [October](#october)
@@ -80,6 +73,7 @@ Table of Contents
         - [Eldridge Hotel Ghost Stories](#eldridge-hotel-ghost-stories)
         - [Be the Light Carousel of Hope Ride](#be-the-light-carousel-of-hope-ride)
         - [Tandy and Friends Christmas Vespers](#tandy-and-friends-christmas-vespers)
+    - [Lawrence Favorites](#lawrence-favorites)
     - [JPMorganChase Four Year Work Anniversary](#jpmorganchase-four-year-work-anniversary)
 - [December](#december)
     - [Christmas in Plano](#christmas-in-plano)
@@ -746,6 +740,9 @@ Our family's Thanksgiving seafood boil. So yummy!
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+### Lawrence Favorites
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### JPMorganChase Four Year Work Anniversary
 
@@ -800,13 +797,14 @@ https://katherinemichel.github.io/blog/leadership/a-few-management-lessons-from-
 
 <!--
 Must have
-Nice to have
+* Gym
+* Vonda Wright's Unbreakable
+* Vonda Wright's Building Better Bone
+* Resistance Training
 
-    - [Gym](#gym)
-    - [Vonda Wright's Unbreakable](#vonda-wrights-unbreakable)
-    - [Vonda Wright's Building Better Bone](#vonda-wrights-building-better-bone)
-    - [Favorite Restaurants](#favorite-restaurants)
-    - [Gymnastics Meet](#gymnastics-meet)
+Nice to have
+* Trip to Memphis
+* Gymnastics Meet
 -->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
@@ -896,14 +894,6 @@ https://lnkd.in/p/gaw2jpe6
 
 <!--
 https://lnkd.in/p/g4X8pBQt
-
-- [Looking Ahead to Next Year](#looking-ahead-to-next-year)
-    - [Gym](#gym)
-    - [Vonda Wright's Unbreakable](#vonda-wrights-unbreakable)
-    - [Vonda Wright's Building Better Bone](#vonda-wrights-building-better-bone)
-    - [Favorite Restaurants](#favorite-restaurants)
-    - [Featured Three Times in Django News](#featured-three-times-in-django-news)
-    - [JPMorganChase Financial Advisor](#jpmorganchase-financial-advisor)
 -->
 
 
