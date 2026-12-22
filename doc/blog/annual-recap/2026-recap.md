@@ -60,15 +60,14 @@ Table of Contents
         - [Houston Museum of Fine Arts](#houston-museum-of-fine-arts)
 - [November](#november)
     - [Birthday](#birthday)
-    - [Salina Trip](#salina-trip)
-        - [Cozy Inn](#cozy-inn)
-        - [Glory Hallelujah](#glory-hallelujah)
+    - [Cozy Inn](#cozy-inn)
+    - [A Wonderful Week of Family and Classmates](#a-wonder-ful-week-of-family-and-classmates)
         - [Rosemary's Reunion](#)
         - [Ladonna](#ladonna)
         - [Mom's Class Reunion](#)
         - [Max's Funeral](#)
         - [A Stroll Down Memory Lane](#a-stroll-down-memory-lane)
-    - [Mary's 80th Birthday](#)
+        - [Mary's 80th Birthday](#)
     - [Lawrence Tech Guild at REVSYS](#lawrence-tech-guild-at-revsys)
     - [Thanksgiving](#thanksgiving)
     - [Fun in Downtown Lawrence](#fun-in-downtown-lawrence)
@@ -588,24 +587,13 @@ Dessert at Sylas and Maddy's
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-### Salina Trip
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Cozy Inn
+### Cozy Inn
 
 ![](2026-recap-images/salina-me-in-front-of-cozy-inn.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-#### Glory Hallelujah
-
-Mom and I think my cousin Rosemary's Maltese Gloria Hallelujah is the cutest dog we have ever seen. 
-
-![](2026-recap-images/salina-me-and-glory.jpg)
-I wanted to take her home with me.
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
+### A Wonderful Week of Family and Classmates
 
 #### Rosemary's Reunion
 
@@ -616,6 +604,9 @@ Rosemary, me, and Patti
 
 ![](2026-recap-images/salina-rosemarys-dinner.jpg)
 Absolutely delicious vegetable soup and sandwich buffet Rosemary put together. 
+
+![](2026-recap-images/salina-me-and-glory.jpg)
+Mom and I think my cousin Rosemary's Maltese Gloria Hallelujah is the cutest dog we have ever seen. I wanted to take her home with me.
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -659,6 +650,13 @@ Markel graves at Hoisington Cemetery
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+#### Mary's 80th Birthday
+
+![](2026-recap-images/marys-80th-birthday-aunt-jeri-jan-kirsten-me-chris.jpg)
+Aunt Jeri, Kirsten, me, Aunt Jan, Chris
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 <!--
 ### Future Roadtrip
 
@@ -686,13 +684,6 @@ Combat Air Museum
 Brown vs. Board of Education Museum 
 Lecompton Territorial Capitol/Constitution Hall
 -->
-
-### Mary's 80th Birthday
-
-![](2026-recap-images/marys-80th-birthday-aunt-jeri-jan-kirsten-me-chris.jpg)
-Aunt Jeri, Kirsten, me, Aunt Jan, Chris
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Lawrence Tech Guild at REVSYS
 
