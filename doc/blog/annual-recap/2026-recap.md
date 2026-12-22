@@ -650,6 +650,9 @@ Grandma and Grandpa Markel's house
 ![](2026-recap-images/hoisington-grandma-knights-house.jpg)
 Great-grandma Knight's house
 
+![](2026-recap-images/hoisington-grandma-knight-standing-in-the-front-yard.jpeg)
+Great-grandma Knight standing in the front yard
+
 ![](2026-recap-images/hoisington-markel-graves.jpg)
 Markel graves at Hoisington Cemetery
 
