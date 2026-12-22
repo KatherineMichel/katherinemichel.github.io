@@ -639,8 +639,11 @@ Absolutely delicious vegetable soup and sandwich buffet Rosemary put together.
 #### A Stroll Down Memory Lane
 
 <!--
-I'd give anything to go back in time for a little while
+Mom's cousin Max's funeral took place in her hometown. 
+Circumstance
 -->
+
+I'd give anything to go back in time for a little while. 
 
 ![](2026-recap-images/hoisington-grandma-and-grandpas-house.jpg)
 Grandma and Grandpa Markel's house
@@ -649,7 +652,7 @@ Grandma and Grandpa Markel's house
 Great-grandma Knight's house
 
 ![](2026-recap-images/hoisington-grandma-knight-standing-in-the-front-yard.jpeg)
-Great-grandma Knight standing in the front yard
+Great-grandma Knight standing in grandpa and grandma's front yard, with her house behind her
 
 ![](2026-recap-images/hoisington-markel-graves.jpg)
 Markel graves at Hoisington Cemetery
@@ -657,6 +660,10 @@ Markel graves at Hoisington Cemetery
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 <!--
+### Future Roadtrip
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 Mom and I had never driven to Salina before. We passed by towns we had heard of, but never been to and billboards for many attractions. We'd love to take a road trip visit some. A few I saw traveling west to east: 
 National Orphan Train Museum 
 The Garage Car Museum 
@@ -716,6 +723,7 @@ Our family's Thanksgiving seafood boil. So yummy!
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+
 ### Fun in Downtown Lawrence
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
@@ -744,6 +752,7 @@ Our family's Thanksgiving seafood boil. So yummy!
 ![](2026-recap-images/fumc-christmas-vespers.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 
 ### JPMorganChase Four Year Work Anniversary
 
@@ -787,6 +796,8 @@ https://katherinemichel.github.io/blog/leadership/a-few-management-lessons-from-
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ## Looking Ahead to Next Year
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ## More Favorite Snapshots Throughout The Year
       
@@ -842,16 +853,24 @@ https://lnkd.in/p/gaw2jpe6
 <!--
 ![](2026-recap-images/jpmc-sushi.jpg)
 -->
-![](2026-recap-images/lala-land-banana-cloud-latte-with-matcha.jpg)
-![](2026-recap-images/las-vegas-airport.jpg)
 
-![](2026-recap-images/german-food.jpg)
-![](2026-recap-images/aunti-ems-battle-of-the-desserts.jpg)
-![](2026-recap-images/lawrence-j-and-s-coffee-good.jpg)
-![](2026-recap-images/lulus-latin-food-duro-tacos.jpg)
-![](2026-recap-images/morning-fog-matcha-latte.jpg)
+![](2026-recap-images/lala-land-banana-cloud-latte-with-matcha.jpg)
 
 <!--
+![](2026-recap-images/las-vegas-airport.jpg)
+-->
+
+![](2026-recap-images/german-food.jpg)
+
+<!--
+![](2026-recap-images/aunti-ems-battle-of-the-desserts.jpg)
+-->
+
+![](2026-recap-images/lawrence-j-and-s-coffee-good.jpg)
+![](2026-recap-images/lulus-latin-food-duro-tacos.jpg)
+
+<!--
+![](2026-recap-images/morning-fog-matcha-latte.jpg)
 ![](2026-recap-images/lawrence-j-and-s-coffee.jpg)
 -->
 
@@ -860,6 +879,7 @@ https://lnkd.in/p/gaw2jpe6
 ![](2026-recap-images/outside.jpg)
 
 ![](2026-recap-images/someone-chose-violence-today.jpg)
+
 ![](2026-recap-images/wichita-airport-hotel-room.jpg)
 
 <!--
