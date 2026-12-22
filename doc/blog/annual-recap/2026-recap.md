@@ -135,8 +135,12 @@ https://lnkd.in/p/gG7VVBAS
 
 ### Flat Lennon
 
+<!--
 ![](2026-recap-images/flat-lennon-dear-aunt-kati.jpg)
+-->
+
 ![](2026-recap-images/flat-lennon-jpmc.jpg)
+
 <!--
 ![](2026-recap-images/flat-lennon-chinese-near-year.jpg)
 -->
