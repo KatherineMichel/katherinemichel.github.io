@@ -291,7 +291,7 @@ It was a monumental endeavor, and I personally took the lead to:
 * Research and secure Medicare and Medigap, to ensure she has the coverage that makes sense. This was more complex than I expected.
 * Coordinate physically packing and moving her
 * Help her to understand what is available in her new city and establish a routine
-* Execute all of this in such a way that mom was at peace and on a timeframe that made the most sense
+* Execute all of this in such a way that she was at peace and on a timeframe that made the most sense
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
