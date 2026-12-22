@@ -685,10 +685,10 @@ With Max's funeral taking place in mom's hometown of Hoisington, we had the chan
 I'd give anything to go back in time for a little while. 
 
 ![](2026-recap-images/hoisington-grandma-and-grandpas-house.jpg)
-Grandma and Grandpa Markel's house
+Grandma and Grandpa Markel's house today
 
 ![](2026-recap-images/hoisington-grandma-knights-house.jpg)
-Great-grandma Knight's house next door
+Great-grandma Knight's house next door today
 
 ![](2026-recap-images/hoisington-grandma-knight-standing-in-the-front-yard.jpeg)
 Great-grandma Knight standing in grandpa and grandma's front yard, with her house behind her
