@@ -41,11 +41,15 @@ Table of Contents
 - [August](#august)
     - [DjangoCon US](#djangocon-us)
 - [September](#september)
+<!--
     - [Commit Your Code Conference](#commit-your-code-conference)
     - [Lawrence](#lawrence)
+-->
     - [New Orleans Trip](#new-orleans-trip)
     - [Employee Appreciation Week](#employee-appreciation-week)
+<!--
     - [Lawrence](#lawrence)
+-->
     - [Lawrence Tech Guild](#lawrence-tech-guild)
     - [Paul Michel](#paul-michel)
 - [October](#october)
@@ -61,13 +65,14 @@ Table of Contents
 - [November](#november)
     - [Birthday](#birthday)
     - [Cozy Inn](#cozy-inn)
-    - [A Wonderful Week of Family and Classmates](#a-wonder-ful-week-of-family-and-classmates)
+    - [A Special Week Celebrating Family and Classmates](#a-special-week-celebrating-family-and-classmates)
         - [Rosemary's Reunion](#)
         - [Ladonna](#ladonna)
         - [Mom's Class Reunion](#)
         - [Max's Funeral](#)
         - [A Stroll Down Memory Lane](#a-stroll-down-memory-lane)
         - [Mary's 80th Birthday](#)
+    - [A Future Roadtrip](#a-future-roadtrip)
     - [Lawrence Tech Guild at REVSYS](#lawrence-tech-guild-at-revsys)
     - [Thanksgiving](#thanksgiving)
     - [Fun in Downtown Lawrence](#fun-in-downtown-lawrence)
@@ -593,7 +598,7 @@ Dessert at Sylas and Maddy's
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-### A Wonderful Week of Family and Classmates
+### A Special Week Celebrating Family and Classmates
 
 #### Rosemary's Reunion
 
@@ -657,11 +662,11 @@ Aunt Jeri, Kirsten, me, Aunt Jan, Chris
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-<!--
-### Future Roadtrip
+### A Future Roadtrip
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+<!--
 Mom and I had never driven to Salina before. We passed by towns we had heard of, but never been to and billboards for many attractions. We'd love to take a road trip visit some. A few I saw traveling west to east: 
 National Orphan Train Museum 
 The Garage Car Museum 
