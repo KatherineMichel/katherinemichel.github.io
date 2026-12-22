@@ -161,8 +161,6 @@ JPMorganChase Plano celebrated Texas Independence Day with canvas painting, live
 ![](2026-recap-images/jpmc-me-with-a-longhorn.jpg)
 Me with a Texas longhorn!
 
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
 <!--
 https://lnkd.in/p/gpCA8Tbf
 -->
@@ -772,6 +770,8 @@ https://lnkd.in/p/gd8WKiUG
 
 ### JPMorganChase Advent of Code Texas Leadership
 
+I led JPMorganChase Advent of Code Texas for the fourth year in a row. It was an honor to play a role in a record-breaking year. 
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Jamie Dimon Dallas Townhall
@@ -1369,11 +1369,6 @@ I had my three year anniversary at JPMorganChase. I can't believe it has been th
 
 ## December
 
-### JPMorganChase Advent of Code Texas Leadership
-
-I led JPMorganChase Advent of Code Texas for the third year in a row. It was an honor to play a role in a record-breaking year. 
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### JPMorganChase DjangoCon US Recap Presentation
 
