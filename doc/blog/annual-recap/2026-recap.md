@@ -894,7 +894,14 @@ Nice to have
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
   
 ## More Favorite Snapshots Throughout The Year
-      
+
+### Wichita Airport Hampton by Hilton
+
+![](2026-recap-images/wichita-airport-hotel-room.jpg)
+Flying back to Plano once last time before mom's move. I loved this hotel room! 
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 ### Chinese New Year Celebration
 
 <!--
@@ -927,9 +934,17 @@ Going away party for a wonderful colleague
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+### Salad Bar
+
+![](2026-recap-images/jpmc-go-to-salad.jpg)
+A variation of my go-to salad from work salad bar
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 ### Bagpipes
 
 ![](2026-recap-images/plano-firefighters-pipes-and-drums.jpg)
+Plano Firefighters Pipes and Drums parade accompanying a fire truck to our JPMorganChase Plano campus Fire and Safety Event.
 
 <!--
 https://lnkd.in/p/gaw2jpe6
@@ -941,10 +956,6 @@ https://lnkd.in/p/gaw2jpe6
 <!--
 ![](2026-recap-images/beware-of-the-phog.jpg)
 ![](2026-recap-images/grace-under-pressure.jpg)
--->
-
-![](2026-recap-images/jpmc-go-to-salad.jpg)
-<!--
 ![](2026-recap-images/jpmc-sushi.jpg)
 -->
 
@@ -973,8 +984,6 @@ https://lnkd.in/p/gaw2jpe6
 ![](2026-recap-images/outside.jpg)
 
 ![](2026-recap-images/someone-chose-violence-today.jpg)
-
-![](2026-recap-images/wichita-airport-hotel-room.jpg)
 
 <!--
 https://lnkd.in/p/g4X8pBQt
