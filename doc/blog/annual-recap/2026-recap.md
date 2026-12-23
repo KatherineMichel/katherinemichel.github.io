@@ -779,21 +779,26 @@ Our family's Thanksgiving seafood boil. So yummy!
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-
 ### Fun in Downtown Lawrence
+
+After Thanksgiving, I had the chance to enjoy some of the fun Christmas activities downtown Lawrence had to offer. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Blue Santa Carriage Ride
 
 ![](2026-recap-images/lawrence-carriage-ride.jpg)
+A charming carriage ride through downtown Lawrence benefitting Blue Santa
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Eldridge Hotel Ghost Stories
 
 ![](2026-recap-images/eldridge-hotel-ghost-stories.jpg)
+Ghost stories
+
 ![](2026-recap-images/eldridge-hotel-room-506.jpg)
+Room 506
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
