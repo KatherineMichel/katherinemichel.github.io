@@ -672,11 +672,10 @@ Mom and I think my cousin Rosemary's Maltese Gloria Hallelujah is the cutest dog
 
 #### Max's Funeral
 
-<!--
-With mom's first cousin Max's funeral
--->
+Mom's first cousin Max was interred with military graveside honors conducted by McConnell Air Force Honor Guard. 
 
 ![](2026-recap-images/hoisington-full-military-rights.jpg)
+Military graveside honors
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -684,21 +683,25 @@ With mom's first cousin Max's funeral
 
 With Max's funeral taking place in mom's hometown of Hoisington, we had the chance to visit some nostalgic family landmarks. 
 
-I'd give anything to go back in time for a little while. 
+I'd give anything to go back in time for a little while. This was a magical place. 
 
 ![](2026-recap-images/hoisington-grandma-and-grandpas-house.jpg)
 Grandma and Grandpa Markel's house today
 
 ![](2026-recap-images/hoisington-grandpa-and-grandmas-house-group-photo.jpeg)
+Family photos in front of the house. Great-grandma Knight holding me, Grandpa Earl, Grandma Doris, mom, Uncle Vance, Aunt Lillian, Keith
 
 ![](2026-recap-images/hoisington-grandma-and-grandpas-living-room.jpeg)
+Me and Grandma Doris in the living room
 
 ![](2026-recap-images/hoisington-grandpa-and-grandmas-dining-room-dinner.jpeg)
+Holiday meal... Grandma Doris, me, Grandpa Earl, Aimee, Great-grandma Knight, Aunt Judy, Uncle Edward
 
 ![](2026-recap-images/hoisington-grandma-knights-house.jpg)
 Great-grandma Knight's house next door today
 
 ![](2026-recap-images/hoisington-grandpa-holding-me-in-front-of-grandma-knights-house.jpeg)
+Grandpa Earl holding me in front of Great-grandma Knight's house. I was 5 1/2 months old. :) 
 
 ![](2026-recap-images/hoisington-grandma-knight-standing-in-the-front-yard.jpeg)
 Great-grandma Knight standing in grandpa and grandma's front yard, with her house behind her
