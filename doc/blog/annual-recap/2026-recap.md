@@ -844,7 +844,7 @@ CFP Holiday Party in Legacy West
 Santa arrived early at JPMorganChase Plano Campus, and I got to meet one of his reindeer.
 
 <!--
-        - [Plano Caching Get Together](#plano-caching-get-together)
+Plano Caching Get Together
 -->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
@@ -952,7 +952,6 @@ https://lnkd.in/p/gaw2jpe6
 
 
 <!--
-![](2026-recap-images/beware-of-the-phog.jpg)
 ![](2026-recap-images/grace-under-pressure.jpg)
 ![](2026-recap-images/jpmc-sushi.jpg)
 -->
