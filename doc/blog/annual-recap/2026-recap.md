@@ -232,9 +232,6 @@ In the past decade or so especially, I've had the opportunity to visit many attr
 ![](2026-recap-images/meow-wolf-me.jpg)
 Me in Neon Kingdom
 
-![](2026-recap-images/meow-wolf-someone-sliding-down-a-washer.jpg)
-Someone sliding down a washer
-
 [Video](https://youtube.com/shorts/d21zXg3JHtM) in the Laundry Room, sliding down a washer 
 
 [Video](https://youtube.com/shorts/FsrhhEKcE-w) in the Fridge
