@@ -201,6 +201,11 @@ First time making from-scratch pizza. I used my Vitamix food processor and blend
 
 ### Esparaza's
 
+One of the most delicious meals I have ever had. 
+
+![](2026-recap-images/esparazas-enchiladas.jpg)
+La Casa Specialty: two homemade enchiladas, served with rice and beans. I chose beef. I chose well. I want this exact meal again. So good!
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Meeting Lovina Zook
@@ -231,6 +236,9 @@ In the past decade or so especially, I've had the opportunity to visit many attr
 
 ![](2026-recap-images/meow-wolf-me.jpg)
 Me in Neon Kingdom
+
+![](2026-recap-images/meow-wolf-someone-sliding-down-a-washer.jpg)
+Someone sliding down a washer
 
 [Video](https://youtube.com/shorts/d21zXg3JHtM) in the Laundry Room, sliding down a washer 
 
@@ -897,15 +905,25 @@ https://lnkd.in/p/gVJe-wuV
 
 ### Grapevine
 
-Downtown
+![](2026-recap-images/grapevine-torian-log-cabin.jpg)
+Historic downtown Grapevine: Torian Log Cabin
 
+![](2026-recap-images/grapevine-downtown-steampunk-artwork.jpg)
+Historic downtown Grapevine: steampunk artwork
+
+![](2026-recap-images/grapevine-thriving-mall.jpg)
+When was the last time you were in a thriving mall?
+
+<!--
 Sea Life Aquarium
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Happy Hour
 
 ![](2026-recap-images/suganya-party.jpg)
+Going away party for a wonderful colleague
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
