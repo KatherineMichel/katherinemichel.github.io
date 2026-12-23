@@ -401,6 +401,10 @@ I gave mom six lifelong recreation trips as a "housewarming" gift.
 
 Lifelong recreation trips have no age or residency requirement. I'd love to go on one with her sometime. 
 
+<!--
+Pics
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### DSF Member of the Month
