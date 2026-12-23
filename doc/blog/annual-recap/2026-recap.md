@@ -890,7 +890,7 @@ Nice to have
 ### Wichita Airport Hampton by Hilton
 
 ![](2026-recap-images/wichita-airport-hotel-room.jpg)
-I loved this hotel room, and its chaise lounge! 
+I loved this hotel room and its chaise lounge! 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
