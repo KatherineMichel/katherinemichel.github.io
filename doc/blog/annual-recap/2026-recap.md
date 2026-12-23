@@ -687,11 +687,19 @@ I'd give anything to go back in time for a little while.
 ![](2026-recap-images/hoisington-grandma-and-grandpas-house.jpg)
 Grandma and Grandpa Markel's house today
 
+![](2026-recap-images/hoisington-grandma-and-grandpas-living-room.jpeg)
+
+![](2026-recap-images/hoisington-grandpa-and-grandmas-house-group-photo.jpeg)
+
+![](2026-recap-images/hoisington-grandpa-and-grandmas-dining-room-dinner.jpeg)
+
 ![](2026-recap-images/hoisington-grandma-knights-house.jpg)
 Great-grandma Knight's house next door today
 
 ![](2026-recap-images/hoisington-grandma-knight-standing-in-the-front-yard.jpeg)
 Great-grandma Knight standing in grandpa and grandma's front yard, with her house behind her
+
+![](2026-recap-images/hoisington-grandpa-holding-me-in-front-of-grandma-knights-house.jpeg)
 
 ![](2026-recap-images/hoisington-markel-graves.jpg)
 Markel graves at Hoisington Cemetery
