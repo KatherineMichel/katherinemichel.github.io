@@ -921,7 +921,6 @@ https://lnkd.in/p/gaw2jpe6
 
 
 <!--
-![](2026-recap-images/artwork-from-stranger-things.jpg)
 ![](2026-recap-images/beware-of-the-phog.jpg)
 ![](2026-recap-images/grace-under-pressure.jpg)
 -->
