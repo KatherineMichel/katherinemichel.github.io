@@ -499,6 +499,8 @@ During World War II, Sergeant Paul E. Michel was a flight engineer serving with 
 ![](2026-recap-images/paul-michel-crew-50.jpg)
 Back of photo: "Crew #50, August - 1943, Kearney, Nebraska"
 
+I am looking forward to seeing color-corrected versions of these photos. 
+
 ![](2026-recap-images/paul-michel-flying-fortress-bomber-blazes.jpg)
 News clipping
 
