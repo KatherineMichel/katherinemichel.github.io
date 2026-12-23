@@ -94,15 +94,6 @@ Table of Contents
     - [Me and Mom](#me-and-mom)
 
 
-<!--
-![](2025-recap-images/building-f-entryway.jpg)
-
-Website upgrade for PyLadies repo
-DjangoCon US website and talk topics inspiration list
-
-![](2025-recap-images/sunrise-on-a-plane.jpg)
--->
-
 Disclaimer: the content of this post is a reflection of my life journey and not specific to my work at JPMorganChase.
 
 You can read my [2025 Recap](https://katherinemichel.github.io/blog/annual-recap/2025-recap.html) here. 
@@ -113,6 +104,9 @@ You can read my [2025 Recap](https://katherinemichel.github.io/blog/annual-recap
 <!--
 My theme last year was “I finally got organized and..." This year, I enjoyed a greater feeling of stabiity and began to think about taking the foot off the gas more to enjoy life. 
 -->
+
+![](2026-recap-images/grace-under-pressure.jpg)
+"You are a symbol of grace under pressure." 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -963,7 +957,6 @@ https://lnkd.in/p/gVJe-wuV
 -->
 
 <!--
-![](2026-recap-images/grace-under-pressure.jpg)
 ![](2026-recap-images/jpmc-sushi.jpg)
 ![](2026-recap-images/lala-land-banana-cloud-latte-with-matcha.jpg)
 
