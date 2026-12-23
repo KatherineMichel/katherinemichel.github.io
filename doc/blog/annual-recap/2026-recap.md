@@ -139,9 +139,7 @@ https://lnkd.in/p/gG7VVBAS
 
 ![](2026-recap-images/flat-lennon-jpmc.jpg)
 
-<!--
 ![](2026-recap-images/flat-lennon-chinese-near-year.jpg)
--->
 
 <!--
 https://lnkd.in/p/gNrpEMni
@@ -898,7 +896,7 @@ Nice to have
 ### Wichita Airport Hampton by Hilton
 
 ![](2026-recap-images/wichita-airport-hotel-room.jpg)
-Flying back to Plano once last time before mom's move. I loved this hotel room! 
+Flying back to Plano once last time before mom's move. I loved this hotel room, and its chaise lounge! 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -980,8 +978,6 @@ https://lnkd.in/p/gaw2jpe6
 -->
 
 ![](2026-recap-images/lawrence-tech-guild.jpg)
-
-![](2026-recap-images/outside.jpg)
 
 ![](2026-recap-images/someone-chose-violence-today.jpg)
 
