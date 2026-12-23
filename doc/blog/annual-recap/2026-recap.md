@@ -19,6 +19,7 @@ Table of Contents
     - [Texas Tuesday Longhorn](#texas-tuesday-longhorn)
     - [Vitamix](#vitamix)
 - [April](#april)
+    - [Esparaza's](#)
     - [Meeting Lovina Zook](#meeting-lovina-zook)
     - [Meow Wolf](#meow-wolf)
     - [Southwest Headquarters Tour](#southwest-headquarters-tour)
@@ -86,9 +87,6 @@ Table of Contents
 - [More Favorite Snapshots Throughout The Year](#more-favorite-snapshots-throughout-the-year)
     - [Chinese New Year Celebration](#chinese-new-year-celebration)
     - [Grapevine](#grapevine)
-        - [Esparaza's](#)
-        - [Downtown](#downtown)
-        - [Sea Life Aquarium](#sea-life-aquarium)
     - [Happy Hour](#happy-hour)
     - [Bagpipes](#bagpipes)
 
@@ -200,6 +198,10 @@ First time making from-scratch pizza. I used my Vitamix food processor and blend
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ## April
+
+### Esparaza's
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Meeting Lovina Zook
 
@@ -895,17 +897,9 @@ https://lnkd.in/p/gVJe-wuV
 
 ### Grapevine
 
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
+Downtown
 
-#### Esparaza's
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Downtown
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
-#### Sea Life Aquarium
+Sea Life Aquarium
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -930,7 +924,6 @@ https://lnkd.in/p/gaw2jpe6
 ![](2026-recap-images/artwork-from-stranger-things.jpg)
 ![](2026-recap-images/beware-of-the-phog.jpg)
 ![](2026-recap-images/grace-under-pressure.jpg)
-![](2026-recap-images/hanging-of-the-greens-chili-and-cinnamon-roll.jpg)
 -->
 
 ![](2026-recap-images/jpmc-go-to-salad.jpg)
