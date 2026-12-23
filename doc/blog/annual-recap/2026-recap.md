@@ -91,6 +91,7 @@ Table of Contents
     - [Happy Hour](#happy-hour)
     - [Salad Bar](#salad-bar)
     - [Plano Firefighters Pipes and Drums](#plano-firefighters-pipes-and-drums)
+    - [Me and Mom](#me-and-mom)
 
 
 <!--
@@ -669,10 +670,7 @@ Mom and I think my cousin Rosemary's Maltese Gloria Hallelujah is the cutest dog
 #### Mom's Class Reunion
 
 ![](2026-recap-images/salina-class-reunion.jpg)
-
-<!--
-![](2026-recap-images/salina-me-and-mom.jpg)
--->
+Mom and some of her classmates
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -902,7 +900,10 @@ I loved this hotel room and its chaise lounge!
 ### Grapes and Grape Juice
 
 ![](2026-recap-images/vitamix-grapes.jpg)
+Gorgeous grapes
+
 ![](2026-recap-images/vitamix-grapejuice.jpg)
+Gorgeous grape "juice" 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -947,6 +948,14 @@ https://lnkd.in/p/gaw2jpe6
 -->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Me and Mom
+
+![](2026-recap-images/salina-me-and-mom.jpg)
+Me and Mom on another adventure
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 
 
 <!--
