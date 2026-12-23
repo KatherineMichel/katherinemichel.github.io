@@ -689,11 +689,11 @@ I'd give anything to go back in time for a little while.
 ![](2026-recap-images/hoisington-grandma-and-grandpas-house.jpg)
 Grandma and Grandpa Markel's house today
 
+![](2026-recap-images/hoisington-grandpa-and-grandmas-house-group-photo.jpeg)
+
 ![](2026-recap-images/hoisington-grandma-and-grandpas-living-room.jpeg)
 
 ![](2026-recap-images/hoisington-grandpa-and-grandmas-dining-room-dinner.jpeg)
-
-![](2026-recap-images/hoisington-grandpa-and-grandmas-house-group-photo.jpeg)
 
 ![](2026-recap-images/hoisington-grandma-knights-house.jpg)
 Great-grandma Knight's house next door today
