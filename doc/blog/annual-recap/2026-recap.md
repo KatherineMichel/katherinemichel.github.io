@@ -687,7 +687,7 @@ Military graveside honors
 
 With Max's funeral taking place in mom's hometown of Hoisington, we had the chance to visit some nostalgic family landmarks. 
 
-I'd give anything to go back in time for a little while. This was a magical place. 
+I'd give anything to go back in time for a little while. This place was magical. 
 
 ![](2026-recap-images/hoisington-grandma-and-grandpas-house.jpg)
 Grandma and Grandpa Markel's house today
