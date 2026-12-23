@@ -948,7 +948,7 @@ https://lnkd.in/p/gaw2jpe6
 ### Me and Mom
 
 ![](2026-recap-images/salina-me-and-mom.jpg)
-Me and Mom on another adventure
+Me and mom on another adventure
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
