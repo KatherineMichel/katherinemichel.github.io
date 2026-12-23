@@ -689,7 +689,7 @@ I'd give anything to go back in time for a little while. This was a magical plac
 Grandma and Grandpa Markel's house today
 
 ![](2026-recap-images/hoisington-grandpa-and-grandmas-house-group-photo.jpeg)
-Family photos in front of the house. Great-grandma Knight holding me, Grandpa Earl, Grandma Doris, mom, Uncle Vance, Aunt Lillian, Keith
+Family photos in front of the house. Great-grandma Knight holding me, Grandpa Earl, Grandma Doris, mom, Great-uncle Vance, Great-aunt Lillian, Keith
 
 ![](2026-recap-images/hoisington-grandma-and-grandpas-living-room.jpeg)
 Me and Grandma Doris in the living room
