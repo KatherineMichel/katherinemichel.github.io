@@ -833,7 +833,7 @@ CFP Holiday Party in Legacy West
 CFP Holiday Party in Legacy West
 
 ![](2026-recap-images/christmas-in-plano-reindeer-and-sleigh.jpg)
-Santa arrived early, and I got to meet one of his reindeer.
+Santa arrived early at JPMorganChase Plano Campus, and I got to meet one of his reindeer.
 
 <!--
         - [Plano Caching Get Together](#plano-caching-get-together)
