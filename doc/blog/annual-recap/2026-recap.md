@@ -90,7 +90,7 @@ Table of Contents
     - [Grapevine](#grapevine)
     - [Happy Hour](#happy-hour)
     - [Salad Bar](#salad-bar)
-    - [Bagpipes](#bagpipes)
+    - [Plano Firefighters Pipes and Drums](#plano-firefighters-pipes-and-drums)
 
 
 <!--
@@ -915,7 +915,7 @@ Historic downtown Grapevine: Torian Log Cabin
 Historic downtown Grapevine: steampunk artwork
 
 ![](2026-recap-images/grapevine-thriving-mall.jpg)
-When was the last time you were in a thriving mall?
+Grapevine Mills Mall: when was the last time you were in a thriving mall?
 
 <!--
 Sea Life Aquarium
@@ -937,7 +937,7 @@ A variation of my go-to salad from work salad bar
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-### Bagpipes
+### Plano Firefighters Pipes and Drums
 
 ![](2026-recap-images/plano-firefighters-pipes-and-drums.jpg)
 Plano Firefighters Pipes and Drums parade accompanying a fire truck to our JPMorganChase Plano campus Fire and Safety Event.
