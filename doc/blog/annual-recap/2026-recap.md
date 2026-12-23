@@ -85,10 +85,13 @@ Table of Contents
     - [Christmas with Our Family](#christmas-with-our-family)
 - [Final Thoughts and Looking Ahead to Next Year](#final-thoughts-and-looking-ahead-to-next-year)
 - [More Favorite Snapshots Throughout The Year](#more-favorite-snapshots-throughout-the-year)
-    - [Chinese New Year Celebration](#chinese-new-year-celebration)
+    - [Wichita Airport Hampton by Hilton](#wichita-airport-hampton-by-hilton)
+    - [Grapes and Grape Juice](#grapes-and-grape-juice)
     - [Grapevine](#grapevine)
     - [Happy Hour](#happy-hour)
+    - [Salad Bar](#salad-bar)
     - [Bagpipes](#bagpipes)
+
 
 <!--
 ![](2025-recap-images/building-f-entryway.jpg)
@@ -183,12 +186,6 @@ Bring on the fruit...
 
 ![](2026-recap-images/vitamix-cherry-smoothie.jpg)
 [Red Cherry Smoothie](https://www.vitamix.com/us/en_us/recipes/red-cherry-smoothie-r00929)... I use Oikos Triple Zero Plain High Protein Nonfat Greek Yogurt, and it is to die for. 
-
-
-<!--
-![](2026-recap-images/vitamix-grapes.jpg)
-![](2026-recap-images/vitamix-grapejuice.jpg)
--->
 
 ![](2026-recap-images/vitamix-pizza.jpg)
 First time making from-scratch pizza. I used my Vitamix food processor and blender. 
@@ -900,11 +897,10 @@ I loved this hotel room, and its chaise lounge!
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-### Chinese New Year Celebration
+### Grapes and Grape Juice
 
-<!--
-https://lnkd.in/p/gVJe-wuV
--->
+![](2026-recap-images/vitamix-grapes.jpg)
+![](2026-recap-images/vitamix-grapejuice.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -952,31 +948,27 @@ https://lnkd.in/p/gaw2jpe6
 
 
 <!--
-![](2026-recap-images/grace-under-pressure.jpg)
-![](2026-recap-images/jpmc-sushi.jpg)
+https://lnkd.in/p/gVJe-wuV
 -->
 
+<!--
+![](2026-recap-images/grace-under-pressure.jpg)
+![](2026-recap-images/jpmc-sushi.jpg)
 ![](2026-recap-images/lala-land-banana-cloud-latte-with-matcha.jpg)
 
-<!--
 ![](2026-recap-images/las-vegas-airport.jpg)
 -->
 
-![](2026-recap-images/german-food.jpg)
-
 <!--
+![](2026-recap-images/german-food.jpg)
 ![](2026-recap-images/aunti-ems-battle-of-the-desserts.jpg)
--->
-
 ![](2026-recap-images/lawrence-j-and-s-coffee-good.jpg)
 ![](2026-recap-images/lulus-latin-food-duro-tacos.jpg)
-
-<!--
 ![](2026-recap-images/morning-fog-matcha-latte.jpg)
 ![](2026-recap-images/lawrence-j-and-s-coffee.jpg)
--->
 
 ![](2026-recap-images/lawrence-tech-guild.jpg)
+-->
 
 <!--
 https://lnkd.in/p/g4X8pBQt
