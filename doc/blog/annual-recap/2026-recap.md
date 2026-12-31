@@ -782,11 +782,13 @@ A charming carriage ride through downtown Lawrence benefitting Blue Santa
 
 #### Eldridge Hotel Ghost Stories
 
+We heard some ghost stories at the Eldridge Hotel. 
+
 ![](2026-recap-images/eldridge-hotel-ghost-stories.jpg)
-Ghost stories
+This basement speakeasy survived the hotel being burned down twice. Much of it is still original. There are said to be many spirits down here, and they are friendly. Steph's co-worker saw two men in cowboy hats drinking coffee in this spot. They disappeared, but both exits were under watch, and they were not seen leaving. That was only a year or so ago. A staff member also saw a woman in the staff break room.
 
 ![](2026-recap-images/eldridge-hotel-room-506.jpg)
-Room 506
+Room 506 is the source of a lot of activity. It is believed that the spirit of Captain Eldridge likes to cause mischief for guests and staff in that room. Things will turn on/off on their own, the staff will be locked out of the room, etc. When guests are randomly assigned to that room, they will sometimes report strange happenings, without knowing its history. A housekeeper once reported that the door would not open. It was supposedly deadlocked from inside. No one was inside. Captain Eldridge's chair is stored in the basement. According to Steph, it never collects dust.
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -858,7 +860,7 @@ Continuing the tradition, my brother, sister, and I had Christmas with my step-m
 
 ### Financial Freedom Day
 
-Four years ago, I set a calendar event for Financial Freedom Day. I had calculated how much I believed I would need for a basic retirement nest egg, and I believe I would have it by December 31, 2006. I made it! The money is invested for the future and will hopefully not be touched until I am 65. 
+Four years ago, I set a calendar event for Financial Freedom Day on December 31, 2026. I had calculated how much I believed I would need for a basic retirement nest egg, and when I would have it. I made it! The money was invested for the future last January and will hopefully not be touched until I am 65. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
