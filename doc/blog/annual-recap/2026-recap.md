@@ -459,6 +459,14 @@ https://lnkd.in/p/geX8AaZn
 
 ### New Orleans Trip
 
+![](2026-recap-images/new-orleans-st-louis-cathedral.jpeg)
+![](2026-recap-images/new-orleans-st-louis-cemetery-number-1.jpeg)
+![](2026-recap-images/new-orleans-whitney-plantation-church.jpeg)
+![](2026-recap-images/new-orleans-whitney-plantation-big-house.jpeg)
+![](2026-recap-images/new-orleans-congo-square.jpeg)
+![](2026-recap-images/new-orleans-dooky-chase.jpeg)
+![](2026-recap-images/new-orleans-gw-fins.jpeg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Employee Appreciation Week
