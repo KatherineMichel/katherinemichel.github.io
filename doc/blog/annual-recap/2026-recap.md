@@ -399,9 +399,14 @@ I gave mom six lifelong recreation trips as a "housewarming" gift.
 
 Lifelong recreation trips have no age or residency requirement. I'd love to go on one with her sometime. 
 
-<!--
-Pics
--->
+![](2026-recap-images/mom-lifetime-travel-boulevard-brewery.jpeg)
+Boulevard Brewery
+
+![](2026-recap-images/mom-lifetime-travel-unique-collections-rare-books.jpeg)
+Unique Collections rare books viewing
+
+![](2026-recap-images/mom-lifetime-travel-high-tea.jpeg)
+Nutcracker and high tea
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -460,12 +465,39 @@ https://lnkd.in/p/geX8AaZn
 ### New Orleans Trip
 
 ![](2026-recap-images/new-orleans-st-louis-cathedral.jpeg)
+St. Louis Cathedral inside
+
+![](2026-recap-images/new-orleans-st-louis-cathedral-outside.jpg)
+St. Louis Cathedral outside
+
 ![](2026-recap-images/new-orleans-st-louis-cemetery-number-1.jpeg)
-![](2026-recap-images/new-orleans-whitney-plantation-church.jpeg)
-![](2026-recap-images/new-orleans-whitney-plantation-big-house.jpeg)
-![](2026-recap-images/new-orleans-congo-square.jpeg)
+St. Louis Cemetery Number 1
+
 ![](2026-recap-images/new-orleans-dooky-chase.jpeg)
+Dooky Chase beautiful interior
+
+![](2026-recap-images/new-orleans-dooky-chase-gumbo.jpg)
+Dooky Chase gumbo
+
+![](2026-recap-images/new-orleans-pharmacy-museum-alcove.jpg)
+Pharmacy Museum alcove
+
+![](2026-recap-images/new-orleans-pharmacy-museum-voodoo.jpg)
+Pharmacy Museum voodoo 
+
+![](2026-recap-images/new-orleans-ww2-museum-entryway.jpg)
+World War II Museum entryway
+
+![](2026-recap-images/new-orleans-sazerac-house-drink-station.jpg)
+Sazerac House tour drink station
+
+<!--
+![](2026-recap-images/new-orleans-whitney-plantation-church.jpeg)
+![](2026-recap-images/new-orleans-garden-district.jpg)
+![](2026-recap-images/new-orleans-whitney-plantation-big-house.jpeg)
 ![](2026-recap-images/new-orleans-gw-fins.jpeg)
+![](2026-recap-images/new-orleans-congo-square.jpeg)
+-->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
