@@ -18,7 +18,6 @@ Table of Contents
     - [Texas Tuesday Longhorn](#texas-tuesday-longhorn)
     - [Vitamix](#vitamix)
 - [April](#april)
-    - [Esparaza's](#)
     - [Meeting Lovina Zook](#meeting-lovina-zook)
     - [Meow Wolf](#meow-wolf)
     - [Southwest Headquarters Tour](#southwest-headquarters-tour)
@@ -195,18 +194,14 @@ First time making homemade pizza... from-scratch dough, Roma tomato sauce, and m
 
 ## April
 
-### Esparaza's
-
-One of the most delicious meals I have ever had. 
-
-![](2026-recap-images/esparazas-enchiladas.jpg)
-La Casa Specialty: two homemade enchiladas, served with rice and beans. I chose beef. I chose well. I want this exact meal again. So good!
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
 ### Meeting Lovina Zook
 
 When I have the chance to meet someone I admire, I take it. So, on a Friday night, when I read that Lovina Zook would be doing a meet-and-greet on Saturday at Grapevine Public Library, I had to go. 
+
+Before meeting Lovina, I had one of the most delicious meals I have ever had at nearby Esparaza's. 
+
+![](2026-recap-images/esparazas-enchiladas.jpg)
+La Casa Specialty: two homemade enchiladas, served with rice and beans. I chose beef. I chose well. I want this exact meal again. So good!
 
 After leaving the Amish, Lovina discovered technology and leveraged it to create an Amish-style cookbook and self-produce cooking videos that have generated a following of millions. Meeting her was a reminder of the magic of possibility. Plus, it's simply a joy to celebrate a woman finding her voice. Thank you, Lovina.
 
