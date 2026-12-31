@@ -108,7 +108,7 @@ With my mom retiring and moving across state, this year was about grace under pr
 
 ## Work
 
-I continued working as a software engineer in Infrastructure Platforms, Databases Department.
+In November, I achieved four years as a software engineer in JPMorganChase Infrastructure Platforms, Databases Department.
 
 I spent most of the year working on and going deeper in my knowledge of a Python/Django control plane, RHEL, Ansible, and Valkey internals. 
 
