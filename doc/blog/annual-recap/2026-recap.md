@@ -102,7 +102,7 @@ You can read my [2025 Recap](https://katherinemichel.github.io/blog/annual-recap
 With my mom retiring and moving across state, this year was about grace under pressure. See more later in the recap. 
 
 ![](2026-recap-images/grace-under-pressure.jpg)
-"You are a symbol of grace under pressure." 
+"You are a symbol of grace under pressure."
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
