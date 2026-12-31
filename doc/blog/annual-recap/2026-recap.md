@@ -125,8 +125,10 @@ https://lnkd.in/p/gG7VVBAS
 
 In January and February, I was in care of my niece's Flat Lennon. "We shall see what Flat Lennon can get up to in Dallas."
 
+<!--
 ![](2026-recap-images/flat-lennon-recap.png)
 Flat Lennon Recap
+-->
 
 ![](2026-recap-images/flat-lennon-jpmc.jpg)
 Flat Lennon at the main JPMorgan Chase & Co. sign at 8181 Communications Parkway
