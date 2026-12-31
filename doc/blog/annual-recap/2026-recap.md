@@ -11,7 +11,6 @@ Table of Contents
 -----------------
 
 - [This Year's Theme](#this-years-theme)
-- [Work](#work)
 - [January](#january)
     - [Flat Lennon](#flat-lennon)
 - [March](#march)
@@ -100,9 +99,7 @@ You can read my [2025 Recap](https://katherinemichel.github.io/blog/annual-recap
 (this-years-theme)=
 ## This Year's Theme
 
-<!--
-My theme last year was “I finally got organized and..." This year, I enjoyed a greater feeling of stabiity and began to think about taking the foot off the gas more to enjoy life. 
--->
+This year, I enjoyed a greater feeling of stability and began to think about taking the foot off the gas more to enjoy life. With my mom retiring and moving across state, this year was about grace under pressure. See more later in the recap. 
 
 ![](2026-recap-images/grace-under-pressure.jpg)
 "You are a symbol of grace under pressure." 
@@ -111,13 +108,9 @@ My theme last year was “I finally got organized and..." This year, I enjoyed a
 
 ## Work
 
-<!--
-It has been another great year for me at JPMorganChase. I am grateful.
-
 I continued working as a software engineer in Infrastructure Platforms, Databases Department.
 
-I spent most of the year working on a Python/Django control plane and React UI for a new Valkey product offering. 
--->
+I spent most of the year working on and going deeper in my knowledge of a Python/Django control plane, RHEL, Ansible, and Valkey internals. 
 
 <!--
 https://lnkd.in/p/gRk3EvfM
@@ -161,18 +154,12 @@ https://lnkd.in/p/gpCA8Tbf
 
 ### Vitamix
 
+While looking for a device for making daily protein smoothies, I stumbled upon the Vitamix. It's pricey, but opened up a whole new world of from-scratch food prep for me in line with my low-cholesterol diet. A sale was enough to motivate me to buy one, plus the food processor attachment as well. 
+
+The colors that comes out of my Vitamix are truly the most beautiful food colors I've ever seen. So pure. The artwork of nature.
+
 <!--
-While looking for a device for making daily protein smoothies, I stumbled upon the Vitamix. It's pricey, but opens up a whole new world of from-scratch food prep for me in line with my low-cholesterol diet. A sale is going on, and it was enough to motivate me to buy one, plus the food processor attachment as well. Can't wait to start using it.
-
-I've used my Vitamix for two days, and I love it already. Both smoothies I've made (Post Workout and Four Fruit Smoothie on Vitamix website) have been all-natural and delicious. The machine is also super easy to operate and clean. Looking forward to making soup, pizza, and latte.
-
-I do need to learn to reduce the Vitamix recipes. So far, the quantities have been much more than I needed (one Post Workout Smoothie was 3-days worth for me 🤣). However, it is nice to blend on demand what I'd pay a lot more for at the health food cafe down the street.
-
-After a week getting to know my Vitamix blender, I used the food processor for the first time today. I made homemade pizza with from-scratch dough, Roma tomato sauce, and mushrooms, olives, and mozzarella. It tasted wholesome and delicious.
-
-The colors that comes out of my Vitamix are truly the most beautiful food colors I've ever seen. So pure. The artwork of nature. This is grape "juice" I made to get rid of some grapes.
-
-I need to buy a cherry pitter. The two cherry smoothies I've tried recently have been gorgeous and delicious: Red Cherry (pictured here) and Cherry Almond. This is the first I've tried with yogurt. This is going to be my new way of eating super-healthy Oikos Greek Yogurt. I'll never get tired colors like this.
+However, it is nice to blend on demand what I'd pay a lot more for at the health food cafe down the street.
 -->
 
 ![](2026-recap-images/vitamix-fruit.jpg)
@@ -182,7 +169,7 @@ Bring on the fruit...
 [Red Cherry Smoothie](https://www.vitamix.com/us/en_us/recipes/red-cherry-smoothie-r00929)... I use Oikos Triple Zero Plain High Protein Nonfat Greek Yogurt, and it is to die for. 
 
 ![](2026-recap-images/vitamix-pizza.jpg)
-First time making from-scratch pizza. I used my Vitamix food processor and blender. 
+First time making homemade pizza... from-scratch dough, Roma tomato sauce, and mushrooms, olives, and mozzarella. I used my Vitamix food processor and blender. It tasted wholesome and delicious.
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
