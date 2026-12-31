@@ -464,6 +464,8 @@ https://lnkd.in/p/geX8AaZn
 
 ### New Orleans Trip
 
+In September, I took the trip to New Orleans that I had dreamed of for years. It was incredible, and I can't wait to go back.  
+
 ![](2026-recap-images/new-orleans-st-louis-cathedral.jpeg)
 St. Louis Cathedral inside
 
