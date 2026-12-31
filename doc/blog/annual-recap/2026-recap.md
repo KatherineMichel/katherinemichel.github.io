@@ -479,6 +479,15 @@ Dooky Chase beautiful interior
 ![](2026-recap-images/new-orleans-dooky-chase-gumbo.jpg)
 Dooky Chase gumbo
 
+![](2026-recap-images/new-orleans-whitney-plantation-church.jpeg)
+Whitney Plantation Church
+
+![](2026-recap-images/new-orleans-whitney-plantation-fireplace-artwork.jpg)
+Whitney Plantation fireplace artwork
+
+![](2026-recap-images/new-orleans-grave-of-the-unknown-slave.jpg)
+Grave of the Unknown Slave
+
 ![](2026-recap-images/new-orleans-pharmacy-museum-alcove.jpg)
 Pharmacy Museum alcove
 
@@ -492,7 +501,6 @@ World War II Museum entryway
 Sazerac House tour drink station
 
 <!--
-![](2026-recap-images/new-orleans-whitney-plantation-church.jpeg)
 ![](2026-recap-images/new-orleans-garden-district.jpg)
 ![](2026-recap-images/new-orleans-whitney-plantation-big-house.jpeg)
 ![](2026-recap-images/new-orleans-gw-fins.jpeg)
