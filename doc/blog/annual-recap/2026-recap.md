@@ -843,7 +843,7 @@ Plano Caching Get Together
 
 ### JPMorganChase Advent of Code Texas Leadership
 
-I led JPMorganChase Advent of Code Texas for the fourth year in a row. It was an honor to play a role in a record-breaking year. 
+I led JPMorganChase Advent of Code Texas for the fourth year in a row. It was an honor. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
