@@ -99,7 +99,7 @@ You can read my [2025 Recap](https://katherinemichel.github.io/blog/annual-recap
 (this-years-theme)=
 ## This Year's Theme
 
-This year, I enjoyed a greater feeling of stability and began to think about taking the foot off the gas more to enjoy life. With my mom retiring and moving across state, this year was about grace under pressure. See more later in the recap. 
+With my mom retiring and moving across state, this year was about grace under pressure. See more later in the recap. 
 
 ![](2026-recap-images/grace-under-pressure.jpg)
 "You are a symbol of grace under pressure." 
@@ -122,6 +122,8 @@ https://lnkd.in/p/gG7VVBAS
 ## January 
 
 ### Flat Lennon
+
+In January and February, I was in care of my niece's Flat Lennon. "We shall see what Flat Lennon can get up to in Dallas."
 
 <!--
 ![](2026-recap-images/flat-lennon-dear-aunt-kati.jpg)
