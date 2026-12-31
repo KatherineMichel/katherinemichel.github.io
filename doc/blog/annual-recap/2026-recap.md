@@ -130,14 +130,24 @@ Flat Lennon Recap
 -->
 
 ![](2026-recap-images/flat-lennon-jpmc.jpg)
-Flat Lennon at the main JPMorgan Chase & Co. sign at 8181 Communications Parkway
+The main JPMorgan Chase & Co. sign at 8181 Communications Parkway
 
 ![](2026-recap-images/flat-lennon-chinese-near-year.jpg)
-Flat Lennon at Chinese New Year
+Chinese New Year
+
+![](2026-recap-images/flat-lennon-jfk-assassination.jpeg)
+Site of the JFK assassination
+
+![](2026-recap-images/flat-lennon-dallas-eye.jpeg)
+Dallas Eye
+
+![](2026-recap-images/flat-lennon-hello-email.jpeg)
+Hello email
 
 Along the way, Flat Lennon sent my niece special deliveries of Buc-ee's Beaver Nuggets and Chinese New Year treats. 
 
 <!--
+![](2026-recap-images/flat-lennon-tesla-cybertruck.jpeg)
 ![](2026-recap-images/flat-lennon-dear-aunt-kati.jpg)
 ![](2026-recap-images/flat-lennon-rodeo-goat.jpg)
 ![](2026-recap-images/flat-lennon-chase.jpg)
