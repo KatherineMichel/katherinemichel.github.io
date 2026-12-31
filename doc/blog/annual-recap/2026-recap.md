@@ -433,7 +433,7 @@ https://lnkd.in/p/gH4BNfrU
 
 ### DjangoCon US
 
-I attended DjangoCon US online this year. 
+I attended DjangoCon US online this year. A recap is *still* in the works. :) 
 
 <!--
 Recap blog post
