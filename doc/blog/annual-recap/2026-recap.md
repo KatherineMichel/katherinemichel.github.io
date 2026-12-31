@@ -125,15 +125,19 @@ https://lnkd.in/p/gG7VVBAS
 
 In January and February, I was in care of my niece's Flat Lennon. "We shall see what Flat Lennon can get up to in Dallas."
 
-<!--
-![](2026-recap-images/flat-lennon-dear-aunt-kati.jpg)
--->
+![](2026-recap-images/flat-lennon-recap.png)
+Flat Lennon Recap
 
 ![](2026-recap-images/flat-lennon-jpmc.jpg)
+Flat Lennon at the main JPMorgan Chase & Co. sign at 8181 Communications Parkway
 
 ![](2026-recap-images/flat-lennon-chinese-near-year.jpg)
+Flat Lennon at Chinese New Year
 
 <!--
+![](2026-recap-images/flat-lennon-dear-aunt-kati.jpg)
+![](2026-recap-images/flat-lennon-rodeo-goat.jpg)
+![](2026-recap-images/flat-lennon-chase.jpg)
 https://lnkd.in/p/gNrpEMni
 -->
 
@@ -701,6 +705,8 @@ Markel graves at Hoisington Cemetery
 
 #### Mary's 80th Birthday
 
+My step-mom Mary celebrated her 80th birthday. It was a wonderful time with family. 
+
 ![](2026-recap-images/marys-80th-birthday-aunt-jeri-jan-kirsten-me-chris.jpg)
 Aunt Jeri, Kirsten, me, Aunt Jan, Chris
 
@@ -846,9 +852,13 @@ https://katherinemichel.github.io/blog/leadership/a-few-management-lessons-from-
 
 ### Christmas with Mary and Family
 
+Continuing the tradition, my brother, sister, and I had Christmas with my step-mom Mary and her kids and grandkids. We met at Olive Garden in Wichita for a meal followed by the greedy gift exchange that is always a scream. My dad would have been pleased.  
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 ### Financial Freedom Day
+
+Four years ago, I set a calendar event for Financial Freedom Day. I had calculated how much I believed I would need for a basic retirement nest egg, and I believe I would have it by December 31, 2006. I made it! The money is invested for the future and will hopefully not be touched until I am 65. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
