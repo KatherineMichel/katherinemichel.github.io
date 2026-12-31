@@ -91,7 +91,6 @@ Table of Contents
     - [Plano Firefighters Pipes and Drums](#plano-firefighters-pipes-and-drums)
     - [Me and Mom](#me-and-mom)
 
-
 Disclaimer: the content of this post is a reflection of my life journey and not specific to my work at JPMorganChase.
 
 You can read my [2025 Recap](https://katherinemichel.github.io/blog/annual-recap/2025-recap.html) here. 
@@ -135,6 +134,8 @@ Flat Lennon at the main JPMorgan Chase & Co. sign at 8181 Communications Parkway
 
 ![](2026-recap-images/flat-lennon-chinese-near-year.jpg)
 Flat Lennon at Chinese New Year
+
+Along the way, Flat Lennon sent my niece special deliveries of Buc-ee's Beaver Nuggets and Chinese New Year treats. 
 
 <!--
 ![](2026-recap-images/flat-lennon-dear-aunt-kati.jpg)
