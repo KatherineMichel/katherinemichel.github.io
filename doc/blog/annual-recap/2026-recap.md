@@ -11,6 +11,7 @@ Table of Contents
 -----------------
 
 - [This Year's Theme](#this-years-theme)
+- [Work](#work)
 - [January](#january)
     - [Flat Lennon](#flat-lennon)
 - [March](#march)
