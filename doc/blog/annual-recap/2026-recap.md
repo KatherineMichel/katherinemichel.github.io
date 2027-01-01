@@ -768,6 +768,8 @@ Mom was invited to a class reunion in Salina. We were able to spend time with Ro
 * Dad's family
 -->
 
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 #### Rosemary's Reunion
 
 My cousin Rosemary invited mom and me for dinner with a surprise guest. It was wonderful to meet my cousin Patti for the first time. Rosemary, Patti, and I are descendants of three of the fourteen Reinhardt children of Russell County, Kansas, whose parents Henry and Katherine Reinhardt were Volga Germans who immigrated from Russia. 
