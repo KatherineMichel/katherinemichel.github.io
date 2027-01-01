@@ -50,7 +50,6 @@ Table of Contents
         - [World War II Museum](#world-war-ii-museum)
         - [Sazerac House Tour](#sazerac-house-tour)
     - [Employee Appreciation Week](#employee-appreciation-week)
-    - [Lawrence Tech Guild](#lawrence-tech-guild)
     - [Paul Michel](#paul-michel)
 - [October](#october)
     - [Steamboat Arabia Museum](#steamboat-arabia-museum)
