@@ -41,6 +41,13 @@ Table of Contents
     - [DjangoCon US](#djangocon-us)
 - [September](#september)
     - [New Orleans Trip](#new-orleans-trip)
+        - [St. Louis Cathedral](#)
+        - [St. Louis Cemetery #1](#)
+        - [Dooky Chase](#)
+        - [Whitney Plantation](#)
+        - [Pharmacy Museum](#)
+        - [World War II Museum](#)
+        - [Sazerac House Tour](#)
     - [Employee Appreciation Week](#employee-appreciation-week)
     - [Lawrence Tech Guild](#lawrence-tech-guild)
     - [Paul Michel](#paul-michel)
@@ -138,8 +145,10 @@ Chinese New Year
 ![](2026-recap-images/flat-lennon-jfk-assassination.jpeg)
 Site of the JFK assassination
 
+<!--
 ![](2026-recap-images/flat-lennon-dallas-eye.jpeg)
 Dallas Eye
+-->
 
 ![](2026-recap-images/flat-lennon-hello-email.jpeg)
 Hello email
@@ -466,14 +475,20 @@ https://lnkd.in/p/geX8AaZn
 
 In September, I took the trip to New Orleans that I had dreamed of for years. It was incredible, and I can't wait to go back. I have so many great photos, I might turn them into their own post sometime. 
 
+#### St. Louis Cathedral
+
 ![](2026-recap-images/new-orleans-st-louis-cathedral.jpeg)
 St. Louis Cathedral inside
 
 ![](2026-recap-images/new-orleans-st-louis-cathedral-outside.jpg)
 St. Louis Cathedral outside
 
+#### St. Louis Cemetery #1
+
 ![](2026-recap-images/new-orleans-st-louis-cemetery-number-1.jpeg)
-St. Louis Cemetery Number 1
+St. Louis Cemetery #1
+
+#### Dooky Chase
 
 ![](2026-recap-images/new-orleans-dooky-chase.jpeg)
 Dooky Chase beautiful interior
@@ -481,14 +496,20 @@ Dooky Chase beautiful interior
 ![](2026-recap-images/new-orleans-dooky-chase-gumbo.jpg)
 Dooky Chase gumbo
 
+#### Whitney Plantation
+
 ![](2026-recap-images/new-orleans-whitney-plantation-church.jpeg)
 Whitney Plantation Church
 
 ![](2026-recap-images/new-orleans-whitney-plantation-fireplace-artwork.jpg)
 Whitney Plantation fireplace artwork
 
+<!--
 ![](2026-recap-images/new-orleans-grave-of-the-unknown-slave.jpg)
 Grave of the Unknown Slave
+-->
+
+#### Pharmacy Museum
 
 ![](2026-recap-images/new-orleans-pharmacy-museum-alcove.jpg)
 Pharmacy Museum alcove
@@ -496,8 +517,12 @@ Pharmacy Museum alcove
 ![](2026-recap-images/new-orleans-pharmacy-museum-voodoo.jpg)
 Pharmacy Museum voodoo 
 
+#### World War II Museum
+
 ![](2026-recap-images/new-orleans-ww2-museum-entryway.jpg)
 World War II Museum entryway
+
+#### Sazerac House Tour
 
 ![](2026-recap-images/new-orleans-sazerac-house-drink-station.jpg)
 Sazerac House tour drink station
