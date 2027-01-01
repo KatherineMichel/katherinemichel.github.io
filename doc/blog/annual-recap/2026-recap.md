@@ -473,6 +473,8 @@ https://lnkd.in/p/geX8AaZn
 
 In September, I took the trip to New Orleans that I had dreamed of for years. It was incredible, and I can't wait to go back. I have so many great photos, I might turn them into their own post sometime. 
 
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 #### St. Louis Cathedral
 
 ![](2026-recap-images/new-orleans-st-louis-cathedral.jpeg)
@@ -481,10 +483,14 @@ St. Louis Cathedral inside
 ![](2026-recap-images/new-orleans-st-louis-cathedral-outside.jpg)
 St. Louis Cathedral outside
 
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 #### St. Louis Cemetery #1
 
 ![](2026-recap-images/new-orleans-st-louis-cemetery-number-1.jpeg)
 Taking the tour
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Dooky Chase
 
@@ -493,6 +499,8 @@ Museum-quality interior with incredible Black art. This was a Civil Rights stron
 
 ![](2026-recap-images/new-orleans-dooky-chase-gumbo.jpg)
 Classic gumbo
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Whitney Plantation
 
@@ -507,6 +515,8 @@ The benign-looking fireplace artwork in the Whitney Plantation house of horrors 
 Grave of the Unknown Slave
 -->
 
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 #### Pharmacy Museum
 
 ![](2026-recap-images/new-orleans-pharmacy-museum-alcove.jpg)
@@ -515,10 +525,14 @@ Pharmacy Museum alcove
 ![](2026-recap-images/new-orleans-pharmacy-museum-voodoo.jpg)
 Pharmacy Museum voodoo 
 
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
 #### World War II Museum
 
 ![](2026-recap-images/new-orleans-ww2-museum-entryway.jpg)
 World War II Museum entryway
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Sazerac House Tour
 
