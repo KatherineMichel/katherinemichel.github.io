@@ -1,6 +1,5 @@
 ---
 blogpost: true
-date: December 31, 2026
 location: Chicago Illinois
 category: Conferences
 tags: python, django, djangocon, community, networking, talks, travel
