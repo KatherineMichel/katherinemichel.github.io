@@ -483,15 +483,15 @@ St. Louis Cathedral outside
 #### St. Louis Cemetery #1
 
 ![](2026-recap-images/new-orleans-st-louis-cemetery-number-1.jpeg)
-St. Louis Cemetery #1
+Taking the tour
 
 #### Dooky Chase
 
 ![](2026-recap-images/new-orleans-dooky-chase.jpeg)
-Museum-quality interior
+Museum-quality interior with incredible Black art. This was a Civil Rights strong-hold used by the likes of Rev. Martin Luther King Jr. and Thurgood Marshall. 
 
 ![](2026-recap-images/new-orleans-dooky-chase-gumbo.jpg)
-Gumbo
+Classic gumbo
 
 #### Whitney Plantation
 
