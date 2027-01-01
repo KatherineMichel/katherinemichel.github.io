@@ -522,7 +522,7 @@ World War II Museum entryway
 #### Sazerac House Tour
 
 ![](2026-recap-images/new-orleans-sazerac-house-drink-station.jpg)
-Sazerac House tour drink station... the bartender made me a Shrunken Skull with Cane Run Rum, Jung & Wolff Guyana, grenadine, and lime juice
+Sazerac House tour drink station... the bartender made me a Shrunken Skull with Cane Run Rum, Jung & Wolff Guyana, grenadine, and lime juice. It was yummy! 
 
 <!--
 ![](2026-recap-images/new-orleans-garden-district.jpg)
