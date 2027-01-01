@@ -1,6 +1,5 @@
 ---
 blogpost: true
-date: December 31, 2026
 location: Plano Texas
 category: Conferences
 tags: community, networking, talks
