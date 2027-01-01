@@ -81,7 +81,7 @@ Table of Contents
     - [JPMorganChase Four Year Work Anniversary](#jpmorganchase-four-year-work-anniversary)
 - [December](#december)
     - [Christmas in Plano](#christmas-in-plano)
-    - [JPMorganChase Advent of Code Texas Leadership](#jpmorganchase-advent-of-code-leadership)
+    - [JPMorganChase Advent of Code Texas Leadership](#jpmorganchase-advent-of-code-texas-leadership)
     - [Jamie Dimon Dallas Townhall](#jamie-dimon-dallas-townhall)
     - [Christmas with Mary and Family](#christmas-with-mary-and-family)
     - [Financial Freedom Day](#financial-freedom-day)
