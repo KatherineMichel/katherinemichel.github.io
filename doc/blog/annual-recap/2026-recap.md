@@ -663,39 +663,51 @@ https://lnkd.in/p/g_VKaUhU
 
 ### Houston Trip
 
-<!--
-houston-museum-of-fine-arts-another-place.jpg
-houston-museum-of-fine-arts-wooded-landscape.jpg
-houston-museum-of-fine-arts-room.jpg
-houston-museum-of-fine-arts-aftermath-of-oblitarion-of-eternity.jpg
-houston-museum-of-natural-science-fabrege-egg.jpg
-houston-museum-of-natural-science-evolution.jpg
-houston-museum-of-natural-science-dinosaurs.jpg
-houston-museum-of-natural-science-butterfly.jpg
-houston-space-city-tacos-meal.jpg
-houston-space-city-tacos-bar.jpg
-houston-nasa-original-mission-control-center.jpg
-houston-nasa-jfk-podium.jpg
-houston-nasa-apollo-11.jpg
-houston-nasa-saturn-v.jpg
-houston-nasa-me-with-saturn-v.jpg
--->
-
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### NASA Johnson Space Center
+
+![](2026-recap-images/houston-nasa-saturn-v.jpg)
+
+![](2026-recap-images/houston-nasa-me-with-saturn-v.jpg)
+
+![](2026-recap-images/houston-nasa-apollo-11.jpg)
+
+![](2026-recap-images/houston-nasa-jfk-podium.jpg)
+
+![](2026-recap-images/houston-nasa-original-mission-control-center.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Space City Tacos
 
+![](2026-recap-images/houston-space-city-tacos-bar.jpg)
+
+![](2026-recap-images/houston-space-city-tacos-meal.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Houston Museum of Natural Science
 
+![](2026-recap-images/houston-museum-of-natural-science-butterfly.jpg)
+
+![](2026-recap-images/houston-museum-of-natural-science-dinosaurs.jpg)
+
+![](2026-recap-images/houston-museum-of-natural-science-evolution.jpg)
+
+![](2026-recap-images/houston-museum-of-natural-science-fabrege-egg.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Houston Museum of Fine Arts
+
+![](2026-recap-images/houston-museum-of-fine-arts-wooded-landscape.jpg)
+
+![](2026-recap-images/houston-museum-of-fine-arts-another-place.jpg)
+
+![](2026-recap-images/houston-museum-of-fine-arts-room.jpg)
+
+![](2026-recap-images/houston-museum-of-fine-arts-aftermath-of-oblitarion-of-eternity.jpg)
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
