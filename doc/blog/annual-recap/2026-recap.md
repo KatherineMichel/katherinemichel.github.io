@@ -58,7 +58,6 @@ Table of Contents
     - [Meeting Tyson Chandler](#meeting-tyson-chandler)
     - [Houston Trip](#houston-trip)
         - [NASA Johnson Space Center](#nasa-johnson-space-center)
-        - [Space City Tacos](#space-city-tacos)
         - [Houston Museum of Natural Science](#houston-museum-of-natural-science)
         - [Houston Museum of Fine Arts](#houston-museum-of-fine-arts)
 - [November](#november)
@@ -94,6 +93,7 @@ Table of Contents
     - [Happy Hour](#happy-hour)
     - [Salad Bar](#salad-bar)
     - [Plano Firefighters Pipes and Drums](#plano-firefighters-pipes-and-drums)
+    - [Space City Tacos](#space-city-tacos)
     - [Me and Mom](#me-and-mom)
 
 Disclaimer: the content of this post is a reflection of my life journey and not specific to my work at JPMorganChase.
@@ -686,17 +686,6 @@ The refurbished, original, Apollo-era Mission Control
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
-#### Space City Tacos
-
-After visiting Johnson Space Center, the shuttle dropped us back off in the downtown. I chose highly-rated, nearby Space City Tacos for dinner.  
-
-![](2026-recap-images/houston-space-city-tacos-bar.jpg)
-Space City Tacos bar
-
-![](2026-recap-images/houston-space-city-tacos-meal.jpg)
-
-🔝 <sub>[**back to top**](#table-of-contents)</sub>
-
 #### Houston Museum of Natural Science
 
 ![](2026-recap-images/houston-museum-of-natural-science-butterfly.jpg)
@@ -1070,6 +1059,18 @@ Plano Firefighters Pipes and Drums parade accompanying a fire truck to our JPMor
 <!--
 https://lnkd.in/p/gaw2jpe6
 -->
+
+🔝 <sub>[**back to top**](#table-of-contents)</sub>
+
+### Space City Tacos
+
+After visiting Johnson Space Center, the shuttle dropped us back off in the downtown. I chose highly-rated, nearby Space City Tacos for dinner.  
+
+![](2026-recap-images/houston-space-city-tacos-bar.jpg)
+Space City Tacos bar
+
+![](2026-recap-images/houston-space-city-tacos-meal.jpg)
+Orbit Duo... quesabirrias, consommé, Mexican rice, charro beans, pineapple aguas frescas. Portion was not huge, but good size for me.
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
