@@ -689,24 +689,32 @@ The refurbished, original, Apollo-era Mission Control
 #### Houston Museum of Natural Science
 
 ![](2026-recap-images/houston-museum-of-natural-science-butterfly.jpg)
+Cockrell Butterfly Center
 
 ![](2026-recap-images/houston-museum-of-natural-science-dinosaurs.jpg)
+Morian Hall of Paleontology
 
 ![](2026-recap-images/houston-museum-of-natural-science-evolution.jpg)
+Evolution exhibit in Morian Hall of Paleontology
 
 ![](2026-recap-images/houston-museum-of-natural-science-fabrege-egg.jpg)
+Fabergé egg
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Houston Museum of Fine Arts
 
+![](2026-recap-images/houston-museum-of-fine-arts-room.jpg)
+Beautiful
+
 ![](2026-recap-images/houston-museum-of-fine-arts-wooded-landscape.jpg)
+Louis Comfort Tiffany- Wooded Landscape in Three Panels
 
 ![](2026-recap-images/houston-museum-of-fine-arts-another-place.jpg)
-
-![](2026-recap-images/houston-museum-of-fine-arts-room.jpg)
+Georgia O'Keeffe- Another Place Near Abiquiu
 
 ![](2026-recap-images/houston-museum-of-fine-arts-aftermath-of-oblitarion-of-eternity.jpg)
+Aftermath of Obliteration of Eternity
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
