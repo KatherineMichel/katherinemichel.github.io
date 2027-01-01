@@ -663,7 +663,7 @@ https://lnkd.in/p/g_VKaUhU
 
 ### Houston Trip
 
-I crossed off another bucket list item by visiting the Johnson Space Center in Houston, and the Houston Museum of Natural Science and Houston Museum of Fine Arts, along the way. 
+I crossed off another bucket list item by visiting the Johnson Space Center in Houston. The Houston Museum of Natural Science and Houston Museum of Fine Arts were wonderful add-ons. 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -679,14 +679,19 @@ Me at the base of the Saturn V
 Apollo 11 display in Rocket Park
 
 ![](2026-recap-images/houston-nasa-jfk-podium.jpg)
+Restored wooden lectern from President John F. Kennedy's 1962 "moon-shot" speech at Rice University
 
 ![](2026-recap-images/houston-nasa-original-mission-control-center.jpg)
+The refurbished, original, Apollo-era Mission Control
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Space City Tacos
 
+After visiting Johnson Space Center, the shuttle dropped us back off in the downtown. I chose highly-rated, nearby Space City Tacos for dinner.  
+
 ![](2026-recap-images/houston-space-city-tacos-bar.jpg)
+Space City Tacos bar
 
 ![](2026-recap-images/houston-space-city-tacos-meal.jpg)
 
