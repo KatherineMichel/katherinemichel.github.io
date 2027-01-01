@@ -502,7 +502,7 @@ Dooky Chase gumbo
 Whitney Plantation Church
 
 ![](2026-recap-images/new-orleans-whitney-plantation-fireplace-artwork.jpg)
-Whitney Plantation fireplace artwork
+The benign looking fireplace artwork in the Whitney Plantation house of horrors slaves were forced to build.
 
 <!--
 ![](2026-recap-images/new-orleans-grave-of-the-unknown-slave.jpg)
