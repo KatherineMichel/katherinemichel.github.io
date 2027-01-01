@@ -334,9 +334,8 @@ Mom's retirement dinner in the fellowship hall
 ![](2026-recap-images/retirement-mom-with-gifts.jpg)
 Mom with retirement gifts
 
-<!--
-PSH retirement
--->
+![](2026-recap-images/mom-psh-retirement-party.jpeg)
+Mom's Prairie Sunset Home retirement party. The administrator was in tears. Mom did a lot for the residents! 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
