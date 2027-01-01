@@ -86,7 +86,6 @@ Table of Contents
     - [Jamie Dimon Dallas Townhall](#jamie-dimon-dallas-townhall)
     - [Christmas with Mary and Family](#christmas-with-mary-and-family)
     - [Financial Freedom Day](#financial-freedom-day)
-    - [Christmas with Our Family](#christmas-with-our-family)
 - [Final Thoughts and Looking Ahead to Next Year](#final-thoughts-and-looking-ahead-to-next-year)
 - [More Favorite Snapshots Throughout The Year](#more-favorite-snapshots-throughout-the-year)
     - [Wichita Airport Hampton by Hilton](#wichita-airport-hampton-by-hilton)
@@ -737,6 +736,7 @@ Mom and I think my cousin Rosemary's Maltese Gloria Hallelujah is the cutest dog
 #### Ladonna
 
 ![](2026-recap-images/ladonna.jpg)
+My cousin Ladonna travels the country in her travel van. Retirement goals! 
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -880,12 +880,14 @@ Room 506 is the source of a lot of activity. It is believed that the spirit of C
 #### Be the Light Carousel of Hope Ride
 
 ![](2026-recap-images/lawrence-carousel.jpg)
+Carousel benefitting O’Connell Children’s Shelter
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Tandy and Friends Christmas Vespers
 
 ![](2026-recap-images/fumc-christmas-vespers.jpg)
+An incredible Vespers program spearheaded by FUMC Organist Tandy Reussner DMA
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -933,9 +935,7 @@ I led JPMorganChase Advent of Code Texas for the fourth year in a row. It was an
 
 ### Jamie Dimon Dallas Townhall
 
-<!--
-https://katherinemichel.github.io/blog/leadership/a-few-management-lessons-from-one-of-the-best.html
--->
+I had the pleasure of attending a Jamie Dimon town hall for the second time. I wrote up a [few of the management lessons](https://katherinemichel.github.io/blog/leadership/a-few-management-lessons-from-one-of-the-best.html) I took away from it.
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
@@ -951,9 +951,11 @@ Four years ago, I set a calendar event for Financial Freedom Day on December 31,
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
+<!--
 ### Christmas with Our Family
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
+-->
 
 ## Final Thoughts and Looking Ahead to Next Year
 
