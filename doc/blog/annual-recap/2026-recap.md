@@ -712,6 +712,8 @@ Mom and I think my cousin Rosemary's Maltese Gloria Hallelujah is the cutest dog
 
 #### Ladonna
 
+![](2026-recap-images/ladonna.jpg)
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### Mom's Class Reunion
