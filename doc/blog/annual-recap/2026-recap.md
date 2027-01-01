@@ -1,5 +1,6 @@
 ---
 blogpost: true
+date: December 31, 2026
 location: Lawrence Kansas
 category: Annual Recap
 tags: accomplishments, inspiration, self-reflection, travel
