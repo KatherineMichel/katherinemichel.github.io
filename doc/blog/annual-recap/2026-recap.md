@@ -663,15 +663,20 @@ https://lnkd.in/p/g_VKaUhU
 
 ### Houston Trip
 
+I crossed off another bucket list item by visiting the Johnson Space Center in Houston, and the Houston Museum of Natural Science and Houston Museum of Fine Arts, along the way. 
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### NASA Johnson Space Center
 
 ![](2026-recap-images/houston-nasa-saturn-v.jpg)
+Saturn V rocket
 
 ![](2026-recap-images/houston-nasa-me-with-saturn-v.jpg)
+Me at the base of the Saturn V
 
 ![](2026-recap-images/houston-nasa-apollo-11.jpg)
+Apollo 11 display in Rocket Park
 
 ![](2026-recap-images/houston-nasa-jfk-podium.jpg)
 
