@@ -489,15 +489,15 @@ St. Louis Cemetery #1
 #### Dooky Chase
 
 ![](2026-recap-images/new-orleans-dooky-chase.jpeg)
-Dooky Chase beautiful interior
+Museum-quality interior
 
 ![](2026-recap-images/new-orleans-dooky-chase-gumbo.jpg)
-Dooky Chase gumbo
+Gumbo
 
 #### Whitney Plantation
 
 ![](2026-recap-images/new-orleans-whitney-plantation-church.jpeg)
-Whitney Plantation Church
+Antioch "Anti-Yoke" Church built by former slaves and moved to the Whitney Plantation grounds as a symbol of freedom.
 
 ![](2026-recap-images/new-orleans-whitney-plantation-fireplace-artwork.jpg)
 The benign-looking fireplace artwork in the Whitney Plantation house of horrors slaves were forced to build.
@@ -523,7 +523,7 @@ World War II Museum entryway
 #### Sazerac House Tour
 
 ![](2026-recap-images/new-orleans-sazerac-house-drink-station.jpg)
-Sazerac House tour drink station
+Sazerac House tour drink station... the bartender made me a Shrunken Skull with Cane Run Rum, Jung & Wolff Guyana, grenadine, and lime juice
 
 <!--
 ![](2026-recap-images/new-orleans-garden-district.jpg)
