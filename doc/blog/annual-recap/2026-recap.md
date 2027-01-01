@@ -114,7 +114,7 @@ With my mom retiring and moving across the state, this year was about grace unde
 
 In November, I achieved four years as a software engineer in JPMorganChase Infrastructure Platforms, Databases Department.
 
-I spent most of the year working on and deepening in my knowledge of a Python/Django control plane, RHEL, Ansible, and Valkey internals. 
+I spent most of the year working on and deepening my knowledge of a Python/Django control plane, RHEL, Ansible, and Valkey internals. 
 
 <!--
 https://lnkd.in/p/gRk3EvfM
