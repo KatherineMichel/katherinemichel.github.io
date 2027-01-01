@@ -711,7 +711,7 @@ Me in front of the infamous Cozy Inn mural
 
 ### A Special Week Celebrating Family and Classmates
 
-Mom was invited to a class reunion in Salina. We were able to spend time with Rosemary and Patti (my cousins through my paternal grandfather's family, the Reinhardts) and Ladonna (my cousin through my paternal grandmother's family, the Stantons). We then traveled to nearby Hoisington for Max Tarlton's funeral and were able to spend time with the Tarltons (our cousins through my maternal grandfather's family, the Markels). Two days later, I traveled to Wichita for my step-mom Mary's 80th Birthday. 
+Mom was invited to a class reunion in Salina. We were able to spend time with Rosemary and Patti (my cousins through my paternal grandfather's family, the Reinhardts) and Ladonna (my cousin through my paternal grandmother's family, the Stantons). We then traveled to nearby Hoisington for Max Tarlton's funeral and were able to spend time with the Tarltons (our cousins through my maternal grandfather's family, the Markels). Two days later, I traveled to Wichita for my stepmom Mary's 80th Birthday. 
 
 <!--
 * Paternal grandfather's family, Reinhardts
@@ -940,7 +940,7 @@ https://katherinemichel.github.io/blog/leadership/a-few-management-lessons-from-
 
 ### Christmas with Mary and Family
 
-Continuing the tradition, my brother, sister, and I had Christmas with my step-mom Mary and her kids and grandkids. We met at Olive Garden in Wichita for a meal followed by the greedy gift exchange that is always a scream. My dad would have been pleased.  
+Continuing the tradition, my brother, sister, and I had Christmas with my stepmom Mary and her kids and grandkids. We met at Olive Garden in Wichita for a meal followed by the greedy gift exchange that is always a scream. My dad would have been pleased.  
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
