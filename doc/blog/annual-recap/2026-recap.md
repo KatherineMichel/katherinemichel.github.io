@@ -85,7 +85,6 @@ Table of Contents
     - [Jamie Dimon Dallas Townhall](#jamie-dimon-dallas-townhall)
     - [Christmas with Mary and Family](#christmas-with-mary-and-family)
     - [Financial Freedom Day](#financial-freedom-day)
-- [Final Thoughts and Looking Ahead to Next Year](#final-thoughts-and-looking-ahead-to-next-year)
 - [More Favorite Snapshots Throughout The Year](#more-favorite-snapshots-throughout-the-year)
     - [Wichita Airport Hampton by Hilton](#wichita-airport-hampton-by-hilton)
     - [Grapes and Grape Juice](#grapes-and-grape-juice)
@@ -1009,9 +1008,9 @@ Four years ago, I set a calendar event for Financial Freedom Day on December 31,
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 -->
 
+<!--
 ## Final Thoughts and Looking Ahead to Next Year
 
-<!--
 Must have
 * Gym
 * Vonda Wright's Unbreakable
@@ -1021,9 +1020,9 @@ Must have
 Nice to have
 * Trip to Memphis
 * Gymnastics Meet
--->
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
+-->
   
 ## More Favorite Snapshots Throughout The Year
 
