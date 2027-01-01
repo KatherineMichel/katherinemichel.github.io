@@ -105,7 +105,7 @@ You can read my [2025 Recap](https://katherinemichel.github.io/blog/annual-recap
 (this-years-theme)=
 ## This Year's Theme
 
-With my mom retiring and moving across state, this year was about grace under pressure. See more later in the recap. 
+With my mom retiring and moving across the state, this year was about grace under pressure. See more later in the recap. 
 
 ![](2026-recap-images/grace-under-pressure.jpg)
 "You are a symbol of grace under pressure."
@@ -116,7 +116,7 @@ With my mom retiring and moving across state, this year was about grace under pr
 
 In November, I achieved four years as a software engineer in JPMorganChase Infrastructure Platforms, Databases Department.
 
-I spent most of the year working on and going deeper in my knowledge of a Python/Django control plane, RHEL, Ansible, and Valkey internals. 
+I spent most of the year working on and deepening in my knowledge of a Python/Django control plane, RHEL, Ansible, and Valkey internals. 
 
 <!--
 https://lnkd.in/p/gRk3EvfM
@@ -129,7 +129,7 @@ https://lnkd.in/p/gG7VVBAS
 
 ### Flat Lennon
 
-In January and February, I was in care of my niece's Flat Lennon. "We shall see what Flat Lennon can get up to in Dallas."
+In January and February, I was taking care of my niece’s Flat Lennon. "We shall see what Flat Lennon can get up to in Dallas."
 
 <!--
 ![](2026-recap-images/flat-lennon-recap.png)
@@ -182,9 +182,9 @@ https://lnkd.in/p/gpCA8Tbf
 
 ### Vitamix
 
-While looking for a device for making daily protein smoothies, I stumbled upon the Vitamix. It's pricey, but opened up a whole new world of from-scratch food prep for me in line with my low-cholesterol diet. A sale was enough to motivate me to buy one, plus the food processor attachment as well. 
+While looking for a device for making daily protein smoothies, I stumbled upon the Vitamix. It's pricey, but it opened up a whole new world of from-scratch food prep for me in line with my low-cholesterol diet. A sale was enough to motivate me to buy one, plus the food processor attachment as well. 
 
-The colors that comes out of my Vitamix are truly the most beautiful food colors I've ever seen. So pure. The artwork of nature.
+The colors that come out of my Vitamix are truly the most beautiful food colors I've ever seen. So pure. The artwork of nature.
 
 <!--
 However, it is nice to blend on demand what I'd pay a lot more for at the health food cafe down the street.
@@ -247,7 +247,7 @@ Me in Neon Kingdom
 
 ### Southwest Headquarters Tour
 
-After years of flying Southwest to life-changing tech conferences, I had the opportunity to tour the headquarters with a group of fans. It was a full circle moment. It was incredibly fun to observe a full-motion pilot training simulator, witness the network operations center in action, and climb around in a few 737s undergoing maintenance in the TechOps hangar. 
+After years of flying Southwest to life-changing tech conferences, I had the opportunity to tour the headquarters with a group of fans. It was a full-circle moment. It was incredibly fun to observe a full-motion pilot training simulator, witness the network operations center in action, and climb around in a few 737s undergoing maintenance in the TechOps hangar. 
 
 I did a full write-up of my [Southwest Headquarters Tour](https://katherinemichel.github.io/blog/travel/southwest-headquarters-tour-2026.html). 
 
@@ -311,11 +311,11 @@ A favorite bed frame that I bought a niece
 
 ### Mom's Retirement and Move Planning
 
-With my aunt and uncle having passed away in recent years, mom made the difficult decision to retire and move closer to immediate family. 
+After my aunt and uncle passed away in recent years, mom made the difficult decision to retire and move closer to immediate family. 
 
 It was a monumental endeavor, and I personally took the lead to: 
 * Drastically downsize her belongings. She had decades of accumulated stuff, including some belonging to my brother, sister, and me.
-* Create a longterm financial and investment strategy. Thank you to our financial advisor at JPMorganChase for educating and advising us.
+* Create a long-term financial and investment strategy. Thank you to our financial advisor at JPMorganChase for educating and advising us.
 * Choose an attorney (it took four tries to find a good fit!) and work with her to formally document mom's comprehensive financial, health, and end-of-life directives. 
 * Find an apartment that met our requirements. As an added bonus, she loves it.
 * Research and secure Medicare and Medigap, to ensure she has the coverage that makes sense. This was more complex than I expected.
@@ -344,7 +344,7 @@ PSH retirement
 
 ### Mom's Move
 
-At her first Sunday after the move, mom immediately re-connected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas to fulfill a dream of earning a Bachelor's Degree in Music Therapy. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state of Kansas, retiring from Reuter in 2001 and FUMC in 2006. Mom quickly re-joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. Interestingly, the current Head of Music Therapy at the University of Kansas is also a member of the choir. The musical talent density in this church is incredible.  
+At her first Sunday after the move, mom immediately reconnected with fellow organist Dan Abrahamson whom she had known decades earlier when she attended the University of Kansas to fulfill a dream of earning a Bachelor's Degree in Music Therapy. It was a serendipitous and reassuring moment. Former First United Methodist Church Organist and employee at the Reuter Organ Company, Dan expanded the FUMC organ into the largest pipe organ in the state of Kansas, retiring from Reuter in 2001 and FUMC in 2006. Mom quickly re-joined the FUMC choir, and we both enjoy the music of the incredible, current FUMC Organist Tandy Reussner DMA. Interestingly, the current Head of Music Therapy at the University of Kansas is also a member of the choir. The musical talent density in this church is incredible.  
 
 ![](2026-recap-images/fumc-mom-with-dan-abrahamson.jpg)
 Dan and mom
@@ -364,7 +364,7 @@ Mom in front of a classic car restored by a congregation member
 
 ### Chris Took Over Photo Scanning
 
-After I scanned tens of thousands of photos on both sides of my family, my brother Chris took over the photo scanning for now. When he saw the amazing results of my FastFoto FF-680W scanner, he even bought the same model for himself. The FastFoto can quickly scan a large stack of photos, simultaneously producing a scan of the original, a color-corrected version, and a scan of the back of the photo, if it detects handwriting. It's not cheap, but if you have a large number of photos, like we did, it is a highly-quality workhorse that is worth every penny.  
+After I scanned tens of thousands of photos on both sides of my family, my brother Chris took over the photo scanning for now. When he saw the amazing results of my FastFoto FF-680W scanner, he even bought the same model for himself. The FastFoto can quickly scan a large stack of photos, simultaneously producing a scan of the original, a color-corrected version, and a scan of the back of the photo, if it detects handwriting. It's not cheap, but if you have a large number of photos, like we did, it is a high-quality workhorse that is worth every penny.  
 
 We found more photos when mom moved, including this one that Chris scanned and sent me. 
 
@@ -386,7 +386,7 @@ I've been blessed to be able to financially sponsor my niece's love of gymnastic
 
 ### PyCon US Recap
 
-As I often do, I wrote a PyCon US 2026 Recap. Although it did not reach the top of Hacker News like my 2024 one did (I posted the 2026 recap a few hours before the Super Bowl, and I think the timing was off), it was widely read and shared by many important leaders in the tech industry. 
+As I often do, I wrote a PyCon US 2026 Recap. Although it did not reach the top of Hacker News as my 2024 one did (I posted the 2026 recap a few hours before the Super Bowl, and I think the timing was off), it was widely read and shared by many important leaders in the tech industry. 
 
 <!--
 https://lnkd.in/p/gjTHEB_n
@@ -502,7 +502,7 @@ Dooky Chase gumbo
 Whitney Plantation Church
 
 ![](2026-recap-images/new-orleans-whitney-plantation-fireplace-artwork.jpg)
-The benign looking fireplace artwork in the Whitney Plantation house of horrors slaves were forced to build.
+The benign-looking fireplace artwork in the Whitney Plantation house of horrors slaves were forced to build.
 
 <!--
 ![](2026-recap-images/new-orleans-grave-of-the-unknown-slave.jpg)
@@ -597,13 +597,13 @@ https://www.facebook.com/katherine.michel.5/posts/pfbid02hwa9ramRKN4J3QBAD7xi8x2
 
 A visit to the Steamboat Arabia Museum in Kansas City was on my bucket list for years. With the museum being evicted from its location at the end of November, I treated myself, my mom, sister, and nieces to a visit. The experience was everything I imagined it would be and more. The cherry on top was meeting David Hawley, a member of the team that found the boat. 
 
-On September 5, 1856, the Steamboat Arabia sank in the Missouri River when it hit a tree snag. In 1988, 132 years after its sinking, David, his dad, brother, and two of their friends located the ship and recovered its contents, over 200 tons of cargo destined for general stories and homes in Midwestern frontier towns. 
+On September 5, 1856, the Steamboat Arabia sank in the Missouri River when it hit a tree snag. In 1988, 132 years after its sinking, David, his dad, brother, and two of their friends located the ship and recovered its contents, over 200 tons of cargo destined for general stores and homes in Midwestern frontier towns. 
 
 ![](2026-recap-images/steamboat-arabia-museum-david-hawley-me-mom.jpg)
 David Hawley, me, and mom 
 
 ![](2026-recap-images/steamboat-arabia-museum-artifacts.jpg)
-The museum holds the largest collection of pre-civil war artifacts in the world
+The museum holds the largest collection of pre-Civil War artifacts in the world
 
 The museum has since closed and is in search of a new location.
 
@@ -613,9 +613,9 @@ The museum has since closed and is in search of a new location.
 
 For the fourth year in a row, I took advantage of JPMorganChase wellness activities. After completing certain activities, JPMorganChase will deposit money into my MRA (Medical Reimbursement Account) and reduce my monthly insurance premiums. Although it’s not the primary reason to do it, it’s a nice incentive.
 
-I completed an annual physical for the third year in a row, including all of the preventative care that I spent too many years neglecting. 
+I completed an annual physical for the third year in a row, including all of the preventive care that I spent too many years neglecting. 
 
-Despite having eaten a plant-based diet for much of the year, binging while traveling caused my cholesterol to spike at my annual physical. I was ordered to do a scary coronary artery calcification scan for the first time. 
+Despite having eaten a plant-based diet for much of the year, bingeing while traveling caused my cholesterol to spike at my annual physical. I was ordered to do a scary coronary artery calcification scan for the first time. 
 
 I also opted to do a skin cancer exam for the first time. 
 
@@ -650,7 +650,7 @@ Thank you to Chris Piech, Mehran Sahami, Kelly Cochran, my section leader Habib,
 
 ### Meeting Tyson Chandler
 
-Working at JPMorganChase comes with some extraordinary perks. I got to meet Tyson Chandler, decorated NBA player and member of the Dallas Mavericks coaching staff. Tyson did a fireside chat during a Plano campus NBA season kickoff celebrating the new partnership between Chase and the Dallas Mavs. I left with insights from Tyson about high-performing teams. I was also wowed and inspired by Dallas Mavericks Chief Communications Officer Gina Miller's pitch-perfect interview skills. 
+Working at JPMorganChase comes with some extraordinary perks. I got to meet Tyson Chandler, a decorated NBA player and member of the Dallas Mavericks coaching staff. Tyson did a fireside chat during a Plano campus NBA season kickoff celebrating the new partnership between Chase and the Dallas Mavs. I left with insights from Tyson about high-performing teams. I was also wowed and inspired by Dallas Mavericks Chief Communications Officer Gina Miller's pitch-perfect interview skills. 
 
 ![](2026-recap-images/jpmc-me-and-tyson-chandler.jpg)
 Me and Tyson Chandler... I am 5' 6 1/2" tall. Tyson is 7' tall! He liked my hoodie. :) 
@@ -791,7 +791,7 @@ Markel graves at Hoisington Cemetery
 
 #### Mary's 80th Birthday
 
-My step-mom Mary celebrated her 80th birthday. It was a wonderful time with family. 
+My stepmom Mary celebrated her 80th birthday. It was a wonderful time with family. 
 
 ![](2026-recap-images/marys-80th-birthday-aunt-jeri-jan-kirsten-me-chris.jpg)
 Aunt Jeri, Kirsten, me, Aunt Jan, Chris
@@ -800,7 +800,7 @@ Aunt Jeri, Kirsten, me, Aunt Jan, Chris
 
 ### A Future Roadtrip
 
-Mom and I had never driven to Salina before. We passed by towns we had heard of, but never been to and billboards for many attractions. We'd love to take a road trip to visit some. A few I saw traveling west to east: 
+Mom and I had never driven to Salina before. We passed by towns we had heard of but never visited, and billboards for many attractions. We'd love to take a road trip to visit some. A few I saw traveling west to east: 
 * National Orphan Train Museum 
 * The Garage Car Museum 
 * Visit Lindsborg 
@@ -819,7 +819,7 @@ Mom and I had never driven to Salina before. We passed by towns we had heard of,
 * Alma Cheese Factory 
 * Wizard of Oz Museum 
 * Combat Air Museum 
-* Brown vs. Board of Education Museum 
+* Brown v. Board of Education National Historical Park
 * Lecompton Territorial Capitol/Constitution Hall
 
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
@@ -1362,7 +1362,7 @@ I completed a full physical, mammogram, and got up-to-date with my vaccinations 
 
 After cutting most high cholesterol foods out of my diet and eating more fruits and vegetables, I had lost 16 pounds and my bad cholesterol was greatly reduced. My doctor assured me that I did not need a prescription, to my surprise, something I had assumed would be inevitable. This only motivated me to eat even better. 
 
-I asked for a dermatologist visit to be added to my preventative care regimen. In August, a college sorority sister of mine [revealed](https://www.facebook.com/3crazykids/posts/pfbid0RdvNS5W4Pu4bRKzggFsWrDz9G7xQMY5rMTfLXHQnvfFM6zMu8dHTPrRhJp6nw9N5l) that she had been diagnosed with Stage 4 Metastatic Melanoma with mets in her liver, lungs, brain, and soft tissue. She's a redhead with fair skin. She knew she was at higher risk, but never had a checkup. She made the news public, believing that if her story helped someone else prevent skin cancer, it would be worth it. 
+I asked for a dermatologist visit to be added to my preventive care regimen. In August, a college sorority sister of mine [revealed](https://www.facebook.com/3crazykids/posts/pfbid0RdvNS5W4Pu4bRKzggFsWrDz9G7xQMY5rMTfLXHQnvfFM6zMu8dHTPrRhJp6nw9N5l) that she had been diagnosed with Stage 4 Metastatic Melanoma with mets in her liver, lungs, brain, and soft tissue. She's a redhead with fair skin. She knew she was at higher risk, but never had a checkup. She made the news public, believing that if her story helped someone else prevent skin cancer, it would be worth it. 
 
 Although I have no cause for concern, it's a good idea. 
 
