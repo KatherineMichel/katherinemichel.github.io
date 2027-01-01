@@ -663,6 +663,24 @@ https://lnkd.in/p/g_VKaUhU
 
 ### Houston Trip
 
+<!--
+houston-museum-of-fine-arts-another-place.jpg
+houston-museum-of-fine-arts-wooded-landscape.jpg
+houston-museum-of-fine-arts-room.jpg
+houston-museum-of-fine-arts-aftermath-of-oblitarion-of-eternity.jpg
+houston-museum-of-natural-science-fabrege-egg.jpg
+houston-museum-of-natural-science-evolution.jpg
+houston-museum-of-natural-science-dinosaurs.jpg
+houston-museum-of-natural-science-butterfly.jpg
+houston-space-city-tacos-meal.jpg
+houston-space-city-tacos-bar.jpg
+houston-nasa-original-mission-control-center.jpg
+houston-nasa-jfk-podium.jpg
+houston-nasa-apollo-11.jpg
+houston-nasa-saturn-v.jpg
+houston-nasa-me-with-saturn-v.jpg
+-->
+
 🔝 <sub>[**back to top**](#table-of-contents)</sub>
 
 #### NASA Johnson Space Center
